@@ -1,7 +1,1184 @@
 {
-  "updated_at": "2026-12-26T23:28:28.077648+00:00",
-  "total_roles": 100,
+  "updated_at": "2026-12-27T15:11:47.803853+00:00",
+  "total_roles": 150,
   "roles": [
+    {
+      "external_id": "senior-consultant-sap-mm-s-4hana-sourcing-and-procurement-heidelberg-448450",
+      "source": "arbeitnow",
+      "title": "Senior Consultant SAP MM - S/4HANA Sourcing and Procurement (m/w/d)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Science, Pharma und Chemie, mit denen wir viel gemeinsam haben. Unser ausgezeichneter Ruf bei Hidden Champions öffnet Dir die Türen für anspruchsvolle Projekte mit einzigartigen Gestaltungsmöglichkeiten. Werde Teil einer der besten und verlässlichsten Beratungen und nutze vielfältige Entwicklungschancen. Als engagiertes Teammitglied kannst Du bei uns schnell Verantwortung übernehmen und über Dich hinauswachsen. Du triffst auf ein starkes Team, das zusammenhält und wirklich etwas bewegen will. Als SAP & Prozessberater im Supply Chain & Manufacturing realisieren wir mit unseren Kunden eine gemeinsame Vision: Eine wettbewerbsfähige, intelligente und resiliente Supply Chain, die den Champions der Fertigungsindustrie nachhaltiges Wachstum in einem unsicheren Umfeld ermöglicht. Unsere SSCM Practice verbindet strategische Business Beratung mit tiefgreifender Umsetzungskompetenz in der IT - von der Strategie über den Produktentstehungsprozess (PLM), Produktion (PP / PS, DM, MES, PM), Lager (WM), Qualität (QM) und Beschaffung (MM) bis hin zu Vertrieb, Zollabwicklung und Service (SD, GTS, CX. S/4 Service). Durch umfassende Value Stream Kompetenzen von Design to Operate erzeugen wir kontinuierlichen Business Value – Strategy to Execution! Zur Verstärkung unseres Teams suchen wir erfahrene SAP S/4HANA Consultants (m/w/d) in den Bereichen Materialwirtschaft und Lager (SAP MM). Was Dich erwartet Lösungsorientierte Prozessberatung großer Industrieunternehmen mit einem Schwerpunkt in der produzierenden Industrie Konzeption, Design und Implementierung von Unternehmenslösungen im Bereich SAP Logistik Übernahme von Modulverantwortung im Bereich MM in nationalen und internationalen SAP Projekten C",
+      "skills": [
+        "Procure"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-mm-s-4hana-sourcing-and-procurement-heidelberg-448450",
+      "posted_at": "2026-12-27T12:51:28+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Mid",
+          "fulltime permanent"
+        ]
+      },
+      "fetched_at": "2026-12-27T15:11:47.793048+00:00"
+    },
+    {
+      "external_id": "https://weworkremotely.com/remote-jobs/mortgage-and-beyond-mortgage-originator-team-leader-remote",
+      "source": "weworkremotely",
+      "title": "Mortgage Originator - Team Leader - Remote",
+      "company": "Mortgage and Beyond",
+      "location": "USA Only",
+      "is_remote": true,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Headquarters: Dallas, Texas Job Description Job Description As a Team Lead: Learn to be a \"Business Owner\" - Recruit and inspire your Mortgage \"Team\" (with support and guidance) Help train and coach self-sourcing loan officers in prospecting, sales, conversions Help loan officers convert company generated leads Use our proprietary GoHighlevel \"Mortgage Book\" CRM with marketing automation, SMS, Email and teach others to do the same Network at local investor/realtor meetups to cultivate business What You'll Do Generate business from company & self-sourced leads, referral partners, Realtors, builders, financial advisors, past clients, and networking. Help build local brand - with Realtors, Investors, Professionals Attract, hire and grow your team of Mortgage Originators. Earn override on what they close! (no limits). Manage your leads, follow-up, and client communication from application to closing. Deliver an exceptional customer experience. What We're Looking For Active NMLS License required. Mortgage origination experience required. Sales Management experience. Self-motivated, professional, and growth-oriented. Mortgage & Beyond | Team Lead / Loan Officer Remote |Richardson, Texas | Fully Commission-Based Built for Producers, by Producers If you're looking for more support, help with leads and leadership invested in your success , we'd love to connect. NMLS #2801099 | Company Description Mortgage & Beyond is an independent mortgage bank built by producers, for producers. If you want to build your own book of business without starting from scratch, this is where you do it. You bring the drive. We bring everything else: a custom-built CRM, a wide range of loan products, hands-on support, and a team that has already done what you're trying to do. We'll help you create your business plan and handle the busywork, so you can spend your time finding clients and closing loans. Our product range goes well beyond conventional loans. We offer DSCR, fix-and-flip, hard money and",
+      "skills": [
+        "Management and Finance"
+      ],
+      "url": "https://weworkremotely.com/remote-jobs/mortgage-and-beyond-mortgage-originator-team-leader-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+      "posted_at": "Thu, 17 Dec 2026 08:01:13 +0000",
+      "raw_metadata": {
+        "type": "Full-Time",
+        "category": "Management and Finance"
+      },
+      "fetched_at": "2026-12-27T15:11:47.791062+00:00"
+    },
+    {
+      "external_id": "senior-consultant-sap-dm-digital-manufacturing-heidelberg-91184",
+      "source": "arbeitnow",
+      "title": "Senior Consultant SAP DM (m/w/d) Digital Manufacturing",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Wir sind die Berater der Weltmarktführer : Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Science, Pharma und Chemie, mit denen wir viel gemeinsam haben. Unser ausgezeichneter Ruf bei Hidden Champions öffnet Dir die Türen für anspruchsvolle Projekte mit einzigartigen Gestaltungsmöglichkeiten . Werde Teil einer der besten und verlässlichsten Beratungen und nutze vielfältige Entwicklungschancen. Als engagiertes Teammitglied kannst Du bei uns schnell Verantwortung übernehmen und über Dich hinauswachsen. Du triffst auf ein starkes Team, das zusammenhält und wirklich etwas bewegen will. Als SAP & Prozessberater im Supply Chain & Manufacturing realisieren wir mit unseren Kunden eine gemeinsame Vision: Eine wettbewerbsfähige, intelligente und resiliente Supply Chain, die den Champions der Fertigungsindustrie nachhaltiges Wachstum in einem unsicheren Umfeld ermöglicht. Unsere SSCM Practice verbindet strategische Business Beratung mit tiefgreifender Umsetzungskompetenz in der IT - von der Strategie über den Produktentstehungsprozess (PLM), Produktion (PP / PS, DM, MES, PM), Lager (WM), Qualität (QM) und Beschaffung (MM) bis hin zu Vertrieb, Zollabwicklung und Service (SD, GTS, CX. S/4 Service). Durch umfassende Value Stream Kompetenzen von Design to Operate erzeugen wir kontinuierlichen Business Value – Strategy to Execution! Zur Verstärkung unseres Teams suchen wir erfahrene SAP DM / ME Consultants (m/w/d) an allen Standorten. Was Dich erwartet Mitarbeit als Lead Consultant in innovativen Projekten im Bereich Sustainable Supply Chain Beratung, Konzeption und Implementierung von SAP Digital Manufacturing Lösungen Analyse und Optimierung von Fertigungsprozessen sowie Unterstützung bei der Digitalisierung der Produktion Integration von SAP DM in bestehende SAP Landschaften un",
+      "skills": [
+        "Manufacturing MES"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-dm-digital-manufacturing-heidelberg-91184",
+      "posted_at": "2026-12-27T12:51:28+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Mid",
+          "fulltime permanent"
+        ]
+      },
+      "fetched_at": "2026-12-27T15:11:47.763583+00:00"
+    },
+    {
+      "external_id": "https://weworkremotely.com/remote-jobs/accounting-advisory-services-pa-seasonal-tax-preparer-prior-experience-required",
+      "source": "weworkremotely",
+      "title": "SEASONAL TAX PREPARER (PRIOR EXPERIENCE REQUIRED)",
+      "company": "ACCOUNTING & ADVISORY SERVICES PA",
+      "location": "USA Only",
+      "is_remote": true,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Headquarters: Overland Park, Kansas Job Description Job Description Approximate duration January 15 – April 15 and\\or extended tax season June 15 - October 15 Experienced business and\\or individual tax return preparer Knowledge of TCJA and OBBB provisions Potential to work remote We use CCH cloud solutions - Access Tax, Document, and other productivity tools Vicinity of 435 and Antioch (near Corporate Woods) Company Description Accounting & Advisory Services, P.A. is a boutique CPA firm providing businesses and individuals with accounting and consulting services. We have clients across a broad spectrum of industries including: real estate, medical practices, manufacturing\\distribution, financial & professional services, retail, entertainment\\hospitality, and others. Company Description Accounting & Advisory Services, P.A. is a boutique CPA firm providing businesses and individuals with accounting and consulting services. We have clients across a broad spectrum of industries including: real estate, medical practices, manufacturing\\distribution, financial & professional services, retail, entertainment\\hospitality, and others. To apply: https://weworkremotely.com/remote-jobs/accounting-advisory-services-pa-seasonal-tax-preparer-prior-experience-required?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+      "skills": [
+        "Management and Finance"
+      ],
+      "url": "https://weworkremotely.com/remote-jobs/accounting-advisory-services-pa-seasonal-tax-preparer-prior-experience-required?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+      "posted_at": "Thu, 24 Dec 2026 02:00:49 +0000",
+      "raw_metadata": {
+        "type": "Full-Time",
+        "category": "Management and Finance"
+      },
+      "fetched_at": "2026-12-27T15:11:47.760872+00:00"
+    },
+    {
+      "external_id": "senior-consultant-business-process-management-supply-chain-management-heidelberg-164391",
+      "source": "arbeitnow",
+      "title": "(Senior) Consultant Business Process Management / Supply Chain Management (m/w/d)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "is_remote": false,
+      "engagement_type": "freelance",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Science, Pharma und Chemie, mit denen wir viel gemeinsam haben. Unser ausgezeichneter Ruf bei Hidden Champions öffnet Dir die Türen für anspruchsvolle Projekte mit einzigartigen Gestaltungsmöglichkeiten. Werde Teil einer der besten und verlässlichsten Beratungen und nutze vielfältige Entwicklungschancen. Als engagiertes Teammitglied kannst Du bei uns schnell Verantwortung übernehmen und über Dich hinauswachsen. Du triffst auf ein starkes Team, das zusammenhält und wirklich etwas bewegen will. Treiber wie Digitalisierung, Agilität, intelligente Prozesse, Organisation, neue Technologien und viele weitere lassen viele offene Fragen über, die nach Antworten und Strategien verlangen, um sich nachhaltig für zukünftige Markt- und Kundenanforderungen aufzustellen. Das Geschäftsfeld Business Process Management & Analytics der cbs unterstützt alle Ebenen unserer Kunden bei der Ableitung und Umsetzung von Strategien sowie der Definition von strategischen Zielbildern für Prozesse, Organisation und IT. Damit erreichen wir die Durchgängigkeit von Unternehmensstrategie bis hin zur operativen Umsetzung von Veränderungen im Unternehmen. Zum weiteren Ausbau unseres Geschäftsfelds suchen wir aktuell nach erfahrenen Consultants (m/w/d) aus dem Beratungsgeschäft sowie Prozessexperten (m/w/d) aus der Industrie. Was Dich erwartet Die Chance, die Zukunft von Weltmarktführern in abwechslungsreichen und herausfordernden Projekten nachhaltig mitzugestalten Analyse von Strategien und Prozessen zur Ableitung von Handlungsfeldern Entwicklung und Umsetzung nachhaltiger und kundenindividueller Optimierungsinitiativen Erarbeitung und Integration modernster IT-Lösungen und Analysemethoden z.B. durch Process Min",
+      "skills": [
+        "Business Process Management & Analytics (BPMA)"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-business-process-management-supply-chain-management-heidelberg-164391",
+      "posted_at": "2026-12-27T12:51:28+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Mid",
+          "fulltime permanent"
+        ]
+      },
+      "fetched_at": "2026-12-27T15:11:47.751500+00:00"
+    },
+    {
+      "external_id": "https://weworkremotely.com/remote-jobs/reframe-space-inc-full-cycle-sales-success-manager",
+      "source": "weworkremotely",
+      "title": "Full-Cycle Sales & Success Manager",
+      "company": "Reframe Space Inc.",
+      "location": "Anywhere in the World",
+      "is_remote": true,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Headquarters: California URL: http://www.reframespace.com Location: Flexible (must be able to work from a local coworking space) Travel: Occasional travel to the U.S. required About Us: We are a fast-growing startup in the fastest-growing segment of the office furniture space, innovating solutions to resolve the culture clash between open office environments and video conferencing areas. Profitable within six months, we are rapidly expanding our team and looking for an experienced sales professional who wants to be part of a company growing in sales and market share—not just relying on investor funding. This is an opportunity to shape our rapid growth and have real impact. Role Overview: We are seeking a Full-Cycle Sales & Success Manager to manage and close sales from a robust pipeline of pre-qualified leads. Your focus will be on aggressive yet professional follow-up, closing deals, and building long-term client relationships to ensure ongoing success. Key Responsibilities: Follow up with provided leads promptly and consistently to drive conversions. Manage the full sales process from initial contact to closing and post-sale client success. Build and maintain strong relationships with clients, ensuring satisfaction and repeat business. Present professionally to clients, communicating clearly and persuasively at near-native English levels. Balance persistence with professionalism, knowing when to follow up and when to give clients space. Collaborate with internal teams to ensure smooth onboarding and client support. Represent the company during occasional U.S. travel as needed. Requirements (Must-Have): Proven experience in B2B sales, preferably with U.S. clients. Ability to travel to the U.S. upon request. Native-level English proficiency, with professional presentation skills. Strong understanding of the full sales cycle and ability to close deals efficiently. Excellent relationship-building skills focused on long-term client success. Experience in software or ha",
+      "skills": [
+        "Sales and Marketing"
+      ],
+      "url": "https://weworkremotely.com/remote-jobs/reframe-space-inc-full-cycle-sales-success-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+      "posted_at": "Mon, 19 Oct 2026 23:56:15 +0000",
+      "raw_metadata": {
+        "type": "Full-Time",
+        "category": "Sales and Marketing"
+      },
+      "fetched_at": "2026-12-27T15:11:47.749671+00:00"
+    },
+    {
+      "external_id": "senior-consultant-sap-pp-ds-supply-chain-planning-heidelberg-36257",
+      "source": "arbeitnow",
+      "title": "(Senior) Consultant SAP PP/DS (m/w/d) Supply Chain Planning",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Science, Pharma und Chemie, mit denen wir viel gemeinsam haben. Unser ausgezeichneter Ruf bei Hidden Champions öffnet Dir die Türen für anspruchsvolle Projekte mit einzigartigen Gestaltungsmöglichkeiten. Werde Teil einer der besten und verlässlichsten Beratungen und nutze vielfältige Entwicklungschancen. Als engagiertes Teammitglied kannst Du bei uns schnell Verantwortung übernehmen und über Dich hinauswachsen. Du triffst auf ein starkes Team, das zusammenhält und wirklich etwas bewegen will. Als marktführende SAP Prozess- und Technologieberatung im Bereich Supply Chain Management bereiten wir unsere Kunden auf den Wandel der traditionellen Supply Chain Planung zur erweiterten, digitalen Supply Chain Planung vor. Hierbei gestalten, optimieren und transformieren wir unternehmensweite logistische Prozesse unserer Kunden mit Unterstützung neuester SAP Lösungen S/4 HANA (S/4 Supply Chain, S/4 Logistics, S/4 Manufacturing) und SAP Integrated Business Planning (IBP S&OP, IBP Demand Planning, IBP Inventory, IBP Response and Supply und IBP Supply Chain Control Tower). Wir unterstützen unsere Kunden bei der Konzeption und Umsetzung der unternehmensweiten, neuen Planungslandschaft. Wir suchen ab sofort SAP (Senior) Consultants (m/w/d) im Bereich PP/DS für unsere Standorte Heidelberg, Hamburg, Dortmund, München, Stuttgart, Berlin, Leipzig, Freiburg im Breisgau und Frankfurt. Was Dich erwartet Lösungsorientierte Prozessberatung großer Industrieunternehmen mit einem Schwerpunkt in der produzierenden Industrie Konzeption, Design und Implementierung von komplexen Planungsprozessen mit APO PP/DS und mit SAP S/4HANA embedded PP/DS Modellierung von effizienten Planungs- und Logistikprozessen ent",
+      "skills": [
+        "Manufacturing ERP"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-pp-ds-supply-chain-planning-heidelberg-36257",
+      "posted_at": "2026-12-27T12:51:28+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Mid",
+          "fulltime permanent"
+        ]
+      },
+      "fetched_at": "2026-12-27T15:11:47.736700+00:00"
+    },
+    {
+      "external_id": "https://weworkremotely.com/remote-jobs/expensify-customer-success-manager",
+      "source": "weworkremotely",
+      "title": "Customer Success Manager",
+      "company": "Expensify",
+      "location": "Anywhere in the World",
+      "is_remote": true,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Headquarters: San Francisco, CA URL: https://we.are.expensify.com/ Your Mission, Should You Choose To Accept Join our passionate team of customer experts to solve real-world problems and help people spend less time managing expenses and more time pursuing their real goals. As we revolutionize the way people manage their expenses, being part of the Expensify team means building the easiest, fastest, and most efficient platform to automate everything expense-related. Customer Success Management at Expensify Own a portfolio of our mid-market and enterprise customers, from onboarding through renewal and growth. You'll be the person enterprise customers trust to keep things running, and to spot the next opportunity before they've even asked. If you like turning usage data into revenue outcomes and holding your own in a C-suite conversation, this one's for you. As a Customer Success Manager, your responsibilities include: Building trusted relationships with senior stakeholders across finance, IT and operations, right up to the C-suite Owning the full account lifecycle, from onboarding through adoption, renewal and growth Spotting risk and configuration issues early, and proactively solving them Guiding customers through migrations and product rollouts, instilling confidence in the product and your ability to support them in any software transition within their tech stack Turning usage data into a clear account plan that ties activity back to revenue Driving adoption of Expensify's core products, including expense management, global reimbursement, Expensify Card and Travel Troubleshooting technical issues hands-on, from accounting integrations and card feeds to SSO and API workflows, and tracing each one to its root cause Acting as the bridge between customers and our product and engineering teams, translating customer feedback into something they can act on Managing renewals, upsell and cross-sell conversations, and holding your own in contract talks You'll be expected to",
+      "skills": [
+        "Customer Support"
+      ],
+      "url": "https://weworkremotely.com/remote-jobs/expensify-customer-success-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "posted_at": "Wed, 18 Nov 2026 21:56:22 +0000",
+      "raw_metadata": {
+        "type": "Full-Time",
+        "category": "Customer Support"
+      },
+      "fetched_at": "2026-12-27T15:11:47.734896+00:00"
+    },
+    {
+      "external_id": "senior-business-consultant-supply-chain-planning-heidelberg-308757",
+      "source": "arbeitnow",
+      "title": "Senior Business Consultant Supply Chain Planning (m/w/d)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Science, Pharma und Chemie, mit denen wir viel gemeinsam haben. Unser ausgezeichneter Ruf bei Hidden Champions öffnet Dir die Türen für anspruchsvolle Projekte mit einzigartigen Gestaltungsmöglichkeiten. Werde Teil einer der besten und verlässlichsten Beratungen und nutze vielfältige Entwicklungschancen. Als engagiertes Teammitglied kannst Du bei uns schnell Verantwortung übernehmen und über Dich hinauswachsen. Du triffst auf ein starkes Team, das zusammenhält und wirklich etwas bewegen will. Die Wertschöpfungskette ist das Rückgrat eines jeden Industrieunternehmens. Hier wird der Unterschied gemacht: Von der Beziehung zu den Zulieferern, über die Logistik und die Herstellung des eigentlichen Produktes, bis hin zur nachhaltigen Kundenbeziehung. Unsere Kunden haben diesen End-2-End Prozess über Jahrzehnte verfeinert und optimiert. Als marktführende Prozess- und Technologieberatung im Bereich Supply Chain Management helfen wir ihnen dabei, diesen auch in einer zukunftstragenden digitalen ganzheitlichen Target-Landscape durchgehend, resilient und innovativ als auch ergebniswirkend zu gestalten Wir suchen ab sofort mehrere Senior Consultants (m/w/d) im Bereich Supply Chain Planning aus dem Beratungsgeschäft sowie Prozessexperten aus der Industrie. Was Dich erwartet Die Chance, die Zukunft von Weltmarkführern in abwechslungsreichen und herausfordernden Projekten aktiv und nachhaltig mitzugestalten Prozessberatung im Bereich Supply Chain Planning, Logistics & Manufacturing, mit Fokus auf die taktische Planungsebene zur Unterstützung der Strategieumsetzung Eigenverantwortliche Durchführung von SCM Projekten bei großen national und international agierenden Industrieunternehmen Konzepti",
+      "skills": [
+        "Plan"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-business-consultant-supply-chain-planning-heidelberg-308757",
+      "posted_at": "2026-12-27T12:51:28+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Mid",
+          "fulltime permanent"
+        ]
+      },
+      "fetched_at": "2026-12-27T15:11:47.732902+00:00"
+    },
+    {
+      "external_id": "senior-principal-consultant-sap-ibp-supply-chain-planning-heidelberg-35128",
+      "source": "arbeitnow",
+      "title": "Senior / Principal Consultant SAP IBP (m/w/d) Supply Chain Planning",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Science, Pharma und Chemie, mit denen wir viel gemeinsam haben. Unser ausgezeichneter Ruf bei Hidden Champions öffnet Dir die Türen für anspruchsvolle Projekte mit einzigartigen Gestaltungsmöglichkeiten. Werde Teil einer der besten und verlässlichsten Beratungen und nutze vielfältige Entwicklungschancen. Als engagiertes Teammitglied kannst Du bei uns schnell Verantwortung übernehmen und über Dich hinauswachsen. Du triffst auf ein starkes Team, das zusammenhält und wirklich etwas bewegen will. Als marktführende SAP Prozess- und Technologieberatung im Bereich Supply Chain Management bereiten wir unsere Kunden auf den Wandel der traditionellen Supply Chain Planung zur erweiterten, digitalen Supply Chain Planung vor. Hierbei gestalten, optimieren und transformieren wir unternehmensweite logistische Prozesse unserer Kunden mit Unterstützung neuester SAP Lösungen S/4 HANA (S/4 Supply Chain, S/4 Logistics, S/4 Manufacturing) und SAP Integrated Business Planning (IBP S&OP, IBP Demand Planning, IBP Inventory, IBP Response and Supply und IBP Supply Chain Control Tower). Wir unterstützen unsere Kunden bei der Konzeption und Umsetzung der unternehmensweiten, neuen Planungslandschaft. Wir suchen ab sofort SAP Senior Consultants (m/w/d) im Bereich IBP (Integrated Business Planning) für unsere Standorte Heidelberg, Hamburg, Dortmund, München, Stuttgart, Berlin, Frankfurt, Düsseldorf und Freiburg. Was Dich erwartet Eigenverantwortliche Durchführung von SAP SCM Projekten bei großen national und international agierenden Industrieunternehmen Arbeiten mit zukunftssicheren, State of the Art- Planungstools Konzeption, Design und Implementierung von komplexen Planungsprozessen mit SAP IBP Konzeption ",
+      "skills": [
+        "Plan"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-principal-consultant-sap-ibp-supply-chain-planning-heidelberg-35128",
+      "posted_at": "2026-12-27T12:51:28+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Mid",
+          "fulltime permanent"
+        ]
+      },
+      "fetched_at": "2026-12-27T15:11:47.729559+00:00"
+    },
+    {
+      "external_id": "senior-consultant-global-e-invoicing-sap-fi-heidelberg-436836",
+      "source": "arbeitnow",
+      "title": "(Senior) Consultant Global E-invoicing SAP FI  (m/w/d)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Science, Pharma und Chemie, mit denen wir viel gemeinsam haben. Unser ausgezeichneter Ruf bei Hidden Champions öffnet Dir die Türen für anspruchsvolle Projekte mit einzigartigen Gestaltungsmöglichkeiten. Werde Teil einer der besten und verlässlichsten Beratungen und nutze vielfältige Entwicklungschancen. Als engagiertes Teammitglied kannst Du bei uns schnell Verantwortung übernehmen und über Dich hinauswachsen. Du triffst auf ein starkes Team, das zusammenhält und wirklich etwas bewegen will. Wir unterstützen unsere Kunden bei globalen SAP Rollouts und kennen die Herausforderungen und Konfliktpotentiale der lokalen Anforderungen durch legale Verpflichtungen und der Complianceanforderungen globaler Templates. Unser Lösungs- und Leistungsportfolio reicht von der Rollout-Begleitung und Steuerung von onPremise Lösungen auf Basis der SAP Document Compliance (eDocument) und Advanced Compliance Reporting Produkte der SAP bis hin zur Komplettauslagerung des Meldeprozesses über unser eigene Cloudlösung „cbs E-Invoice World Cloud“. Für unsere Kunden sind wir ein erfahrener, kompetenter und zuverlässiger Partner und agieren als strategische Schnittstelle zwischen den Prozessen des SAP ERP / S/4 Backends und den lokalen Partnern und Behörden. Für die die Umsetzung eigenständiger Projekte im Bereich E-Invoicing suchen wir Consultants (m/w/d) mit Fokus SAP FI. Was Dich erwartet Durchführung von SAP ERP bzw. S/4HANA Projekten im Bereich E-Invoicing Tracking und Validierung legaler Anforderungen im Bereich E-Invoicing, Legal Reporting oder E-Governance Know-How-Aufbau und Verwaltung legaler Anforderungen Option auf Teilprojektleitung von E-Invoicing Projekten im SAP ERP und S/4HANA Umfeld Was ",
+      "skills": [
+        "Managed Cloud Services"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-global-e-invoicing-sap-fi-heidelberg-436836",
+      "posted_at": "2026-12-27T12:51:28+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Mid",
+          "fulltime permanent"
+        ]
+      },
+      "fetched_at": "2026-12-27T15:11:47.726489+00:00"
+    },
+    {
+      "external_id": "senior-consultant-sap-security-heidelberg-410376",
+      "source": "arbeitnow",
+      "title": "Senior Consultant SAP Security (m/w/d)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Science, Pharma und Chemie, mit denen wir viel gemeinsam haben. Unser ausgezeichneter Ruf bei Hidden Champions öffnet Dir die Türen für anspruchsvolle Projekte mit einzigartigen Gestaltungsmöglichkeiten. Werde Teil einer der besten und verlässlichsten Beratungen und nutze vielfältige Entwicklungschancen. Als engagiertes Teammitglied kannst Du bei uns schnell Verantwortung übernehmen und über Dich hinauswachsen. Du triffst auf ein starkes Team, das zusammenhält und wirklich etwas bewegen will. Zum weiteren Ausbau unserer Beratungsorganisation suchen wir einen erfahrenen SAP Consultant (m/w/d), mit dem Schwerpunkt Security. Wir unterstützen unsere Kunden in der ganzheitlichen Realisierung von sicherheitsrelevanten Maßnahmen und agieren als Managed Security Service Provider mit starkem Fokus auf SAP Security auf Basis von NIST CSF2.0 Was Dich erwartet Konzeption und Implementierung maßgeschneideter Sicherheitslösungen für die hybriden SAP Systemlandschaften unserer Kunden Analyse von organisatorischen und technischen Reifegraden und Ableitung geeigneter Massnahmenpakete Beratung unserer Kunden im Bereich SAP Security Baseline, SAP SIEM, Get-Clean/Stay-Clean Initiativen und Compliance Anforderungen (NIS2) Pre-Sales Unterstützung in S/4HANA und RISE Projekten Mitwirkung bei Aus- und Aufbau unserer Security Organisation Aktive Mitwirkung in DSAG Arbeitskreisen Was wir uns wünschen Hochschulabschluss in BWL, (Wirtschafts-)Informatik, (Wirtschafts-)Ingenieurwesen oder vergleichbare Qualifikation Mehrjährige Projekterfahrung im Bereich SAP System Security Interdisziplinäre Erfahrungen im Zusammenspiel von SAP System Security und IT Security Kenntnisse der vorhandenen Frameworks, Control",
+      "skills": [
+        "Managed Cloud Services"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-security-heidelberg-410376",
+      "posted_at": "2026-12-27T12:51:28+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Mid",
+          "fulltime permanent"
+        ]
+      },
+      "fetched_at": "2026-12-27T15:11:47.723438+00:00"
+    },
+    {
+      "external_id": "remote-senior-consultant-sap-successfactors-employee-central-munchen-143412",
+      "source": "arbeitnow",
+      "title": "(Senior) Consultant SAP SuccessFactors – Employee Central (m/w/d)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Homeoffice",
+      "is_remote": true,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Science, Pharma und Chemie, mit denen wir viel gemeinsam haben. Unser ausgezeichneter Ruf bei Hidden Champions öffnet Dir die Türen für anspruchsvolle Projekte mit einzigartigen Gestaltungsmöglichkeiten. Werde Teil einer der besten und verlässlichsten Beratungen und nutze vielfältige Entwicklungschancen. Als engagiertes Teammitglied kannst Du bei uns schnell Verantwortung übernehmen und über Dich hinauswachsen. Du triffst auf ein starkes Team, das zusammenhält und wirklich etwas bewegen will. Was Dich erwartet Herausfordernde Projekte bei namhaften Kunden – weit über den Standard hinaus Projektvielfalt & sinnvolle Aufgaben mit Verantwortung von Anfang an Möglichkeit zur Weiterentwicklung (zum Senior Consultant oder Solution Architect) Perspektive auf cross-modulare Expertise oder eigene Implementation Tracks Ein starkes Expertenteam, flache Hierarchien & echte Zusammenarbeit Flexible Arbeitsbedingungen – remote, hybrid, eigenverantwortlich Hoher Gestaltungsspielraum & Vertrauen in Deine Kompetenz Was wir uns wünschen Erfahrung mit SAP SuccessFactors Employee Central, idealerweise zertifiziert Beratungskompetenz, Empathie & konzeptionelles Denken Freude an Teamarbeit & Weiterentwicklung Sehr gute Deutsch- und Englischkenntnisse Unsere Benefits: Aus- und Weiterbildung SAP- und Salesforce-Zertifizierungen, Competence Center-Tage, Fachspezifische Schulungen Betriebliche Gesundheitsförderung Zuschuss zur betrieblichen Altersvorsorge, Zusatzversicherungen, diverse Sportangebote wie Urban Sports Club, Yoga etc. Events Beratertage, Weihnachtsfeier, Sommerfest, Teamevents, Alumni-Treffen, Jubiläumsfeiern und -reisen Prämien Umsatzbeteiligungen, Prämienzahlungen für erfolgreich abgeschlo",
+      "skills": [
+        "HCM",
+        "Remote"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/remote-senior-consultant-sap-successfactors-employee-central-munchen-143412",
+      "posted_at": "2026-12-27T12:51:28+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Mid",
+          "fulltime permanent"
+        ]
+      },
+      "fetched_at": "2026-12-27T15:11:47.720563+00:00"
+    },
+    {
+      "external_id": "senior-consultant-sap-bi-im-application-management-support-heidelberg-225840",
+      "source": "arbeitnow",
+      "title": "(Senior) Consultant SAP BI (m/w/d) im Application Management Support",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Science, Pharma und Chemie, mit denen wir viel gemeinsam haben. Unser ausgezeichneter Ruf bei Hidden Champions öffnet Dir die Türen für anspruchsvolle Projekte mit einzigartigen Gestaltungsmöglichkeiten. Werde Teil einer der besten und verlässlichsten Beratungen und nutze vielfältige Entwicklungschancen. Als engagiertes Teammitglied kannst Du bei uns schnell Verantwortung übernehmen und über Dich hinauswachsen. Du triffst auf ein starkes Team, das zusammenhält und wirklich etwas bewegen will. Im Applikationssupport unterstützen wir als Lösungsanbieter unsere Kunden über den kompletten Lebenszyklus einer SAP-Systemlandschaft. Zur Verstärkung unseres Teams sind wir auf der Suche nach erfahrenen (Senior) Consultants in SAP Business Intelligence (m/w/d) im Application Management Support in Teil- oder Vollzeit. Was Dich erwartet Du analysierst technische BI-Applikationsprobleme im Detail (z.B. mittels Debuggings) auf der Suche nach Fehlerquellen (und deren Lösungen) Du überwachst BW-Prozessketten, korrigierst Fehler bei Abbrüchen und startest diese neu Du bearbeitest 3rd-Level-Support Tickets und bist für deren Nachverfolgung und Lösung zuständig. Du stehst in enger Abstimmung mit unseren Kunden und erstellst die dafür passende Spezifikationen für die technische Umsetzung. Du implementierst komplexe BI-Entwicklungsanforderungen im SAP Backend. Du optimierst und erweiterst bestehende BI-Applikationen. Du erweiterst ständig deine Fachkenntnisse im Bereich der neuen SAP-Business Intelligence Technologien. Was wir uns wünschen Hochschulabschluss in BWL, (Wirtschafts-)Informatik oder vergleichbare Qualifikation Umfangreiche Kenntnisse in SAP Business Intelligence auf (Senior-) Consultant",
+      "skills": [
+        "AMS"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-bi-im-application-management-support-heidelberg-225840",
+      "posted_at": "2026-12-27T12:51:28+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Mid",
+          "fulltime permanent"
+        ]
+      },
+      "fetched_at": "2026-12-27T15:11:47.717707+00:00"
+    },
+    {
+      "external_id": "senior-consultant-sap-ewm-fur-application-management-support-heidelberg-114932",
+      "source": "arbeitnow",
+      "title": "(Senior) Consultant SAP EWM für Application Management Support (m/w/d)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Science, Pharma und Chemie, mit denen wir viel gemeinsam haben. Unser ausgezeichneter Ruf bei Hidden Champions öffnet Dir die Türen für anspruchsvolle Projekte mit einzigartigen Gestaltungsmöglichkeiten. Werde Teil einer der besten und verlässlichsten Beratungen und nutze vielfältige Entwicklungschancen. Als engagiertes Teammitglied kannst Du bei uns schnell Verantwortung übernehmen und über Dich hinauswachsen. Du triffst auf ein starkes Team, das zusammenhält und wirklich etwas bewegen will. Im Applikationssupport unterstützen wir als Lösungsanbieter unsere Kunden über den kompletten Lebenszyklus einer SAP-Systemlandschaft, in Projekt- und in Betriebsphasen. Zum weiteren Ausbau des Geschäftsfeldes suchen wir aktuell erfahre (Senior) SAP EWM Consultants für Application Management Support (m/w/d) in Voll oder Teilzeit. Was Dich erwartet: Du implementierst komplexe Anforderungen im Customizing des Extended Warehouse Management (SAP EWM) Du übernimmst Projekt- bzw. Bedarfsbezogene Anpassungen des SAP-Standards im Bereich EWM Du analysierst technische Applikationsproblemen im Bereich EWM im Detail auf der Suche nach Fehlerquellen (und deren Lösungen) Du bearbeitest 3rd-Level-Support Tickets und bist für deren Nachverfolgung und Lösung zuständig in enger Abstimmung mit unseren Kunden erstellst du passende Spezifikationen und sorgst für die technische Umsetzung Durchführung von Präsentationen und Workshops bei Kunden und Interessenten Mitwirkung bei der Entwicklung des Geschäftsfelds im Bereich EWM Was wir uns wünschen: Sehr gutes Verständnis der gesamten Wertschöpfungskette sowie der betriebswirtschaftlichen und logistischen Zusammenhänge eines Unternehmens Branchenerfahrung in prod",
+      "skills": [
+        "AMS"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-ewm-fur-application-management-support-heidelberg-114932",
+      "posted_at": "2026-12-27T12:51:28+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Mid",
+          "fulltime permanent"
+        ]
+      },
+      "fetched_at": "2026-12-27T15:11:47.714903+00:00"
+    },
+    {
+      "external_id": "senior-learning-consultant-strategie-transformation-change-heidelberg-90451",
+      "source": "arbeitnow",
+      "title": "Senior Learning Consultant – Strategie, Transformation & Change (m/w/d)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "is_remote": false,
+      "engagement_type": "freelance",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Science, Pharma und Chemie, mit denen wir viel gemeinsam haben. Unser ausgezeichneter Ruf bei Hidden Champions öffnet Dir die Türen für anspruchsvolle Projekte mit einzigartigen Gestaltungsmöglichkeiten. Werde Teil einer der besten und verlässlichsten Beratungen und nutze vielfältige Entwicklungschancen. Als engagiertes Teammitglied kannst Du bei uns schnell Verantwortung übernehmen und über Dich hinauswachsen. Du triffst auf ein starkes Team, das zusammenhält und wirklich etwas bewegen will. Zur Verstärkung unseres Teams im Bereich Trainings Management suchen wir ab sofort eine:n Senior Consultant (m/w/d), der oder die mit didaktischem Know-how und Innovationsgeist unsere Kunden begeistert. Was Dich erwartet Du führst Analysen von Trainings- und Performance-Bedarfen durch und leitest konkrete Lernlösungen ab. Du entwickelst kreative und wirksame Trainingskonzepte – digital, blended oder klassisch. Dabei lässt du moderne Tools wie Articulate, SAP Enable Now, WhatFix und LMS/LXP-Systeme zum Einsatz kommen. Abhängig von Deiner Erfahrung führst Du internationale Teams unterschiedlicher Größe und koordinierst externe Partner. Du übernimmst du die Verantwortung für Arbeitsergebnisse und stellst die Qualität sicher. Du begleitest Veränderungsprozesse, die uns dabei unterstützen, alle relevanten Trends abzudecken und auch in der Zukunft ein attraktiver Arbeitgeber zu sein. Was wir uns wünschen Idealerweise bist Du Berater:in im SAP Umfeld und kennst SAP Projekte aus eigener Erfahrung. Mindestens vier Jahre Berufserfahrung im Trainingsmanagement oder Learning Consulting sowie Erfahrung in der Konzeption und Umsetzung digitaler und klassischer Trainingsformate. Ein abgeschlossenes relev",
+      "skills": [
+        "Transformation Management"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-learning-consultant-strategie-transformation-change-heidelberg-90451",
+      "posted_at": "2026-12-27T12:51:28+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Mid",
+          "fulltime permanent"
+        ]
+      },
+      "fetched_at": "2026-12-27T15:11:47.711991+00:00"
+    },
+    {
+      "external_id": "salesforce-crm-senior-consultant-heidelberg-258140",
+      "source": "arbeitnow",
+      "title": "Salesforce CRM (Senior) Consultant (m/w/d)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Science, Pharma und Chemie, mit denen wir viel gemeinsam haben. Unser ausgezeichneter Ruf bei Hidden Champions öffnet Dir die Türen für anspruchsvolle Projekte mit einzigartigen Gestaltungsmöglichkeiten. Werde Teil einer der besten und verlässlichsten Beratungen und nutze vielfältige Entwicklungschancen. Als engagiertes Teammitglied kannst Du bei uns schnell Verantwortung übernehmen und über Dich hinauswachsen. Du triffst auf ein starkes Team, das zusammenhält und wirklich etwas bewegen will. Gestalte mit uns deine und unsere Zukunft. Erfolg braucht beides: Persönlichkeiten, die für ihre Aufgaben brennen, und ein starkes Team. Hast du Lust, internationale Projekte federführend zu leiten? Dann werde Teil von uns! Wir geben unseren Mitarbeitenden die Möglichkeit, an anspruchsvollen Aufgaben zu wachsen. Gemeinsam entwickeln wir ihre besonderen Talente kontinuierlich weiter. Dabei können sie auf ein einzigartiges Gemeinschaftsgefühl im Team und unter Projektpartnern zählen. Stark durch Verschiedenheit und Verbundenheit. Zur Verstärkung unserer CRM-Beratungsorganisation suchen wir mehrere konzeptionell starke und umsetzungserfahrene Berater (m/w/d) mit Schwerpunkt in mindestens einem der CRM Bereiche Sales Cloud, Service Cloud, Marketing Cloud oder Community Cloud. Was dich erwartet Lösungsorientierte Prozess- und Technologieberatung für große Industrieunternehmen Durchführung von Salesforce CRM Projekten als Teilprojektleiter und/oder Berater Konzeption, Design, und Implementierung von Unternehmenslösungen auf Basis von Sales Cloud, Service Cloud, Marketing Cloud oder Community Cloud Kompetenter Ansprechpartner für unsere Kunden rund um das Thema Salesforce Customer Success Plattfo",
+      "skills": [
+        "CX Salesforce"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/salesforce-crm-senior-consultant-heidelberg-258140",
+      "posted_at": "2026-12-27T12:51:28+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Mid",
+          "fulltime permanent"
+        ]
+      },
+      "fetched_at": "2026-12-27T15:11:47.709189+00:00"
+    },
+    {
+      "external_id": "sap-technical-consultant-solution-architect-heidelberg-256901",
+      "source": "arbeitnow",
+      "title": "SAP Technical Consultant / Solution Architect (m/w/d)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Science, Pharma und Chemie, mit denen wir viel gemeinsam haben. Unser ausgezeichneter Ruf bei Hidden Champions öffnet Dir die Türen für anspruchsvolle Projekte mit einzigartigen Gestaltungsmöglichkeiten. Werde Teil einer der besten und verlässlichsten Beratungen und nutze vielfältige Entwicklungschancen. Als engagiertes Teammitglied kannst Du bei uns schnell Verantwortung übernehmen und über Dich hinauswachsen. Du triffst auf ein starkes Team, das zusammenhält und wirklich etwas bewegen will. Wir fangen da an, wo der SAP Standard endet - Im Bereich Business Application Technology beraten wir unsere Kunden im Rahmen der Transformation zu S/4HANA dabei, passende Zielarchitekturen aufzuzeigen sowie hybride Landschaften nachhaltig und flexibel zu entwickeln. Dabei setzen wir state-of-the-art Technologien wie ABAP, On-stack extensibility/ Cloud ABAP, RAP, HANA, OData oder SAPUI5 / Fiori ein. Wir agieren als Experte für komplexe IT-Landschaften und Pionier der Digitalen Transformation im Umfeld von S/4HANA und BTP bei namhaften Industriekunden. Zur Verstärkung unseres Teams suchen wir mehrere kommunikationsstarke SAP Technical Consultant / Solution Architects (m/w/d) an unseren Standorten Heidelberg, Hamburg, Dortmund, München, Freiburg, Raunheim und Stuttgart, die gerne in einem dynamischen Umfeld Verantwortung übernehmen. Was Dich erwartet SAP-Technologie-Beratung und Teilprojektleitung für den Technologie Stream in komplexen Transformationsprojekten und in globalen SAP S/4HANA-Template- und Rollout-Projekten Fachliche Führung des Technology Streams als Teilprojektleiter oder Solution Architect in großen SAP Projekten von der Vertriebsphase bis zum Go- Live Eigenständige Analyse fu",
+      "skills": [
+        "BAT"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/sap-technical-consultant-solution-architect-heidelberg-256901",
+      "posted_at": "2026-12-27T12:51:28+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Mid",
+          "fulltime permanent"
+        ]
+      },
+      "fetched_at": "2026-12-27T15:11:47.705120+00:00"
+    },
+    {
+      "external_id": "digital-architect-cloud-heidelberg-372859",
+      "source": "arbeitnow",
+      "title": "Digital Architect Cloud (m/w/d)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "is_remote": false,
+      "engagement_type": "freelance",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Science, Pharma und Chemie, mit denen wir viel gemeinsam haben. Unser ausgezeichneter Ruf bei Hidden Champions öffnet Dir die Türen für anspruchsvolle Projekte mit einzigartigen Gestaltungsmöglichkeiten. Werde Teil einer der besten und verlässlichsten Beratungen und nutze vielfältige Entwicklungschancen. Als engagiertes Teammitglied kannst Du bei uns schnell Verantwortung übernehmen und über Dich hinauswachsen. Du triffst auf ein starkes Team, das zusammenhält und wirklich etwas bewegen will. Der Geschäftsbereich Cloud Platform beschäftigt sich mit der Digitalisierung der Geschäftsprozesse unsere Kunden. Unabhängig von der aktuellen Systemarchitektur - ob Cloud, Hybrid oder On-Premise - die Beraterinnen und Berater planen gemeinsam mit den Kunden die End-to-End Architektur. Der Hauptfokus eines Digital Architects ist das tiefe Verständnis der Business-Prozesse unserer Kunden , um darauf passende Architekturen im Bereich Daten, Prozesse und Integration gemeinsam mit dem Kunden zu konzipieren und umzusetzen. Zur Verstärkung unseres Teams suchen wir mehrere kommunikationsstarke Digital Architect (m/w/d) an unseren Standorten Heidelberg, Hamburg, Dortmund, München, Freiburg, Raunheim und Stuttgart, die gerne in einem dynamischen Umfeld Verantwortung übernehmen. Was Dich erwartet SAP- und Non SAP Technologie-Beratung und Teilprojektleitung in komplexen digitalen Transformationsprojekten mit starken Cloud Footprint Fachliche Führung als Teilprojektleiter oder Digital Architect in komplexen, hybriden Unternehmensarchitekturen Eigenverantwortliches Arbeiten im Projektteam Eigenständige Analyse von funktionalen Anforderungen und Entwicklung von IT-Lösungskonzepten Konzeption und Realisi",
+      "skills": [
+        "Cloud Platform"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/digital-architect-cloud-heidelberg-372859",
+      "posted_at": "2026-12-27T12:51:28+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Mid",
+          "fulltime permanent"
+        ]
+      },
+      "fetched_at": "2026-12-27T15:11:47.700928+00:00"
+    },
+    {
+      "external_id": "senior-consultant-architect-sap-business-technology-platform-sap-btp-heidelberg-96585",
+      "source": "arbeitnow",
+      "title": "Senior Consultant / Architect SAP Business Technology Platform (SAP BTP) (m/w/d)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "is_remote": false,
+      "engagement_type": "freelance",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Science, Pharma und Chemie, mit denen wir viel gemeinsam haben. Unser ausgezeichneter Ruf bei Hidden Champions öffnet Dir die Türen für anspruchsvolle Projekte mit einzigartigen Gestaltungsmöglichkeiten. Werde Teil einer der besten und verlässlichsten Beratungen und nutze vielfältige Entwicklungschancen. Als engagiertes Teammitglied kannst Du bei uns schnell Verantwortung übernehmen und über Dich hinauswachsen. Du triffst auf ein starkes Team, das zusammenhält und wirklich etwas bewegen will. Der Geschäftsbereich Cloud Platform beschäftigt sich mit der Digitalisierung der Geschäftsprozesse unserer Kunden. Unabhängig von der aktuellen Systemarchitektur - ob Cloud, Hybrid oder On-Premise - die Beraterinnen und Berater planen gemeinsam mit den Kunden die End-to-End Architektur und entwickeln nutzerfreundliche Apps auf der SAP Business Technology Platform (ehemals SAP Cloud Platform). Dabei werden innovative technologische Ansätze wie z.B. Machine Learning genutzt, um die konkreten Herausforderungen unserer Kunden zu lösen. Zur Verstärkung unseres Teams im Bereich Cloud Platform, suchen wir an allen cbs Standorten Senior Consultants / Architekten (m/w/d) , die gerne Verantwortung übernehmen und in einem stark innovativen Umfeld arbeiten möchten. Was Dich erwartet Spannende Projekte im Bereich Digitalisierung von End-to-End Prozessen Design, Konfiguration und Implementierung von modernen SAP Anwendungen auf Basis von Business Technology Platform in Kombination mit anderen SAP Anwendungen Projekt- und Kundenverantwortung für cbs Projekte auf der Bereich Business Technology Platform Einsatz von neuen Technologien wie Business Technology Platform, HANA, SAPUI5, Machine Learning, Blockc",
+      "skills": [
+        "Cloud Platform"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-architect-sap-business-technology-platform-sap-btp-heidelberg-96585",
+      "posted_at": "2026-12-27T12:51:28+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Mid",
+          "fulltime permanent"
+        ]
+      },
+      "fetched_at": "2026-12-27T15:11:47.696676+00:00"
+    },
+    {
+      "external_id": "senior-consultant-sap-cloud-und-process-integration-heidelberg-464858",
+      "source": "arbeitnow",
+      "title": "Senior Consultant SAP Cloud und Process Integration (m/w/d)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Science, Pharma und Chemie, mit denen wir viel gemeinsam haben. Unser ausgezeichneter Ruf bei Hidden Champions öffnet Dir die Türen für anspruchsvolle Projekte mit einzigartigen Gestaltungsmöglichkeiten. Werde Teil einer der besten und verlässlichsten Beratungen und nutze vielfältige Entwicklungschancen. Als engagiertes Teammitglied kannst Du bei uns schnell Verantwortung übernehmen und über Dich hinauswachsen. Du triffst auf ein starkes Team, das zusammenhält und wirklich etwas bewegen will. Unsere Kunden beraten wir im Bereich Enterprise Integration umfassend beim Design und der Implementierung von system- und unternehmensübergreifenden Prozessen. Durch unsere langjährige Expertise und enge Zusammenarbeit mit SAP sowie unserer breiten Kundenbasis gehört die cbs zu den führenden deutschen Beratungsunternehmen im Bereich SAP-Integration. Zur Verstärkung unseres Teams suchen wir SAP Berater oder Entwickler (m/w/d) , die sich gezielt in Richtung Cloud Integration weiterentwickeln wollen. Was Dich erwartet Schnittstellendesign und -entwicklung auf Basis von SAP Integration Suite, SAP Cloud Integration, SAP API Management, SAP Event Mesh, SAP TPM und SAP Process Orchestration / SAP Process Integration Integration von Cloud-Anwendungen (SAP, Salesforce, Microsoft etc.), IoT-Services und externen Partnern Evaluierung von neuen SAP Technologien und Unterstützung des gezielten Know-how-Aufbaus Technische Beratung und Entwicklung in globalen SAP Einführungs- & Rolloutprojekten und Migrationsprojekten nach SAP Integration Suite Etablierung von KI im Integrationskontext: Neue Methoden und Tools für Schnittstellendesign, -entwicklung und -betrieb; Integration Design für Agentic AI Möglichk",
+      "skills": [
+        "Enterprise Integration"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-cloud-und-process-integration-heidelberg-464858",
+      "posted_at": "2026-12-27T12:51:28+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Mid",
+          "fulltime permanent"
+        ]
+      },
+      "fetched_at": "2026-12-27T15:11:47.692440+00:00"
+    },
+    {
+      "external_id": "senior-manager-sap-s-4hana-controlling-sap-co-heidelberg-133777",
+      "source": "arbeitnow",
+      "title": "(Senior) Manager –  SAP S/4HANA Controlling (SAP CO) (m/w/d)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Science, Pharma und Chemie, mit denen wir viel gemeinsam haben. Unser ausgezeichneter Ruf bei Hidden Champions öffnet Dir die Türen für anspruchsvolle Projekte mit einzigartigen Gestaltungsmöglichkeiten. Werde Teil einer der besten und verlässlichsten Beratungen und nutze vielfältige Entwicklungschancen. Als engagiertes Teammitglied kannst Du bei uns schnell Verantwortung übernehmen und über Dich hinauswachsen. Du triffst auf ein starkes Team, das zusammenhält und wirklich etwas bewegen will. Für unsere nationalen und internationalen Rollout-, Transformations- und Implementierungsprojekte im SAP S/4HANA Umfeld suchen wir aktuell nach Principal Consultants (m/w/d) sowie Managern (m/w/d) mit Schwerpunkt Controlling. Was Dich erwartet Planung, Steuerung, Durchführung und Kontrolle von internationalen SAP ERP & S/4HANA Implementierungs-, Transformations- und Rollout- Projekten mit Fokus auf Controlling Fachlicher Ansprechpartner bei der Definition von End-to-End Prozessen Implementierung neuer Lösungen und Strategien zur Optimierung der (globalen) SAP Systeme unserer Kunden Analyse, Gestaltung und Implementierung von Geschäftsprozessen Erkennen und proaktives Handling von Problemen, inkl. Erarbeitung von Lösungsvorschlägen unter Berücksichtigung wirtschaftlicher und kapazitätsrelevanter Gesichtspunkte Unterstützung im Presales und beim Auf- und Ausbau unserer Kundenbeziehungen Mitwirkung bei der Unternehmensentwicklung sowie der Weiterentwicklung unserer Projektmanagement-Methodik Je nach Rollen und Funktion: Führung und fachliche Weiterentwicklung von Teammitgliedern Was wir uns wünschen Erfolgreich abgeschlossenes Hochschulstudium (z.B. im Bereich BWL, Wirtschaftsinformatik, Wirt",
+      "skills": [
+        "Finance"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-manager-sap-s-4hana-controlling-sap-co-heidelberg-133777",
+      "posted_at": "2026-12-27T12:51:28+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Mid",
+          "fulltime permanent"
+        ]
+      },
+      "fetched_at": "2026-12-27T15:11:47.687877+00:00"
+    },
+    {
+      "external_id": "senior-consultant-sap-s-4hana-public-cloud-finance-heidelberg-406587",
+      "source": "arbeitnow",
+      "title": "(Senior) Consultant SAP S/4HANA Public Cloud Finance (w/m/d)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Science, Pharma und Chemie, mit denen wir viel gemeinsam haben. Unser ausgezeichneter Ruf bei Hidden Champions öffnet Dir die Türen für anspruchsvolle Projekte mit einzigartigen Gestaltungsmöglichkeiten. Werde Teil einer der besten und verlässlichsten Beratungen und nutze vielfältige Entwicklungschancen. Als engagiertes Teammitglied kannst Du bei uns schnell Verantwortung übernehmen und über Dich hinauswachsen. Du triffst auf ein starkes Team, das zusammenhält und wirklich etwas bewegen will. Wir gestalten die globalen SAP Lösungen renommierter Industrieunternehmen. Im Finanz- und Rechnungswesen beraten wir unsere Kunden umfassend auf ihrem Weg vom operativen SAP Rechnungswesen zur strategischen Unternehmensführung auf Basis von SAP S/4HANA. Zur Verstärkung unseres Teams suchen wir ab sofort einen (Senior) Consultant (w/m/d) SAP S/4HANA Public Cloud im Bereich Finance . Was Dich erwartet Lösungsorientierte Prozessberatung großer Industrieunternehmen mit einem Schwerpunkt in der produzierenden Industrie Innovative und anspruchsvolle Prozess- und Organisationsberatung zur Optimierung von Finanzprozessen im SAP S/4 HANA Public Cloud Umfeld Konzeption, Umsetzung und Modellierung effizienter Lösungsansätze mit SAP FI und CO Begleitung der Kunden bei nationalen und internationalen SAP S/4 HANA Public Cloud Projekten zur Optimierung von Finanzprozessen im SAP S/4 HANA Public Cloud Umfeld Was wir uns wünschen Beratungs- und Projekterfahrung im Bereich S/4HANA Public Cloud mit Schwerpunkt Finance und/oder Controlling Erfolgreich abgeschlossenes Hochschulstudium (z.B. im Bereich BWL, Wirtschaftsinformatik, Wirtschaftsingenieurwesen) oder vergleichbare Qualifikation Selbstständige und pro",
+      "skills": [
+        "Finance"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-s-4hana-public-cloud-finance-heidelberg-406587",
+      "posted_at": "2026-12-27T12:51:28+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Mid",
+          "fulltime permanent"
+        ]
+      },
+      "fetched_at": "2026-12-27T15:11:47.683257+00:00"
+    },
+    {
+      "external_id": "senior-consultant-sap-treasury-risk-management-heidelberg-648",
+      "source": "arbeitnow",
+      "title": "(Senior) Consultant (m/w/d) SAP Treasury & Risk Management",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Science, Pharma und Chemie, mit denen wir viel gemeinsam haben. Unser ausgezeichneter Ruf bei Hidden Champions öffnet Dir die Türen für anspruchsvolle Projekte mit einzigartigen Gestaltungsmöglichkeiten. Werde Teil einer der besten und verlässlichsten Beratungen und nutze vielfältige Entwicklungschancen. Als engagiertes Teammitglied kannst Du bei uns schnell Verantwortung übernehmen und über Dich hinauswachsen. Du triffst auf ein starkes Team, das zusammenhält und wirklich etwas bewegen will. Wir gestalten die globalen SAP Lösungen renommierter Industrieunternehmen. Im Finanz- und Rechnungswesen beraten wir unsere Kunden umfassend auf ihrem Weg vom operativen SAP Rechnungswesen zur strategischen Unternehmensführung auf Basis von SAP S/4HANA. Zur Verstärkung unseres Teams suchen wir ab sofort einen (Senior) Consultant (m/w/d) SAP Treasury & Risk Management für SAP Finance Projekte. ﻿ Was Dich erwartet Aktiver Support beim Aufbau eines Consulting-Teams für SAP Treasury and Risk Management Eine herausfordernde und abwechslungsreiche Tätigkeit in einem dynamischen Team Beratung und Implementierung von SAP Treasury und Hedge Management Lösungen Unterstützung bei der Integration von SAP TRM in bestehende IT-Landschaften Analyse und Optimierung von Geschäftsprozessen im Finanzbereich Durchführung von Workshops und Schulungen für Kunden Was wir uns wünschen Abgeschlossenes Studium im Bereich Wirtschaftswissenschaften, Informatik oder eine vergleichbare Qualifikation Mehrjährige Erfahrung in der Beratung sowie Implementierung des Moduls SAP Treasury und Risk Management, idealerweise als (Teil-)Projektleiter Ausgeprägte Fachkenntnisse im Bereich Finanzinstrumente (Devisen, Gelhandel, Der",
+      "skills": [
+        "Finance"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-treasury-risk-management-heidelberg-648",
+      "posted_at": "2026-12-27T12:51:28+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Mid",
+          "fulltime permanent"
+        ]
+      },
+      "fetched_at": "2026-12-27T15:11:47.678916+00:00"
+    },
+    {
+      "external_id": "senior-consultant-change-management-heidelberg-5396",
+      "source": "arbeitnow",
+      "title": "(Senior) Consultant Change Management (m/w/d)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "is_remote": false,
+      "engagement_type": "freelance",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Science, Pharma und Chemie, mit denen wir viel gemeinsam haben. Unser ausgezeichneter Ruf bei Hidden Champions öffnet Dir die Türen für anspruchsvolle Projekte mit einzigartigen Gestaltungsmöglichkeiten. Werde Teil einer der besten und verlässlichsten Beratungen und nutze vielfältige Entwicklungschancen. Als engagiertes Teammitglied kannst Du bei uns schnell Verantwortung übernehmen und über Dich hinauswachsen. Du triffst auf ein starkes Team, das zusammenhält und wirklich etwas bewegen will. Zur Verstärkung unseres Teams des Competence Centers Change Management suchen wir ab sofort eine(n) (Senior) Consultant Change-Management (m/w/d). Wir fördern eine offene und inklusive Arbeitskultur. Vielfalt ist bei uns willkommen und wir suchen jemanden, der unser Team mit neuen Ideen bereichert. Wir suchen Menschen, die mitdenken, mitgestalten und mitlernen wollen – nicht nur Lebensläufe, die perfekt auf die Stelle passen. Was Dich erwartet Du analysierst Auswirkungen organisatorischer Veränderungen im Zuge von SAP-Projekten, mit einem guten Gespür für die Bedürfnisse der relevanten Stakeholder Du definierst Change Konzepte, fährst Analysen, prüfst die Readiness und implementierst konkrete Maßnahmen anhand der Change Impact Analyse Du verantwortest die Planung, Moderation und Durchführung von Workshops und steuerst Kommunikationsaktivitäten. Du entwickelst und förderst den Aufbau von High-Performance Teams in Projekten Anhand ausgewählter KPI trackst du, ob die umgesetzten Change Maßnahmen den gewünschten Effekt haben und die Akzeptanz steigt Abhängig von Deiner Erfahrung führst Du internationale Teams unterschiedlicher Größe und übernimmst Verantwortung für Arbeitsergebnisse im Rahmen ",
+      "skills": [
+        "Transformation Management"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-change-management-heidelberg-5396",
+      "posted_at": "2026-12-27T12:51:28+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Mid",
+          "fulltime permanent"
+        ]
+      },
+      "fetched_at": "2026-12-27T15:11:47.674720+00:00"
+    },
+    {
+      "external_id": "manager-data-analytics-consulting-heidelberg-445654",
+      "source": "arbeitnow",
+      "title": "Manager (m/w/d) Data & Analytics Consulting",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Science, Pharma und Chemie, mit denen wir viel gemeinsam haben. Unser ausgezeichneter Ruf bei Hidden Champions öffnet Dir die Türen für anspruchsvolle Projekte mit einzigartigen Gestaltungsmöglichkeiten. Werde Teil einer der besten und verlässlichsten Beratungen und nutze vielfältige Entwicklungschancen. Als engagiertes Teammitglied kannst Du bei uns schnell Verantwortung übernehmen und über Dich hinauswachsen. Du triffst auf ein starkes Team, das zusammenhält und wirklich etwas bewegen will. Dein Start in eine erfolgreiche Zukunft - Tiefe Einblicke gewinnen, praktische Erfahrungen sammeln, Expertenwissen generieren. Wir bereiten unsere Nachwuchskräfte mit einem Direkteinstieg auf eine Karriere in der SAP Beratung vor. Für den Bereich Advanced Analytics suchen wir engagierte und hochqualifizierte Manager (m/w/d) im Bereich Data & Analytics Consulting. ﻿ ﻿ Was Dich erwartet Spitzenprojekte: Gestaltung transformativer Themen, hochwirksamen Daten- und Analyseinitiativen mit führenden Kunden (z.B. Weltmarktführer) Wachstumsmöglichkeiten: Klare Wege für persönliche und berufliche Entwicklung in einem schnelllebigen, innovationsgetriebenen Umfeld Kollaboratives Ökosystem: Teil eines Teams leidenschaftlicher BI-, Daten- und Analyseexperten, die sich dem Wissensaustausch und der Exzellenz verschrieben haben Anerkennung und Einfluss: Glänze als Teil des Teams und als Individuum – wo Beiträge gefeiert werden, Zusammenarbeit gedeiht und Engagement wirklich belohnt wird Was wir uns wünschen Exzellente Führungskompetenz: Nachgewiesene Fähigkeit, End-to-End-Kundenprojekte zu leiten und Vertrauen sowie Zusammenarbeit zwischen LoB- und IT-Teams zu fördern Analytische Expertise: Tiefes Verständ",
+      "skills": [
+        "Business Analytics & Planning (BI)"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/manager-data-analytics-consulting-heidelberg-445654",
+      "posted_at": "2026-12-27T12:51:28+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Mid",
+          "fulltime permanent"
+        ]
+      },
+      "fetched_at": "2026-12-27T15:11:47.670435+00:00"
+    },
+    {
+      "external_id": "senior-consultant-sap-basis-technology-heidelberg-390897",
+      "source": "arbeitnow",
+      "title": "Senior Consultant SAP Basis Technology (m/w/d)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Science, Pharma und Chemie, mit denen wir viel gemeinsam haben. Unser ausgezeichneter Ruf bei Hidden Champions öffnet Dir die Türen für anspruchsvolle Projekte mit einzigartigen Gestaltungsmöglichkeiten. Werde Teil einer der besten und verlässlichsten Beratungen und nutze vielfältige Entwicklungschancen. Als engagiertes Teammitglied kannst Du bei uns schnell Verantwortung übernehmen und über Dich hinauswachsen. Du triffst auf ein starkes Team, das zusammenhält und wirklich etwas bewegen will. SAP-Systemlandschaften werden immer komplexer, die Anforderungen an Performance, Verfügbarkeit und Sicherheit steigen stetig. Als globaler Lösungsanbieter bieten wir umfassende SAP Basis Services für das gesamte SAP Produktportfolio. Zur Verstärkung unseres Teams suchen wir ab sofort erfahrene SAP Berater / Consultants (m/w/d) im Bereich SAP Basis Technology . Was Dich erwartet Innovative Projekte im onPremise und Cloudumfeld Technische Konzeption komplexer SAP Architekturen Evaluierung von neuen Technologien und Unterstützung des gezielten Know-how-Aufbaus Beratung und Durchführung von SAP Systemmigrationen (Relokation, OS/DB Migrationen, HANA) Aktive Mitwirkung beim Know-how-Auf- und Ausbau im Bereich SAP Basis Technology Beratung und Durchführung von Systemoptimierungen (u.a. SAP Security, Performance, Mobility, UIX) Dynamisches und engagiertes Team Schulung und Coaching von interdisziplinärem Fachwissen und methodischer Vorgehensweise Was wir uns wünschen Mehrjährige Berufserfahrung im Bereich SAP Basis und Know-how in SAP Architekturen Relevante Kenntnisse in den Bereichen Unix-, Windows und Datenbankadministration Programmierung von Vorteil Interesse und Erfahrung im Umgang mit aktue",
+      "skills": [
+        "Basis"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-basis-technology-heidelberg-390897",
+      "posted_at": "2026-12-27T12:51:28+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Mid",
+          "fulltime permanent"
+        ]
+      },
+      "fetched_at": "2026-12-27T15:11:47.666296+00:00"
+    },
+    {
+      "external_id": "172108",
+      "source": "jobicy",
+      "title": "Account Manager (Remote - Mexico)",
+      "company": "Housecall Pro",
+      "location": "Mexico",
+      "is_remote": true,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": "USD",
+      "description": "Why Housecall Pro ? Help us build solutions that build better lives. At Housecall Pro, we show up to work every day to make a difference for real people: the home service professionals that support America’s 100 million homes. We’re all about the Pro, and dedicate our days to helping them streamline operations, scale their businesses, and—ultimately—save time so they can be with their families and live well. While our headquarters are based in Denver, Colorado, our team spans the globe, with teammates across Brazil, Poland, the Philippines, Mexico, and beyond. We care deeply about our customers and foster a culture where our company, people and Pros grow and succeed together—no matter where they’re based. Leadership is as focused on growing team members’ careers as they expect their teams to be on creating solutions for Pros. We also offer: Paid holidays and flexible, take-it-as-you-need-it paid time off A culture built on innovation that values big ideas, no matter where they come from Role Overview: As an Associate, Account Management, you oversee and manage relationships with high-value Pros, ensuring their continued success and growth. You focus on supporting existing accounts, driving account expansion, and selling add-on products to maximize revenue potential. With a portfolio of approximately 100–130 Pros, you build strong, trust-based relationships by delivering consultative, tailored solutions aligned to each Pro’s business goals. You take a proactive, customer-focused approach to retention, identifying opportunities to increase engagement, strengthen partnerships, and drive measurable growth across your book of business. Our team is passionate, empathetic, hard working, and above all else focused on improving the lives of our service professionals (our Pros). Our success is their success. What you do each day: Establish, manage, and nurture long-term relationships with Pros to drive engagement, satisfaction, and account growth Serve as the primary point of",
+      "skills": [
+        "Customer Support & Success"
+      ],
+      "url": "https://jobicy.com/jobs/172108-account-manager-remote-mexico-2",
+      "posted_at": "2026-12-27T07:32:06+00:00",
+      "raw_metadata": {
+        "jobType": [
+          "Contract"
+        ],
+        "jobLevel": "Any"
+      },
+      "fetched_at": "2026-12-27T15:11:47.662089+00:00"
+    },
+    {
+      "external_id": "entwickler-sap-global-trade-services-gts-heidelberg-435396",
+      "source": "arbeitnow",
+      "title": "Entwickler SAP Global Trade Services (GTS) (m/w/d)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Science, Pharma und Chemie, mit denen wir viel gemeinsam haben. Unser ausgezeichneter Ruf bei Hidden Champions öffnet Dir die Türen für anspruchsvolle Projekte mit einzigartigen Gestaltungsmöglichkeiten. Werde Teil einer der besten und verlässlichsten Beratungen und nutze vielfältige Entwicklungschancen. Als engagiertes Teammitglied kannst Du bei uns schnell Verantwortung übernehmen und über Dich hinauswachsen. Du triffst auf ein starkes Team, das zusammenhält und wirklich etwas bewegen will. Wir fangen da an, wo der SAP Standard endet - Im Bereich Business Application Technology beraten wir unsere Kunden im Rahmen des SAP Global Trade Services Management und Compliance dabei, passende Zielarchitekturen aufzuzeigen sowie hybride Landschaften nachhaltig und flexibel zu entwickeln. Dabei setzen wir state-of-the-art Technologien wie ABAP, On-stack extensibility, RAP, HANA, OData oder SAPUI5 / Fiori ein. Wir agieren als Experte für komplexe IT-Landschaften und Pionier der Digitalen Transformation im Umfeld von SAP Global Trade Services, edition for SAP HANA (SAP GTS e4H) bei namhaften Industriekunden. Zur Verstärkung unseres Teams suchen wir mehrere kommunikationsstarke SAP GTS Technical Consultants / SAP Solution Architects (m/w/d), die gerne in einem dynamischen Umfeld Verantwortung übernehmen. Was Dich erwartet SAP-Technologie-Beratung und Teilprojektleitung für den Technologie Stream in komplexen Transformationsprojekten und in globalen SAP GTS Projekten Fachliche Führung des Technology Streams als Teilprojektleiter oder Solution Architect in großen SAP Projekten von der Vertriebsphase bis zum Go- Live Eigenständige Analyse funktionaler Kunden- Anforderungen, Konzeptionierung u",
+      "skills": [
+        "GTS"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/entwickler-sap-global-trade-services-gts-heidelberg-435396",
+      "posted_at": "2026-12-27T12:51:28+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Mid",
+          "fulltime permanent"
+        ]
+      },
+      "fetched_at": "2026-12-27T15:11:47.660034+00:00"
+    },
+    {
+      "external_id": "172129",
+      "source": "jobicy",
+      "title": "Freelance Motion Designer",
+      "company": "HUSH",
+      "location": "USA",
+      "is_remote": true,
+      "engagement_type": "freelance",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Role: Freelance Motion Designer Level: Mid-level Supervisor: Art Director/Design Director Who we are: We are a team of Proactive, Respectful, Communicative, Candid and Curious leaders seeking new team members who share our values. We are world-class experience designers, technologists, strategic thinkers and creators assembled to develop global design projects for adventurous, industry-changing Fortune 500 companies. Who you are: You support all forms of creativity with a strategic mind that can solve problems and take on complex challenges. You’ve got a track record of performance, a personal drive to do right, do better, and to challenge yourself. You have an authentic interest in creativity, technology, and design and you love to make, make, make! Role Overview: As a HUSH Motion Designer, you can balance workloads in various stages of production or pitch depending on the size and scale of your projects. You are communicative with your teammates and practice proven organizational and communication skills. In addition, you can articulate specific visions and opinions that help internal teams progress on a daily basis. Naturally, your portfolio of work rocks and shows a diversity of mediums and interests. Focus: 80% making, and execution; 20% learning, and concepting Key Responsibilities •Collaborate with your teammates, inspire them and always seek knowledge. •Work with the design, production and technology teams to deliver on project needs. •Build trusted relationships with your teammates through communication and empathy. •Find inspiration and help develop creative concepts with the greater team. •Help refine presentation decks and project details. •Discuss and be eager for feedback on design. Be nimble, and able to pivot. Evaluation: Semi-annual meetings reviewing progress across core responsibilities, professional, and personal goals. Requirements: •3-5+ years of design experience in a high-paced design agency or corporation. •Bachelor’s degree, or equivalent w",
+      "skills": [
+        "Creative & Design"
+      ],
+      "url": "https://jobicy.com/jobs/172129-freelance-motion-designer",
+      "posted_at": "2026-12-27T09:32:01+00:00",
+      "raw_metadata": {
+        "jobType": [
+          "Contract"
+        ],
+        "jobLevel": "Director"
+      },
+      "fetched_at": "2026-12-27T15:11:47.655814+00:00"
+    },
+    {
+      "external_id": "senior-consultant-sap-authorizations-berechtigungen-in-voll-oder-teilzeit-freiburg-im-breisgau-343390",
+      "source": "arbeitnow",
+      "title": "(Senior) Consultant SAP Authorizations / Berechtigungen (m/w/d) in Voll- oder Teilzeit",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Freiburg im Breisgau, Baden-Württemberg, Deutschland",
+      "is_remote": false,
+      "engagement_type": "freelance",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Science, Pharma und Chemie, mit denen wir viel gemeinsam haben. Im Geschäftsfeld SAP Authorizations bieten wir unseren Kunden innovative und hochindividuelle Konzeptlösungen für die Administration der Berechtigungen in ihren Systemlandschaften. Unser Expertenteam unterstützt Kunden auf verschiedenste Art und Weise auf der Suche nach der jeweils optimalen Lösung. Unsere ganzheitliche Betrachtung der Berechtigungskonzepte bringt Systemsicherheit, Audit-Compliance und eine möglichst optimierte User Experience mit ein. Den IT-Teams unserer Kunden bieten wir Support bei einer großen Vielfalt von Systemen und SAP-Technologien, von klassischen ECC-Systemen bis zu den neuesten SAP Public Cloud-Versionen, inklusive S/4 HANA, SAP Analytics Cloud, GTS, u.v.m. Eine weitere Stärke unseres Teams ist das Fortbildungsangebot für Administrationsteams, Key-Usern, SAP-Moduls SpezialistInnen, und weitere InteressentInnen. Zur Verstärkung unseres Teams suchen wir derzeit mehrere Beraterpersönlichkeiten (m/w/d) mit Erfahrung im Bereich SAP-Berechtigungen , die sich sowohl für klassische als auch für innovative SAP-Technologien begeistern und die Chance nutzen möchten, mit uns zusammen die Gestaltung der Kundenlösungen der Zukunft voranzubringen. Was Dich erwartet Erstellung von prozessübergreifenden SAP Berechtigungskonzepten für SAP Systeme diverser Art (vorrangig S/4 und ECC-Systeme, jedoch auch BW, HCM, GTS, EWM, etc.) Umfangreiche Analyse von bestehenden SAP Berechtigungskonzepten Umsetzung des technischen Rollen-Customizing nach Anforderungen des Kunden Behebung von Berechtigungsproblemen: Ursachenforschung, Erstellung und Umsetzung von Lösungsvorschlägen Wartung von bestehenden Rollenkonzepten",
+      "skills": [
+        "Authorizations"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-authorizations-berechtigungen-in-voll-oder-teilzeit-freiburg-im-breisgau-343390",
+      "posted_at": "2026-12-27T12:51:28+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Mid",
+          "fulltime permanent"
+        ]
+      },
+      "fetched_at": "2026-12-27T15:11:47.654117+00:00"
+    },
+    {
+      "external_id": "172138",
+      "source": "jobicy",
+      "title": "People Operations Specialist - Regional",
+      "company": "BJAK",
+      "location": "Hong Kong",
+      "is_remote": true,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform in Southeast Asia. Today, we are expanding ways to help people in the region — this includes spending, saving, investing, exchanging, travelling, and more. Our mission is help people get more from their money every day. We have teams working around the world, with over 20 nationalities from our offices and remotely, who truly enjoys their work. We are looking for the most talented and driven people we can find. We are looking for people who work for their passion, not counting hours. Who loves building great next-generation products, not status quo. Who cares about redefining how everyone around us can get the best financial applications, not for an exclusive few. If you're this person, we'd love to talk to you. About the Role We are looking for a People Operations Specialist - Regional to manage day-to-day HR operations for employees across multiple countries. You will work across payroll, EOR and HR vendors, onboarding and offboarding, employee records, and local employment requirements. The role currently supports approximately 15-20 countries and will expand as BJAK grows into new markets. What You Will Be Doing Manage monthly payroll operations across multiple countries, including payroll inputs, changes, deductions, validation and reconciliation. Coordinate with EOR, payroll and HR service providers to ensure employees are paid accurately and on time. Manage employee onboarding, contract changes, transfers and offboarding across different countries. Maintain accurate employee records, employment documents and HR system data. Manage day-to-day EOR and HR vendor operations, including employee cases, invoices, service issues and escalati",
+      "skills": [
+        "HR & Recruiting"
+      ],
+      "url": "https://jobicy.com/jobs/172138-people-operations-specialist-regional",
+      "posted_at": "2026-12-27T10:40:28+00:00",
+      "raw_metadata": {
+        "jobType": [
+          "Full-Time"
+        ],
+        "jobLevel": "Any"
+      },
+      "fetched_at": "2026-12-27T15:11:47.634961+00:00"
+    },
+    {
+      "external_id": "senior-consultant-sap-analytics-cloud-sap-business-data-cloud-sap-bdc-heidelberg-374909",
+      "source": "arbeitnow",
+      "title": "Senior Consultant SAP Analytics Cloud/ SAP Business Data Cloud (m/w/d) SAP BDC",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Science, Pharma und Chemie, mit denen wir viel gemeinsam haben. Unser ausgezeichneter Ruf bei Hidden Champions öffnet Dir die Türen für anspruchsvolle Projekte mit einzigartigen Gestaltungsmöglichkeiten. Werde Teil einer der besten und verlässlichsten Beratungen und nutze vielfältige Entwicklungschancen. Als engagiertes Teammitglied kannst Du bei uns schnell Verantwortung übernehmen und über Dich hinauswachsen. Du triffst auf ein starkes Team, das zusammenhält und wirklich etwas bewegen will. Im Bereich Analytics gestalten wir globale Reporting- und Planungslösungen für unsere Industriekunden. Die SAP Analytics Cloud/ SAP Business Data Cloud﻿ nimmt eine zentrale Rolle auf auf dem Weg zur Data-driven Company ein. Zur Verstärkung unseres Teams suchen wir mehrere Beraterpersönlichkeiten (m/w/d) aus dem Bereich Analytics, die sich für neue SAP-Technologien begeistern und die Chance nutzen möchten, unsere Beraterteams bei der Gestaltung innovativer Kundenlösungen zu verstärken. Was Dich erwartet Du entwickelst innovative Business Analytics Konzepte, Strategien und Lösungen bei renommierten Industriekunden im (inter-)nationalen Kontext Du berätst Kunden bei globalen Reporting- und Planungsprojekten: von der Anforderungsanalyse über die technische Konzeption bis hin zur Implementierung Du transformierst historisch gewachsene Reporting- und Planungslösungen und optimierst diese durch den Einsatz von SAP Analytics Cloud/ SAP Business Data Cloud﻿ Du übernimmst als erfahrener Senior Berater Projektverantwortung, unterstützt im Presales und vertiefst unsere Kundenbeziehungen Was wir uns wünschen Hochschulabschluss in BWL, (Wirtschafts-)Informatik oder vergleichbare Qualifikation Projekterf",
+      "skills": [
+        "Business Analytics & Planning (BI)"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-analytics-cloud-sap-business-data-cloud-sap-bdc-heidelberg-374909",
+      "posted_at": "2026-12-27T12:51:28+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Mid",
+          "fulltime permanent"
+        ]
+      },
+      "fetched_at": "2026-12-27T15:11:47.633355+00:00"
+    },
+    {
+      "external_id": "172139",
+      "source": "jobicy",
+      "title": "People Operations Associate - Regional",
+      "company": "BJAK",
+      "location": "China",
+      "is_remote": true,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform in Southeast Asia. Today, we are expanding ways to help people in the region — this includes spending, saving, investing, exchanging, travelling, and more. Our mission is help people get more from their money every day. We have teams working around the world, with over 20 nationalities from our offices and remotely, who truly enjoys their work. We are looking for the most talented and driven people we can find. We are looking for people who work for their passion, not counting hours. Who loves building great next-generation products, not status quo. Who cares about redefining how everyone around us can get the best financial applications, not for an exclusive few. If you're this person, we'd love to talk to you. About the Role We are looking for a People Operations Associate - Regional to manage day-to-day HR operations for employees across multiple countries. You will work across payroll, EOR and HR vendors, onboarding and offboarding, employee records, and local employment requirements. The role currently supports approximately 15-20 countries and will expand as BJAK grows into new markets. What You Will Be Doing Manage monthly payroll operations across multiple countries, including payroll inputs, changes, deductions, validation and reconciliation. Coordinate with EOR, payroll and HR service providers to ensure employees are paid accurately and on time. Manage employee onboarding, contract changes, transfers and offboarding across different countries. Maintain accurate employee records, employment documents and HR system data. Manage day-to-day EOR and HR vendor operations, including employee cases, invoices, service issues and escalatio",
+      "skills": [
+        "HR & Recruiting"
+      ],
+      "url": "https://jobicy.com/jobs/172139-people-operations-associate-regional",
+      "posted_at": "2026-12-27T10:40:30+00:00",
+      "raw_metadata": {
+        "jobType": [
+          "Full-Time"
+        ],
+        "jobLevel": "Any"
+      },
+      "fetched_at": "2026-12-27T15:11:47.629201+00:00"
+    },
+    {
+      "external_id": "senior-consultant-sap-gts-heidelberg-369097",
+      "source": "arbeitnow",
+      "title": "(Senior Consultant) SAP GTS (m/w/d)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Science, Pharma und Chemie, mit denen wir viel gemeinsam haben. Unser ausgezeichneter Ruf bei Hidden Champions öffnet Dir die Türen für anspruchsvolle Projekte mit einzigartigen Gestaltungsmöglichkeiten. Werde Teil einer der besten und verlässlichsten Beratungen und nutze vielfältige Entwicklungschancen. Als engagiertes Teammitglied kannst Du bei uns schnell Verantwortung übernehmen und über Dich hinauswachsen. Du triffst auf ein starkes Team, das zusammenhält und wirklich etwas bewegen will. cbs Corporate Business Solutions hat sich als internationale Unternehmensberatung auf globale Geschäftslösungen für Industrieunternehmen spezialisiert. Materna und cbs verfügen über ein einzigartiges Beratungsportfolio: Zollfachliche Expertise, kombiniert mit umfassendem Prozesswissen im Außenhandel und technischem Know-how zur Nutzung von SAP GTS als globale Außenhandelslösung. Zur Verstärkung unseres Teams suchen wir an unseren Standorten Heidelberg, Hamburg, Dortmund, München und Stuttgart SAP Berater / Consultants (m/w/d) mit Erfahrung im Außenhandel und/oder Logistik. Was Dich erwartet Konzeption, Design, Implementierung und internationale Rollouts von Unternehmenslösungen für den Außenhandel mit Fokus SAP GTS Optimierung von Außenhandelsprozessen Entwicklung erstklassiger GTS Strategien und Lösungen für unsere Kunden Aufbau des Knowledge Managements sowie Aufbereitung der Global Trade Leading Practices und Weiterentwicklung des Competence Centers Was wir uns wünschen Hochschulabschluss in BWL, (Wirtschafts-) Informatik, Logistik oder vergleichbare Qualifikation SAP Anwendungsexperte aus der Industrie oder relevante Berufserfahrung als SAP Modulverantwortlicher im Bereich Logistik (Ve",
+      "skills": [
+        "GTS"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-gts-heidelberg-369097",
+      "posted_at": "2026-12-27T12:51:28+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Mid",
+          "fulltime permanent"
+        ]
+      },
+      "fetched_at": "2026-12-27T15:11:47.627609+00:00"
+    },
+    {
+      "external_id": "50068986",
+      "source": "hackernews",
+      "title": "HN: Irash Tech",
+      "company": "Irash Tech",
+      "location": "Remote",
+      "is_remote": true,
+      "engagement_type": "freelance",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Irash Tech | Business Development Manager (Freelance, Commission-only) | REMOTE (Worldwide) | Contract Irash Tech is a small AI-focused development agency based in Hyderabad, India. We build web apps (Next.js, React, Node), mobile apps (React Native/Expo) and AI automation (LLM integrations, RAG, document processing, n8n/Python workflows) for startups and small businesses. I'm the founder, an engineer with 7+ years in full-stack and AI, and I handle scoping and delivery. I'm looking for people anywhere in the world who can find and close clients in their own market. - 15% of project value on every client you close, paid within 14 days of client payment - 12 months of commission on repeat work from clients you bring - Commission-only, no base salary. Non-exclusive, so it works alongside your other work - You own the client relationship and negotiation; final quotes are approved by us Good fit: you know founders, SMBs or agencies that need software built, and you've sold software, dev or digital services before. Apply: https://www.irashtech.com/careers/business-development-manag... Or email hello@irashtech.com with a short note on one deal you've closed.",
+      "skills": [],
+      "url": "https://news.ycombinator.com/item?id=50068986",
+      "posted_at": "2026-10-13T09:31:19Z",
+      "raw_metadata": {
+        "story_title": "Ask HN: Who is hiring? (October 2026)",
+        "author": "adi_singh_21"
+      },
+      "fetched_at": "2026-12-27T15:11:47.625100+00:00"
+    },
+    {
+      "external_id": "172140",
+      "source": "jobicy",
+      "title": "People Operations Coordinator",
+      "company": "BJAK",
+      "location": "China",
+      "is_remote": true,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform in Southeast Asia. Today, we are expanding ways to help people in the region — this includes spending, saving, investing, exchanging, travelling, and more. Our mission is help people get more from their money every day. We have teams working around the world, with over 20 nationalities from our offices and remotely, who truly enjoys their work. We are looking for the most talented and driven people we can find. We are looking for people who work for their passion, not counting hours. Who loves building great next-generation products, not status quo. Who cares about redefining how everyone around us can get the best financial applications, not for an exclusive few. If you're this person, we'd love to talk to you. About the Role We are looking for a People Operations Coordinator to manage day-to-day HR operations for employees across multiple countries. You will work across payroll, EOR and HR vendors, onboarding and offboarding, employee records, and local employment requirements. The role currently supports approximately 15-20 countries and will expand as BJAK grows into new markets. What You Will Be Doing Manage monthly payroll operations across multiple countries, including payroll inputs, changes, deductions, validation and reconciliation. Coordinate with EOR, payroll and HR service providers to ensure employees are paid accurately and on time. Manage employee onboarding, contract changes, transfers and offboarding across different countries. Maintain accurate employee records, employment documents and HR system data. Manage day-to-day EOR and HR vendor operations, including employee cases, invoices, service issues and escalations. Resea",
+      "skills": [
+        "HR & Recruiting"
+      ],
+      "url": "https://jobicy.com/jobs/172140-people-operations-coordinator-2",
+      "posted_at": "2026-12-27T10:40:50+00:00",
+      "raw_metadata": {
+        "jobType": [
+          "Full-Time"
+        ],
+        "jobLevel": "Any"
+      },
+      "fetched_at": "2026-12-27T15:11:47.622195+00:00"
+    },
+    {
+      "external_id": "senior-consultant-sap-data-transformation-migration-heidelberg-416540",
+      "source": "arbeitnow",
+      "title": "Senior Consultant SAP Data Transformation & Migration (m/w/d)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Science, Pharma und Chemie, mit denen wir viel gemeinsam haben. Unser ausgezeichneter Ruf bei Hidden Champions öffnet Dir die Türen für anspruchsvolle Projekte mit einzigartigen Gestaltungsmöglichkeiten. Werde Teil einer der besten und verlässlichsten Beratungen und nutze vielfältige Entwicklungschancen. Als engagiertes Teammitglied kannst Du bei uns schnell Verantwortung übernehmen und über Dich hinauswachsen. Du triffst auf ein starkes Team, das zusammenhält und wirklich etwas bewegen will. Selective Data Transition to S/4HANA: Der Bereich System Landscape Transformation (SLT) der cbs ist eines der tragenden Säulen unseres Beratungs- und Produktangebotes. Dabei bietet cbs einen ganzheitlichen Transformationsansatz – von der Strategieableitung über die Prozessdefinition bis hin zur Implementierung und Transformation liefern wir alles aus einer Hand. Ob Datenkonvertierungen, Migrationen zwischen SAP-Systemen oder von NonSAP nach SAP – der Bereich SLT begleitet und berät unter Einsatz unserer Standardsoftware cbs ET Enterprise Transformer for SAP S/4HANA® unsere Kunden auf fachlicher und technischer Ebene auf ihrem individuellen Weg der digitalen Daten- und Systemtransformation Für den überdurchschnittlich wachsenden Bereich Landscape Transformation suchen wir für unsere nationalen und internationalen Projekte erfahrene SAP Senior Consultants (m/w/d) . Was Dich erwartet: Fachliche und technische Durchführung der Analyse, Konzeption und Implementierung bzw. Harmonisierung von Geschäftsprozessen Nutzung unserer Standardsoftware cbs ET Enterprise Transformer® zur Transformation von SAP Systemen im Zuge von Mergers & Akquisitions, globalen Harmonisierungen insbes. im Umfeld des Rech",
+      "skills": [
+        "SLT Finance"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-data-transformation-migration-heidelberg-416540",
+      "posted_at": "2026-12-27T12:51:28+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Mid",
+          "fulltime permanent"
+        ]
+      },
+      "fetched_at": "2026-12-27T15:11:47.620529+00:00"
+    },
+    {
+      "external_id": "172141",
+      "source": "jobicy",
+      "title": "HR Operations Executive",
+      "company": "BJAK",
+      "location": "Singapore",
+      "is_remote": true,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform in Southeast Asia. Today, we are expanding ways to help people in the region — this includes spending, saving, investing, exchanging, travelling, and more. Our mission is help people get more from their money every day. We have teams working around the world, with over 20 nationalities from our offices and remotely, who truly enjoys their work. We are looking for the most talented and driven people we can find. We are looking for people who work for their passion, not counting hours. Who loves building great next-generation products, not status quo. Who cares about redefining how everyone around us can get the best financial applications, not for an exclusive few. If you're this person, we'd love to talk to you. About the Role We are looking for a HR Operations Executive to manage day-to-day HR operations for employees across multiple countries. You will work across payroll, EOR and HR vendors, onboarding and offboarding, employee records, and local employment requirements. The role currently supports approximately 15-20 countries and will expand as BJAK grows into new markets. What You Will Be Doing Manage monthly payroll operations across multiple countries, including payroll inputs, changes, deductions, validation and reconciliation. Coordinate with EOR, payroll and HR service providers to ensure employees are paid accurately and on time. Manage employee onboarding, contract changes, transfers and offboarding across different countries. Maintain accurate employee records, employment documents and HR system data. Manage day-to-day EOR and HR vendor operations, including employee cases, invoices, service issues and escalations. Research em",
+      "skills": [
+        "HR & Recruiting"
+      ],
+      "url": "https://jobicy.com/jobs/172141-hr-operations-executive",
+      "posted_at": "2026-12-27T10:40:52+00:00",
+      "raw_metadata": {
+        "jobType": [
+          "Full-Time"
+        ],
+        "jobLevel": "Director"
+      },
+      "fetched_at": "2026-12-27T15:11:47.612918+00:00"
+    },
+    {
+      "external_id": "senior-manager-sap-fi-co-s-4hana-finance-heidelberg-440724",
+      "source": "arbeitnow",
+      "title": "(Senior) Manager SAP FI/CO (m/w/d) – S/4HANA Finance",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Science, Pharma und Chemie, mit denen wir viel gemeinsam haben. Unser ausgezeichneter Ruf bei Hidden Champions öffnet Dir die Türen für anspruchsvolle Projekte mit einzigartigen Gestaltungsmöglichkeiten. Werde Teil einer der besten und verlässlichsten Beratungen und nutze vielfältige Entwicklungschancen. Als engagiertes Teammitglied kannst Du bei uns schnell Verantwortung übernehmen und über Dich hinauswachsen. Du triffst auf ein starkes Team, das zusammenhält und wirklich etwas bewegen will. Für unsere nationalen und internationalen Rollout-, Transformations- und Implementierungsprojekte im SAP S/4HANA Umfeld suchen wir aktuell nach Principal Consultants (m/w/d) sowie Managern (m/w/d) mit Schwerpunkt Finance. Was Dich erwartet Planung, Steuerung, Durchführung und Kontrolle von internationalen SAP ERP & S/4HANA Implementierungs-, Transformations- und Rollout- Projekten mit Fokus FI/CO Fachlicher Ansprechpartner bei der Definition von End-to-End Prozessen Implementierung neuer Lösungen und Strategien zur Optimierung der (globalen) SAP Systeme unserer Kunden Analyse, Gestaltung und Implementierung von Geschäftsprozessen Erkennen und proaktives Handling von Problemen, inkl. Erarbeitung von Lösungsvorschlägen unter Berücksichtigung wirtschaftlicher und kapazitätsrelevanter Gesichtspunkte Unterstützung im Presales und beim Auf- und Ausbau unserer Kundenbeziehungen Mitwirkung bei der Unternehmensentwicklung sowie der Weiterentwicklung unserer Projektmanagement-Methodik Je nach Rollen und Funktion: Führung und fachliche Weiterentwicklung von Teammitgliedern Was wir uns wünschen Erfolgreich abgeschlossenes Hochschulstudium (z.B. im Bereich BWL, Wirtschaftsinformatik, Wirtschaftsingenie",
+      "skills": [
+        "Finance"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-manager-sap-fi-co-s-4hana-finance-heidelberg-440724",
+      "posted_at": "2026-12-27T12:51:28+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Mid",
+          "fulltime permanent"
+        ]
+      },
+      "fetched_at": "2026-12-27T15:11:47.611089+00:00"
+    },
+    {
+      "external_id": "50720303",
+      "source": "hackernews",
+      "title": "HN: SEEKING WORK",
+      "company": "SEEKING WORK",
+      "location": "Remote",
+      "is_remote": true,
+      "engagement_type": "freelance",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "SEEKING WORK | Remote | London (and US East Coast) | Senior Full-Stack Engineer LinkedIn: https://www.linkedin.com/in/stevenirby1/ Portfolio: https://stevenirby.me Contact: stevenirby.me Skills: TS, React, Next, Node, Python, Django, Postgres, Tailwind, various AI models and agent frameworks. I'm a US citizen living in London. 15+ year full-stack developer and tech lead. Over the last 12 months I set myself the goal of completing over 25 projects. From helpful dev tools to weird. One of my projects Channel Surfer went viral on Hacker News. Grew to over 10k registered users and was picked up by a number of major tech sites (TechCrunch, Engadget, Gizmodo, CNET). Other projects have similarly made the HN front-page. Two were also featured in art exhibitions in San Fran and London. I'd love to contribute and help a team... - Develop an MVP fast - Make lasting improvements, resolve outstanding issues, add functionality, pay down legacy code - End-to-end SaaS builds, including system design, UI, server-side, data store(s), external API(s) and payment processing - Integrate useful LLMs in a cost effective way - Partner closely with founders or lean organizations to guide (or execute) product direction - I want to ship I'm available for one-off, medium-to-longer term, FT/PT freelance and contract roles. I'm currently based in London but happy to work an Eastern Time schedule.",
+      "skills": [],
+      "url": "https://news.ycombinator.com/item?id=50720303",
+      "posted_at": "2026-12-01T20:05:14Z",
+      "raw_metadata": {
+        "story_title": "Ask HN: Freelancer? Seeking freelancer? (December 2026)",
+        "author": "steven123"
+      },
+      "fetched_at": "2026-12-27T15:11:47.606180+00:00"
+    },
+    {
+      "external_id": "172143",
+      "source": "jobicy",
+      "title": "Strategic Account Executive, Iberia",
+      "company": "Cresta",
+      "location": "Spain",
+      "is_remote": true,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": "EUR",
+      "description": "Cresta unlocks the true potential of the customer experience, turning every conversation into a competitive advantage. Cresta’s unified AI platform combines conversational AI agents, real-time human agent augmentation, and comprehensive conversation intelligence to drive revenue and efficiency gains across every channel. The world’s leading companies, including United Airlines, Cox Communications, and Marriott, use Cresta to power world-class customer experiences every day. Born from the Stanford AI Lab, Cresta has raised more than $270 million from the world’s leading investors, including a16z, Greylock, and Sequoia. Cresta’s leadership includes some of the leading minds in AI today. Our CEO, Ping Wu , founded and led Google's Contact Center AI and Vertex AI platforms before joining Cresta to build the future of AI-driven customer experiences. Over the next few years, AI is going to redefine how people all over the world interact with businesses every day. Come build that future at Cresta. About the role: As a founding Strategic Account Executive for Iberia, you will own 8-12 of the largest strategic accounts across Spain and/or Portugal — IBEX35-caliber banking, telco, insurance, utilities, and travel enterprises. You'll run complex, multi-level sales cycles from 6 to 18 months, build both the business case and the technical win alongside your Solutions Consultant, and drive long-term land-and-expand strategy while continuing to bring in new logos. As part of the founding Iberia team, you'll work alongside a 10-person Madrid-based org (SDR, SC, and Customer Success) and help shape the region's go-to-market strategy from the ground up. Responsibilities: Manage a portfolio of 8-12 top strategic accounts in Spain and/or Portugal Generate your own pipeline — Cresta drives strong inbound, but Strategic AEs are expected to self-source roughly 50% of pipeline Orchestrate complex, multi-level sales cycles (6-18 months) across buying committees, procurement, legal, and sec",
+      "skills": [
+        "Sales"
+      ],
+      "url": "https://jobicy.com/jobs/172143-strategic-account-executive-iberia-2",
+      "posted_at": "2026-12-27T10:42:49+00:00",
+      "raw_metadata": {
+        "jobType": [
+          "Full-Time"
+        ],
+        "jobLevel": "Director"
+      },
+      "fetched_at": "2026-12-27T15:11:47.603286+00:00"
+    },
+    {
+      "external_id": "senior-consultant-sap-fi-co-application-management-heidelberg-23569",
+      "source": "arbeitnow",
+      "title": "Senior Consultant SAP FI/CO Application Management (m/w/d)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Science, Pharma und Chemie, mit denen wir viel gemeinsam haben. Unser ausgezeichneter Ruf bei Hidden Champions öffnet Dir die Türen für anspruchsvolle Projekte mit einzigartigen Gestaltungsmöglichkeiten. Werde Teil einer der besten und verlässlichsten Beratungen und nutze vielfältige Entwicklungschancen. Als engagiertes Teammitglied kannst Du bei uns schnell Verantwortung übernehmen und über Dich hinauswachsen. Du triffst auf ein starkes Team, das zusammenhält und wirklich etwas bewegen will. Im Applikationssupport unterstützen wir als Lösungsanbieter unsere Kunden über den kompletten Lebenszyklus einer SAP-Systemlandschaft, in Projekt- und in Betriebsphasen. Zur Verstärkung unseres Application Management Support-Teams im Bereich FI/CO suchen wir aktuell erfahrene SAP Support Berater (m/w/d) im Bereich Rechnungswessen (In Teil- oder Vollzeit) an allen cbs Standorten. Was Dich erwartet: Du analysierst technische Applikationsproblemen im Bereich Rechnungswesen im Detail auf der Suche nach Fehlerquellen (und deren Lösungen) Du bearbeitest 3rd-Level-Support Tickets und bist für deren Nachverfolgung und Lösung zuständig Du stehst in enger Abstimmung mit unseren Kunden und erstellst die dafür passende Spezifikationen für die technische Umsetzung Du implementierst komplexe Anforderungen im SAP FI/CO Customizing Du bist für die Durchführung von Endanwenderschulungen zum Thema SAP-Rechnungswesen zuständig Du erweiterst ständig deine Fachkenntnisse im Bereich SAP-Rechnungswesen (z.B. neue SAP-Produkte) Was wir uns wünschen: Mehrjährige Berufserfahrung der Kernmodule des SAP-Rechnungswesens (FI, AA, CO) Gutes Verständnis von Integrationsaspekten Richtung Logistik Erfahrung in der Bearbeit",
+      "skills": [
+        "AMS"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-fi-co-application-management-heidelberg-23569",
+      "posted_at": "2026-12-27T12:51:28+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Mid",
+          "fulltime permanent"
+        ]
+      },
+      "fetched_at": "2026-12-27T15:11:47.601762+00:00"
+    },
+    {
+      "external_id": "50777128",
+      "source": "hackernews",
+      "title": "HN: SEEKING WORK",
+      "company": "SEEKING WORK",
+      "location": "Remote",
+      "is_remote": true,
+      "engagement_type": "freelance",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "SEEKING WORK | Santa Monica, CA (PT) | Remote or on-site in LA | Product Designer I’m a Product Designer with 4+ years of 0-to-1 startup experience, specializing in AI-powered products, complex workflows, and data-heavy interfaces. Available for freelance and contract opportunities. Portfolio: https://chelseaeiling.com Email: chelsea.eiling [at] gmail [dot] com",
+      "skills": [],
+      "url": "https://news.ycombinator.com/item?id=50777128",
+      "posted_at": "2026-12-05T19:47:31Z",
+      "raw_metadata": {
+        "story_title": "Ask HN: Freelancer? Seeking freelancer? (December 2026)",
+        "author": "chelseaeiling"
+      },
+      "fetched_at": "2026-12-27T15:11:47.597910+00:00"
+    },
+    {
+      "external_id": "172154",
+      "source": "jobicy",
+      "title": "Firm-wide Science and Tech Market Leader",
+      "company": "CannonDesign",
+      "location": "USA",
+      "is_remote": true,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": "USD",
+      "description": "If you think your skills, experience and aspirations make you a good match for this position, we encourage you to apply. This position may be filled anywhere in the United States with a preference to be filled in our Chicago, DC, Los Angeles or our St. Louis office. ABOUT THE ROLE Your role is focused on providing global leadership for the firm-wide Science and Tech (S&T) Market of CannonDesign . This includes being responsible for developing and leading diverse high-performance teams focused on the development and implementation of the S&T Market Business Plan. You will contribute to the success of the firm including the areas of strategy and market intelligence, client leadership, business development and strategic client positioning, expertise and resource development, including mentoring of our people. You will be accountable to integrate our range of design and consulting services, managing our processes and delivering solid sales results for the market. Importantly, you will be an ambassador of our brand, championing Living-Centered Design and bringing our Firm's purpose - to help people continuously flourish - to live in every touchpoint you have with our clients. This role reports directly to the Executive Director of Market Strategies & Growth, Science & Education. HERE'S WHAT YOU'LL DO In this role you will focus most of your time on strategic growth initiatives, business development activities and top-tier client pursuits that support the growth and impact of the S&T market, including external brand opportunities. Secondly, you will focus your time on client and team leadership responsibilities engaged directly on projects. Expectations of success: Market Growth: You will leverage Market Intelligence to develop and implement a business plan focused on future growth strategies, resource needs, and brand opportunities that position the market for the future. You will be accountable for the overall growth and success of the Market. Strategic Client Positioni",
+      "skills": [
+        "Business Development"
+      ],
+      "url": "https://jobicy.com/jobs/172154-firm-wide-science-and-tech-market-leader",
+      "posted_at": "2026-12-27T11:30:56+00:00",
+      "raw_metadata": {
+        "jobType": [
+          "Full-Time"
+        ],
+        "jobLevel": "Director"
+      },
+      "fetched_at": "2026-12-27T15:11:47.595038+00:00"
+    },
+    {
+      "external_id": "remote-senior-consultant-sap-fi-co-s-4hana-finance-heidelberg-118609",
+      "source": "arbeitnow",
+      "title": "Senior Consultant SAP FI/CO (m/w/d) S/4HANA Finance",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Homeoffice",
+      "is_remote": true,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Science, Pharma und Chemie, mit denen wir viel gemeinsam haben. Unser ausgezeichneter Ruf bei Hidden Champions öffnet Dir die Türen für anspruchsvolle Projekte mit einzigartigen Gestaltungsmöglichkeiten. Werde Teil einer der besten und verlässlichsten Beratungen und nutze vielfältige Entwicklungschancen. Als engagiertes Teammitglied kannst Du bei uns schnell Verantwortung übernehmen und über Dich hinauswachsen. Du triffst auf ein starkes Team, das zusammenhält und wirklich etwas bewegen will. Wir gestalten die globalen SAP Lösungen renommierter Industrieunternehmen. Im Finanz- und Rechnungswesen beraten wir unsere Kunden umfassend auf ihrem Weg vom operativen SAP Rechnungswesen zur strategischen Unternehmensführung auf Basis von SAP S/4HANA. Zur Verstärkung unseres Teams suchen wir einen SAP Lead/Senior Consultant (m/w/d) S/4HANA Financial Accounting. Was dich erwartet Lösungsorientierte Prozessberatung großer Industrieunternehmen mit einem Schwerpunkt in der produzierenden Industrie Durchführung von SAP FI / CO Projekten als Teilprojektleiter und/oder Consultant Konzeption, Design und Implementierung von Unternehmenslösungen auf Basis von SAP FI / CO und S/4HANA Change Management & Coaching Unterstützung im Presales und beim Auf- und Ausbau unserer Kundenbeziehungen Mentoring von Trainees und angehenden Senior Consultants Planung, Leitung und, Durchführung von internen und externen Schulungen Was wir uns wünschen Erstklassiger Hoch- oder Fachhochschulabschluss in BWL, (Wirtschafts-)Informatik, Maschinenbau, Logistik oder vergleichbare Qualifikation﻿﻿ Tiefgehende Beratungserfahrung in Prozess- und Optimierungsprojekten im Bereich des internen und/oder externen Rechnungswesens G",
+      "skills": [
+        "Finance",
+        "Remote"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/remote-senior-consultant-sap-fi-co-s-4hana-finance-heidelberg-118609",
+      "posted_at": "2026-12-27T12:51:28+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Experienced",
+          "fulltime permanent"
+        ]
+      },
+      "fetched_at": "2026-12-27T15:11:47.593462+00:00"
+    },
+    {
+      "external_id": "1139534",
+      "source": "remoteok",
+      "title": "Professional Services Technical Operations Engineer- Agentic AI (Remote)",
+      "company": "CrowdStrike",
+      "location": "US Only",
+      "is_remote": true,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffic is growing daily. Our customers span all industries, and they count on CrowdStrike to keep their businesses running, their communities safe and their lives moving forward. We're proud to work for a mission-driven company leveraging AI to transform the way we work. CrowdStrikers drive their careers through flexibility and autonomy while also being expected to contribute to a culture of responsible AI adoption, experimentation, and innovation. We use an AI-first mindset as a force multiplier to proactively and continuously accelerate execution, build expertise, uncover insights, and solve complex problems. Weâre always looking to add talented CrowdStrikers to the team who have limitless passion, a relentless focus on innovation and a fanatical commitment to our customers, our community and each other. Ready to join a mission that matters? The future of cybersecurity starts with you. About the Role: This is a Services TechOps Engineer position on the CrowdStrike Professional Services team, designing, building, and operating the agentic AI systems that amplify our consulting and internal operations teams. You'll own production AI tooling end-to-end, from open-ended stakeholder requests through architecture, security review, rollout, and ongoing operation, using AI agents as personal force multipliers to deliver at amplified velocity and scope. If you thrive where cross-functional collaboration cultivates budding ideas into flourishing production systems, this role is for you. What You'll Do: Lead agentic AI systems end-to-end through iterative refinement, owning design, sec",
+      "skills": [
+        "devops"
+      ],
+      "url": "https://remoteOK.com/remote-jobs/remote-professional-services-technical-operations-engineer-agentic-ai-remote-crowdstrike-1139534",
+      "posted_at": "2026-12-26T01:00:22+00:00",
+      "raw_metadata": {
+        "slug": "remote-professional-services-technical-operations-engineer-agentic-ai-remote-crowdstrike-1139534"
+      },
+      "fetched_at": "2026-12-27T15:11:47.590537+00:00"
+    },
+    {
+      "external_id": "172161",
+      "source": "jobicy",
+      "title": "Mechanical II",
+      "company": "CannonDesign",
+      "location": "USA",
+      "is_remote": true,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": "USD",
+      "description": "If you think your skills, experience and aspirations make you a good match for this position, we encourage you to apply. Candidates must be located in or near a CannonDesign office. ABOUT THE ROLE You will be a member of our multi-disciplinary team and will work under the direction of a licensed engineer. Projects may include new construction and renovation in educational, healthcare, corporate commercial and science and technology. HERE'S WHAT YOU WILL DO Perform designs of ductwork, piping, equipment selection for HVAC systems for building design, independently for smaller/less technical projects; under the supervision of a professional engineer for complex projects. As necessary assist with Plumbing and Fire Protection Designs. Calculate heating and cooling loads, layout and design ductwork and piping using energy modeling software. Prepare Revit/BIM modeling of construction drawings of HVAC systems from schematic design to construction administration phases including layout, sketches and detail drawings as required. As necessary perform Revit/BIM modeling for plumbing and fire protection systems. Edit specifications relating to existing or new projects. Specify mechanical equipment such as boilers, chillers, and air handling units. Review shop drawings for compliance of specifications and contract documents. Interface effectively with clients and members of the project team by attending Owner, Architect, Construction Administration (OAC) meetings in conjunction with project budget. May independently research as need arises and respond to emergent issues. Assists in gathering information to respond to RFI’s and review of change orders in the preparation of construction documents. Perform job site visits to verify existing conditions and observe construction progress. Site visits frequently require a physical walk-through of site. May direct activities of staff with less experience. Perform other duties as assigned. HERE'S WHAT YOU WILL NEED Bachelor or Master's d",
+      "skills": [
+        "Software Engineering"
+      ],
+      "url": "https://jobicy.com/jobs/172161-mechanical-ii",
+      "posted_at": "2026-12-27T11:31:39+00:00",
+      "raw_metadata": {
+        "jobType": [
+          "Full-Time"
+        ],
+        "jobLevel": "Senior"
+      },
+      "fetched_at": "2026-12-27T15:11:47.586228+00:00"
+    },
+    {
+      "external_id": "remote-senior-consultant-sap-sd-s-4hana-sales-heidelberg-353447",
+      "source": "arbeitnow",
+      "title": "Senior Consultant SAP SD (m/w/d) S/4HANA Sales",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Homeoffice",
+      "is_remote": true,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Science, Pharma und Chemie, mit denen wir viel gemeinsam haben. Unser ausgezeichneter Ruf bei Hidden Champions öffnet Dir die Türen für anspruchsvolle Projekte mit einzigartigen Gestaltungsmöglichkeiten. Werde Teil einer der besten und verlässlichsten Beratungen und nutze vielfältige Entwicklungschancen. Als engagiertes Teammitglied kannst Du bei uns schnell Verantwortung übernehmen und über Dich hinauswachsen. Du triffst auf ein starkes Team, das zusammenhält und wirklich etwas bewegen will. Als SAP & Prozessberater im Supply Chain & Manufacturing realisieren wir mit unseren Kunden eine gemeinsame Vision: Eine wettbewerbsfähige, intelligente und resiliente Supply Chain, die den Champions der Fertigungsindustrie nachhaltiges Wachstum in einem unsicheren Umfeld ermöglicht. Unsere SSCM Practice verbindet strategische Business Beratung mit tiefgreifender Umsetzungskompetenz in der IT - von der Strategie über den Produktentstehungsprozess (PLM), Produktion (PP / PS, DM, MES, PM), Lager (WM), Qualität (QM) und Beschaffung (MM) bis hin zu Vertrieb, Zollabwicklung und Service (SD, GTS, CX. S/4 Service). Durch umfassende Value Stream Kompetenzen von Design to Operate erzeugen wir kontinuierlichen Business Value – Strategy to Execution! Zur Verstärkung unseres Teams suchen wir erfahrene SAP S/4HANA Logistik Consultants (m/w/d) im Bereich Vertrieb (SAP SD). Was dich erwartet Lösungsorientierte Prozessberatung großer Industrieunternehmen mit einem Schwerpunkt in der produzierenden Industrie Konzeption, Design und Implementierung von Unternehmenslösungen im Bereich SAP Logistik Übernahme von Modulverantwortung im Bereich SD in nationalen und internationalen SAP Projekten Change Management ",
+      "skills": [
+        "Operate",
+        "Remote"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/remote-senior-consultant-sap-sd-s-4hana-sales-heidelberg-353447",
+      "posted_at": "2026-12-27T12:51:28+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Experienced",
+          "fulltime permanent"
+        ]
+      },
+      "fetched_at": "2026-12-27T15:11:47.584549+00:00"
+    },
+    {
+      "external_id": "1139536",
+      "source": "remoteok",
+      "title": "Director, Federal PPS & Partner Delivery (Remote)",
+      "company": "CrowdStrike",
+      "location": "US Only",
+      "is_remote": true,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffic is growing daily. Our customers span all industries, and they count on CrowdStrike to keep their businesses running, their communities safe and their lives moving forward. We're proud to work for a mission-driven company leveraging AI to transform the way we work. CrowdStrikers drive their careers through flexibility and autonomy while also being expected to contribute to a culture of responsible AI adoption, experimentation, and innovation. We use an AI-first mindset as a force multiplier to proactively and continuously accelerate execution, build expertise, uncover insights, and solve complex problems. Weâre always looking to add talented CrowdStrikers to the team who have limitless passion, a relentless focus on innovation and a fanatical commitment to our customers, our community and each other. Ready to join a mission that matters? The future of cybersecurity starts with you. About the Role: Build and scale CrowdStrikeâs federal consulting practice across supported PPS offerings in GOV-1 and GOV-2, overseeing consulting and project/program management resources. Own the PPS portfolio delivered through subcontractors and white-label partners, with accountability for delivery quality and profitable services growth. What You'll Do: Build the federal team and plan capacity. Hire and develop federal consultants. Lead federal delivery input to the annual operating plan (AOP), model staffing and partner capacity against pipeline and backlog, account for access and clearance lead times, and manage utilization and delivery forecasts. Grow partner-delivered services revenue",
+      "skills": [
+        "devops"
+      ],
+      "url": "https://remoteOK.com/remote-jobs/remote-director-federal-pps-partner-delivery-remote-crowdstrike-1139536",
+      "posted_at": "2026-12-26T01:40:21+00:00",
+      "raw_metadata": {
+        "slug": "remote-director-federal-pps-partner-delivery-remote-crowdstrike-1139536"
+      },
+      "fetched_at": "2026-12-27T15:11:47.581139+00:00"
+    },
     {
       "external_id": "https://weworkremotely.com/remote-jobs/appleseed-senior-behavioral-researcher-strategist",
       "source": "weworkremotely",
