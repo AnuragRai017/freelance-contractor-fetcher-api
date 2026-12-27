@@ -1,7 +1,909 @@
 {
-  "updated_at": "2026-12-27T15:11:47.803853+00:00",
-  "total_roles": 150,
+  "updated_at": "2026-12-27T23:35:53.110256+00:00",
+  "total_roles": 190,
   "roles": [
+    {
+      "external_id": "https://weworkremotely.com/remote-jobs/jetbrains-technical-program-manager-business-systems",
+      "source": "weworkremotely",
+      "title": "Technical Program Manager - Business Systems",
+      "company": "JetBrains",
+      "location": "Anywhere in the World",
+      "is_remote": true,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Headquarters: Berlin, Germany; Limassol, Cyprus; Madrid, Spain; Munich, Germany; Paphos, Cyprus; Prague, Czech Republic; Remote, Germany; Warsaw, Poland; Yerevan, Armenia About JetBrains We create intelligent software development tools for developers and teams. More than 15 million users, over 300,000 companies, and 88 of the Fortune Global Top 100 rely on our products to solve real, complex problems. Our mission is simple: make development teams more productive and AI adoptable at scale. You look at a repetitive, manual back-office workflow and immediately think, “This shouldn’t be so hard.” You love untangling messy, cross-system processes and figuring out where AI actually solves a real problem—not just where it looks good in a slide deck. What you’ll do As our company scales, our internal operations across Finance, HR, and Sales are growing more complex. Right now, too much time goes into manual data entry, disconnected platforms, and repetitive back-office tasks. We created this role to change that. Joining our Business Systems department, you will act as an internal consultant and enablement partner for teams across the business. Instead of working in isolation, you will sit right where business operations, data, and AI meet. You will own the strategy and framework for how we identify, prioritize, and roll out intelligent automations—deciding when to adopt native AI features from our enterprise vendors and when to build custom workflows ourselves. You will work closely with domain teams (like Finance, HR Tech, and Sales Operations) and partner directly with our Data Department to ensure our internal data is clean, governed, and safely accessible to AI models. Because you won't have direct authority over these domain teams, your influence will come from building trust, proving real efficiency gains, and helping people move from manual execution to AI-augmented oversight. Day to day, you will: Map out end-to-end back-office processes to find high-impact opportun",
+      "skills": [
+        "Back-End Programming"
+      ],
+      "url": "https://weworkremotely.com/remote-jobs/jetbrains-technical-program-manager-business-systems?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+      "posted_at": "Wed, 09 Dec 2026 18:33:43 +0000",
+      "raw_metadata": {
+        "type": "Full-Time",
+        "category": "Back-End Programming"
+      },
+      "fetched_at": "2026-12-27T23:35:53.092649+00:00"
+    },
+    {
+      "external_id": "https://weworkremotely.com/remote-jobs/wilson-language-training-professional-learning-instructional-designer-spanish-literacy-curriculum-contractor-position",
+      "source": "weworkremotely",
+      "title": "Professional Learning Instructional Designer, Spanish Literacy Curriculum (Contractor Position)",
+      "company": "Wilson Language Training",
+      "location": "USA Only",
+      "is_remote": true,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Headquarters: United States URL: http://www.wilsonlanguage.com Here at Wilson Language Training, we are committed to working together for our mission to achieve literacy for all. We believe literacy is a fundamental right and should be attainable for all people. We strive to reflect this belief in our work. The success of our team members is no less paramount. We’re dedicated to ensuring that every Wilson employee experiences truly satisfying professional development while feeling inspired to bring their authentic selves to work. Wilson Language training is growing and is looking to hire Professional Learning Instructional Designer, Spanish Literacy Curriculum (Contractor Position) for the period of February 1, 2027 to May 28, 2027 Position Summary Design and develop high-quality asynchronous professional learning experiences that help educators effectively implement Spanish literacy curriculum and evidence-based reading instruction. This role requires strong expertise in e-learning design, course authoring, and adult learning to create engaging, scalable professional development experiences. Responsibilities Design, develop, and publish asynchronous online courses using Articulate 360 and other digital learning tools. Create engaging learning experiences, including interactive modules, videos, knowledge checks, job aids, and educator resources. Apply adult learning principles and instructional design best practices to maximize learner engagement and knowledge transfer. Collaborate with curriculum developers, literacy experts, and subject matter experts to translate content into effective online learning experiences. Develop workshops, facilitator guides, implementation supports, coaching tools, and on-demand professional learning resources. Ensure professional learning materials align with instructional goals, user needs, and program implementation requirements. Qualifications Demonstrated expertise with Articulate 360 (Storyline and Rise), including building, publ",
+      "skills": [
+        "Design"
+      ],
+      "url": "https://weworkremotely.com/remote-jobs/wilson-language-training-professional-learning-instructional-designer-spanish-literacy-curriculum-contractor-position?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+      "posted_at": "Tue, 22 Dec 2026 08:40:08 +0000",
+      "raw_metadata": {
+        "type": "Contract",
+        "category": "Design"
+      },
+      "fetched_at": "2026-12-27T23:35:53.089404+00:00"
+    },
+    {
+      "external_id": "https://weworkremotely.com/remote-jobs/fiserv-technical-consultant",
+      "source": "weworkremotely",
+      "title": "Technical Consultant",
+      "company": "Fiserv",
+      "location": "Asia Only",
+      "is_remote": true,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Headquarters: Remote, Taiwan Calling all innovators – find your future at Fiserv. We’re Fiserv, a global leader in Fintech and payments, and we move money and information in a way that moves the world. We connect financial institutions, corporations, merchants, and consumers to one another millions of times a day – quickly, reliably, and securely. Any time you swipe your credit card, pay through a mobile app, or withdraw money from the bank, we’re involved. If you want to make an impact on a global scale, come make a difference at Fiserv. Job Title Technical Consultant Calling all innovators - find your future at Fiserv. We're Fiserv, a global leader in Fintech and payments, and we move money and information in a way that moves the world. We connect financial institutions, corporations, merchants and consumers to one another millions of times a day - quickly, reliably, and securely. Any time you swipe your credit card, pay through a mobile app, or withdraw money from the bank, we're involved. If you want to make an impact on a global scale, come make a difference at Fiserv. What does a successful Technical Consultant do at Fiserv? Solution Architect will be operating at a strategic level, identifying technology solutions that meet business requirements, defining and describing those solutions and providing specifications for product management as well as IT delivery. This role is a great fit if you enjoy figuring out the best possible way of bringing together business need and technological solutions. What you will do: Thought leadership in the sales and hand-off to delivery of complex solutions encompassing multiple products and services, involving a clear strategy for product integration Influence product development senior management on enterprise-level innovation roadmap strategy Develop design specifications to build self-expandable, self-sustaining and self-healing solutions Maintain and/or obtain a detailed level of knowledge on company solutions, products an",
+      "skills": [
+        "Product"
+      ],
+      "url": "https://weworkremotely.com/remote-jobs/fiserv-technical-consultant?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+      "posted_at": "Wed, 23 Dec 2026 18:40:22 +0000",
+      "raw_metadata": {
+        "type": "Full-Time",
+        "category": "Product"
+      },
+      "fetched_at": "2026-12-27T23:35:53.086169+00:00"
+    },
+    {
+      "external_id": "https://weworkremotely.com/remote-jobs/cdw-client-executive-phoenix-az",
+      "source": "weworkremotely",
+      "title": "Client Executive - Phoenix, AZ",
+      "company": "CDW",
+      "location": "USA Only",
+      "is_remote": true,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Headquarters: Tempe - AZ Job Description The Client Executive is responsible for driving strategic growth through the delivery of high-value solutions and services, with a core focus on generating product gross profit (GP) and expanding services revenue within a defined portfolio. This role requires a highly technical professional with a consultative selling approach, capable of orchestrating and managing large-scale programs across complex enterprise environments. As a trusted advisor to executive stakeholders, you will promote products and services to support complex AI-driven transformation journeys. Leveraging your deep technical expertise and industry insight, you will design and tailor cross-functional service solutions that align with the client’s strategic objectives. By working collaboratively across practice areas, you will craft innovative, outcome-driven programs that enable sustainable business impact. In this highly visible and influential position, you will lead sales engagements, identify expanded opportunities, shape strategic roadmaps, and ensure successful solution delivery that fosters long-term partnerships and client success. What you will do: Prioritizing Accounts and Opportunities: When strategizing account management, identifying criteria for prioritizing accounts, evaluating the depth of customer relationships, assessing the competitive advantages of winning each account, gauging the overall potential of an account, and striking a balance between allocating time for short term gains and long-term impact. Developing an Account Strategy: Supporting the strategy for long-term success, creating an account objective, identifying measurable goals and contingency plans, aligning stakeholder values to offering and expanding opportunities in the account. Time-Constrained Discovery: In the process of discovery and needs assessment, identifying unique needs, uncovering opportunities, effectively communicating the importance of the discovery phase, act",
+      "skills": [
+        "Product"
+      ],
+      "url": "https://weworkremotely.com/remote-jobs/cdw-client-executive-phoenix-az?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+      "posted_at": "Wed, 23 Dec 2026 22:20:21 +0000",
+      "raw_metadata": {
+        "type": "Full-Time",
+        "category": "Product"
+      },
+      "fetched_at": "2026-12-27T23:35:53.082717+00:00"
+    },
+    {
+      "external_id": "https://weworkremotely.com/remote-jobs/crowdstrike-incident-response-senior-consultant",
+      "source": "weworkremotely",
+      "title": "Incident Response Senior Consultant",
+      "company": "CrowdStrike",
+      "location": "Asia Only",
+      "is_remote": true,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Headquarters: Singapore - Remote As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasn’t changed — we’re here to stop breaches, and we’ve redefined modern security with the world’s most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffic is growing daily. Our customers span all industries, and they count on CrowdStrike to keep their businesses running, their communities safe and their lives moving forward. We're proud to work for a mission-driven company leveraging AI to transform the way we work. CrowdStrikers drive their careers through flexibility and autonomy while also being expected to contribute to a culture of responsible AI adoption, experimentation, and innovation. We use an AI-first mindset as a force multiplier to proactively and continuously accelerate execution, build expertise, uncover insights, and solve complex problems. We’re always looking to add talented CrowdStrikers to the team who have limitless passion, a relentless focus on innovation and a fanatical commitment to our customers, our community and each other. Ready to join a mission that matters? The future of cybersecurity starts with you. About the Role: As a Senior Consultant, you will be responsible for delivering both reactive and proactive services engagements in the Asia Pacific and Japan region. You will be a member of a highly collaborative industry leading team that thrives on the daily challenges of stopping breaches from the world's most sophisticated adversaries. This is an individual contributor, senior technical consulting role that requires hands-on technical expertise and ability to communicate effectively with both technical and business stakeholders. This person should be capable of supporting, managing, and mentoring less experienced team members. The right candidate will possess excellent",
+      "skills": [
+        "DevOps and Sysadmin"
+      ],
+      "url": "https://weworkremotely.com/remote-jobs/crowdstrike-incident-response-senior-consultant?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "posted_at": "Thu, 24 Dec 2026 16:20:22 +0000",
+      "raw_metadata": {
+        "type": "Full-Time",
+        "category": "DevOps and Sysadmin"
+      },
+      "fetched_at": "2026-12-27T23:35:53.079202+00:00"
+    },
+    {
+      "external_id": "https://weworkremotely.com/remote-jobs/comfrt-senior-designer-denim",
+      "source": "weworkremotely",
+      "title": "Senior Designer – Denim",
+      "company": "Comfrt",
+      "location": "USA Only",
+      "is_remote": true,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Headquarters: United States URL: https://comfrt.com About Us: Comfrt is one of the fastest-growing direct-to-consumer brands, dedicated to blending mental wellness, inclusivity, and elevated comfort into every piece we create. Our mission goes beyond clothing — we strive to build a community where everyone feels supported and seen. About the Role: We are seeking a highly creative, entrepreneurial, and commercially minded Senior Designer, Denim to lead the design and development of our growing denim category. This individual will be instrumental in establishing Comfrt’s denim identity, reimagining traditional denim through comfort, innovation, exceptional fit, and premium quality. The ideal candidate brings deep expertise in denim design, fabric development, washes, silhouettes, construction, and emerging denim technologies. You understand how to translate trends and customer insights into commercially successful products while creating meaningful differentiation in the marketplace. This is an opportunity to build a category from the ground up within a fast-paced, high-growth organization. You will partner closely with Product Development, Merchandising, Technical Design, Sourcing, QA, fabric mills, and overseas vendors to bring innovative products to market with speed and excellence. What You’ll Do: Design Strategy & Category Development Own the creative direction and design execution of Comfrt’s denim category from initial concept through commercialization. Establish a distinct denim identity that aligns with Comfrt’s brand DNA, with comfort at the forefront of every product. Develop seasonal concepts, color palettes, wash stories, silhouettes, and product innovations that support the overall product roadmap. Identify white-space opportunities within the denim market and translate them into differentiated, commercially viable products. Conduct ongoing market research, competitive analysis, and trend forecasting across premium and contemporary denim brands. Partner ",
+      "skills": [
+        "Design"
+      ],
+      "url": "https://weworkremotely.com/remote-jobs/comfrt-senior-designer-denim?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+      "posted_at": "Fri, 25 Dec 2026 00:40:20 +0000",
+      "raw_metadata": {
+        "type": "Full-Time",
+        "category": "Design"
+      },
+      "fetched_at": "2026-12-27T23:35:53.075942+00:00"
+    },
+    {
+      "external_id": "https://weworkremotely.com/remote-jobs/prestige-veteran-medical-consulting-client-relations-support-coordinator-crsc-temp-to-permanent",
+      "source": "weworkremotely",
+      "title": "Client Relations Support Coordinator (CRSC) - Temp-to-Permanent",
+      "company": "Prestige Veteran Medical Consulting",
+      "location": "USA Only",
+      "is_remote": true,
+      "engagement_type": "part-time-contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Headquarters: URL: https://prestigeveteranmctx.com/ This is a remote position. Client Relations Support Coordinator (CRSC): Temp-to-Permanent Prestige Veteran Medical Consulting Remote: Texas residents only Department: Client Relations Reports to: Client Relations Supervisor Employment: Temp-to-permanent, part-time (exactly 32 paid hours weekly), hourly, non-exempt Pay: $15.50–$17.00 per hour , paid bi-weekly Please read before applying This is a role for independent, experienced remote workers. It is not an entry-level work-from-home position. You must already be comfortable managing your own time, priorities and follow-up without constant supervision. To be considered, you need: Current Texas residency Previous remote work experience (at least 6 months) Remote experience supporting customers by inbound and outbound phone calls, live chat and SMS/text Your own reliable computer, headset with microphone and webcam Reliable high-speed internet that supports phone calls, video meetings and several systems at once A quiet, private, distraction-free workspace suitable for confidential Veteran conversations Strongly preferred: Veterans, experience serving the Veteran community, and people who want to stay and grow with us long term. About Prestige Prestige Veteran Medical Consulting partners with Veterans by providing record-based Independent Medical Opinions (IMOs/Nexus Letters), medical record reviews, and select Disability Benefits Questionnaires (DBQs). Position mission The CRSC is a cross-functional position that keeps work moving across the Client Relations Department. You will support both the Client Relations Specialist (CRS) and Junior CRS workflows so Veterans receive timely communication and a seamless experience. You will carry a smaller, carefully managed Veteran pipeline, which leaves room to cover the department while still building real relationships with Veterans. CRS workflow support (before the agreement) Manage a limited Veteran pipeline Handle inboun",
+      "skills": [
+        "Customer Support"
+      ],
+      "url": "https://weworkremotely.com/remote-jobs/prestige-veteran-medical-consulting-client-relations-support-coordinator-crsc-temp-to-permanent?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "posted_at": "Fri, 25 Dec 2026 08:00:24 +0000",
+      "raw_metadata": {
+        "type": "Full-Time",
+        "category": "Customer Support"
+      },
+      "fetched_at": "2026-12-27T23:35:53.072518+00:00"
+    },
+    {
+      "external_id": "https://weworkremotely.com/remote-jobs/crowdstrike-crowdstrike-next-gen-siem-associate-consultant-remote",
+      "source": "weworkremotely",
+      "title": "CrowdStrike Next-Gen SIEM Associate Consultant (Remote)",
+      "company": "CrowdStrike",
+      "location": "USA Only",
+      "is_remote": true,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Headquarters: USA - Remote As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasn’t changed — we’re here to stop breaches, and we’ve redefined modern security with the world’s most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffic is growing daily. Our customers span all industries, and they count on CrowdStrike to keep their businesses running, their communities safe and their lives moving forward. We're proud to work for a mission-driven company leveraging AI to transform the way we work. CrowdStrikers drive their careers through flexibility and autonomy while also being expected to contribute to a culture of responsible AI adoption, experimentation, and innovation. We use an AI-first mindset as a force multiplier to proactively and continuously accelerate execution, build expertise, uncover insights, and solve complex problems. We’re always looking to add talented CrowdStrikers to the team who have limitless passion, a relentless focus on innovation and a fanatical commitment to our customers, our community and each other. Ready to join a mission that matters? The future of cybersecurity starts with you. About the Role: The Next-Gen SIEM Associate Resident Consultant is an embedded technical advisor who partners closely with strategic customers to maximize the value of their CrowdStrike Next-Gen SIEM investment. This role combines technical expertise with strategic consulting to drive successful Next-Gen SIEM adoption, optimization, and ongoing operational excellence. The associate resident consultant is responsible for the planning, deployment, implementation, and operational support of the customer’s Next-Gen SIEM environment. What You’ll Do: Customer Partnership & Strategy Serve as the primary technical advisor for assigned strategic customer accounts Develop and maintain tru",
+      "skills": [
+        "DevOps and Sysadmin"
+      ],
+      "url": "https://weworkremotely.com/remote-jobs/crowdstrike-crowdstrike-next-gen-siem-associate-consultant-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "posted_at": "Fri, 25 Dec 2026 11:00:22 +0000",
+      "raw_metadata": {
+        "type": "Full-Time",
+        "category": "DevOps and Sysadmin"
+      },
+      "fetched_at": "2026-12-27T23:35:53.064576+00:00"
+    },
+    {
+      "external_id": "https://weworkremotely.com/remote-jobs/teamcivx-design-coordinator-temporary-seasonal-remote",
+      "source": "weworkremotely",
+      "title": "Design Coordinator (Temporary / Seasonal - Remote)",
+      "company": "TeamCivX",
+      "location": "USA Only",
+      "is_remote": true,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Headquarters: Orinda, California, United States URL: https://www.teamcivx.com Timeline: Hours will fluctuate throughout 2026, especially busy in April, May, September and October Reports to: Director of Creative Operations About TeamCivX TeamCivX is California’s leader in election strategy and communications for public agencies. We create and execute informational communication strategies for public agencies We help develop revenue measures for the ballot to meet the needs of our clients and the communities they serve We run privately-funded political campaigns to win voter approval for taxes, bonds and other public funding, as well as affordable housing and other needed developments We help elected officials and qualified candidates who reflect our values make their case to their constituents when running for election We are a fully remote company, with partners and staff throughout California. Applicants must reside in California. Overview We are seeking detail-oriented Design Coordinators to support design projects in short, focused intervals. This role is not responsible for managing projects end-to-end; instead, you will step in during key stages to set up project files, review work for content and design accuracy, and provide actionable design feedback based on the creative brief and oversee edits/changes as directed. You will collaborate closely with Designers and Client Services Managers (CSMs) to keep creative moving through the workflow. This role requires strong organization, excellent communication, a good design eye, and confidence in giving constructive feedback, not just moving files from point A to point B. Key Responsibilities Project Setup and Intake: Review creative briefs, gather required assets, and set up organized project folders for designers. Design and Content Feedback: Review in-progress design files to ensure they reflect the brief and required specifications. Provide clear design direction and feedback to designers. No layout or producti",
+      "skills": [
+        "Design"
+      ],
+      "url": "https://weworkremotely.com/remote-jobs/teamcivx-design-coordinator-temporary-seasonal-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+      "posted_at": "Sun, 27 Dec 2026 09:00:29 +0000",
+      "raw_metadata": {
+        "type": "Contract",
+        "category": "Design"
+      },
+      "fetched_at": "2026-12-27T23:35:53.061391+00:00"
+    },
+    {
+      "external_id": "https://weworkremotely.com/remote-jobs/tambridge-financial-group-llc-tax-preparation",
+      "source": "weworkremotely",
+      "title": "Tax Preparation",
+      "company": "TAMBRIDGE FINANCIAL GROUP LLC",
+      "location": "USA Only",
+      "is_remote": true,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Headquarters: Milwaukee, Wisconsin Job Description Job Description Love numbers? Lets turn that into income. Become a tax preparer with Tambridge! No experience? No problem. WE TRAIN YOU! WHAT YOU'LL BE DOING? - prepare and file individual and small business tax returns. - collect, review, and verify client documents. (w2, 1099, expenses, etc) - ensure accuracy and compliance with IRS regulations and guidelines. - communicate with clients about missing or needed information. - Maintain client confidentiality and professionalism at all times. WHAT WE'RE LOOKING FOR: - Strong attention to detail - Basic computer and customer service skills - Ability to work independently and meet deadlines - Willingness to learn - Tax experience is a plus,but not required WHY JOIN US: - Flexible schedule/ remote opportunity - Training + ongoing support - Room for growth and advancement To apply: https://weworkremotely.com/remote-jobs/tambridge-financial-group-llc-tax-preparation?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+      "skills": [
+        "Management and Finance"
+      ],
+      "url": "https://weworkremotely.com/remote-jobs/tambridge-financial-group-llc-tax-preparation?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+      "posted_at": "Wed, 09 Dec 2026 21:40:46 +0000",
+      "raw_metadata": {
+        "type": "Full-Time",
+        "category": "Management and Finance"
+      },
+      "fetched_at": "2026-12-27T23:35:53.058086+00:00"
+    },
+    {
+      "external_id": "https://weworkremotely.com/remote-jobs/standard-mortgage-group-llc-mortgage-loan-originators",
+      "source": "weworkremotely",
+      "title": "Mortgage Loan Originators",
+      "company": "Standard Mortgage Group LLC",
+      "location": "USA Only",
+      "is_remote": true,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Headquarters: Port Saint Lucie, Florida Job Description Job Description Mortgage Loan Originators STANDARD MORTGAGE - NMLS #1588683. Loan Originators work with clients located in Florida, who are looking to either purchase or refinance their home. Loan Originators are responsible for building rapport, analyzing the borrower's financial situation, and determining the appropriate products to meet our client's needs. It is expected that you take the initiative to generate your own client base and/or work leads provided by in-house real estate professionals. In addition to communicating daily with the owner, Loan Originators must stay abreast of new types of loans, guideline changes and other financial products to meet the customer's needs and maintain compliance. They must also resolve issues/difficulties across multiple departments while maintaining a high level of service to internal and external customers. RESPONSIBILITIES: After determining the best product for the client, our Loan Originators will lock the loan at the point of sale, request initial documents, and submit a preliminary paperless loan package without having to process the loan. REQUIREMENTS: NMLS SAFE ACT compliant, holding an active Florida MLO license. Connects very quickly to clients via phone presentation; builds and maintains client relationships. Ability to work in a fast-paced environment and multi-task. Excellent follow-up and communication skills with borrowers, internal partners, and teammates. Ambitious professional who is motivated by opportunity for advancement. WHY WORK WITH US: Competitive compensation plans – up to 100% broker fees. 1099 and W-2. Retirement options. Continuous personal and group training. Access to top mortgage-related technology and systems. Access to all imaginable loan products. Ability to work remotely with no required hours. To apply: https://weworkremotely.com/remote-jobs/standard-mortgage-group-llc-mortgage-loan-originators?utm_source=rss&utm_medium=feed&utm_ca",
+      "skills": [
+        "Management and Finance"
+      ],
+      "url": "https://weworkremotely.com/remote-jobs/standard-mortgage-group-llc-mortgage-loan-originators?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+      "posted_at": "Wed, 09 Dec 2026 21:41:02 +0000",
+      "raw_metadata": {
+        "type": "Full-Time",
+        "category": "Management and Finance"
+      },
+      "fetched_at": "2026-12-27T23:35:53.054807+00:00"
+    },
+    {
+      "external_id": "https://weworkremotely.com/remote-jobs/commercial-realty-mortgage-originator-no-experience-required",
+      "source": "weworkremotely",
+      "title": "Mortgage Originator NO EXPERIENCE REQUIRED",
+      "company": "Commercial Realty",
+      "location": "USA Only",
+      "is_remote": true,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Headquarters: Raleigh, North Carolina Job Description Job Description We are seeking a motivated, self-driven Mortgage Loan Originator to join our growing direct lending platform. This is an excellent opportunity for an experienced OR NO EXPERIENCED sales professional or mortgage originator looking to build a strong pipeline while offering clients a wide range of financing solutions. Company leads, training and work on team deals! As a Direct Lender, we provide competitive financing for both Commercial Real Estate (CRE) and Residential 1–4 Unit properties. This position 1099 commission-only, and offers unlimited earning potential. No mortgage license is required for this position. Responsibilities Originate commercial real estate loans, including: Multifamily Office Retail Industrial Mixed-use Hospitality Self-storage Land and development Originate residential 1–4 unit mortgage loans. Generate new business through networking, referrals, prospecting, and relationship building. Develop relationships with commercial real estate investors, developers, brokers, Realtors®, business owners, and referral partners. Analyze borrower financing needs and recommend appropriate loan products. Collect preliminary borrower documentation and submit complete loan files to processing. Maintain regular communication with borrowers throughout the financing process. Meet or exceed monthly production goals. Build and maintain a strong referral network. Stay informed on lending guidelines, loan products, and market trends. Qualifications Previous mortgage, commercial lending, banking, real estate, or sales experience preferred. Strong communication, relationship-building, and negotiation skills. Self-motivated with an entrepreneurial mindset. Ability to work independently in a remote environment. Excellent organizational and time management skills. Basic computer proficiency and familiarity with CRM systems is a plus. Commercial lending experience is preferred but not required. Compensatio",
+      "skills": [
+        "Management and Finance"
+      ],
+      "url": "https://weworkremotely.com/remote-jobs/commercial-realty-mortgage-originator-no-experience-required?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+      "posted_at": "Wed, 09 Dec 2026 21:41:48 +0000",
+      "raw_metadata": {
+        "type": "Full-Time",
+        "category": "Management and Finance"
+      },
+      "fetched_at": "2026-12-27T23:35:53.051608+00:00"
+    },
+    {
+      "external_id": "ci-sales-lead-commercial-industrial-energy-berlin-276041",
+      "source": "arbeitnow",
+      "title": "C&I Sales Lead (Commercial & Industrial Energy)",
+      "company": "Ostrom",
+      "location": "Berlin / Remote",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "🌐 We are on the mission to build Europe’s leading energy management platform to provide fair, clean energy to everyone. ⚡ We’re a diverse team of 50+ employees , with 46% being female and from 16+ nationalities , and steadily growing. Having raised of over €40 M in total, we are looking for passionate people to join us on our mission! 🚀 🇩🇪 Wir haben eine klare Mission: Wir bauen Europas führende Plattform für Energiemanagement, um faire und saubere Energie für alle zugänglich zu machen. ⚡ Unser Team ist vielfältig – wir sind über 50 Personen aus mehr als 16 Nationalitäten , mit einem Frauenanteil von 46 % . Und wir wachsen weiter! Mit über 40 Mio. € an Finanzierung suchen wir nach motivierten Menschen, die gemeinsam mit uns die Energiezukunft gestalten wollen. 🚀 Your mission We are looking for an entrepreneurial C&I Sales Lead (m/f/d) to bring Ostrom's green energy revolution from households to businesses. Ostrom is one of Germany's fastest-growing digital energy suppliers, with a proprietary Virtual Power Plant (VPP), AI-driven trading and award-winning customer service. Now we are bringing this full stack to commercial and small-scale industrial (C&I) customers. You own the sales side of this new business line end to end: go-to-market, pipeline, winning and growing our first C&I clients and building the sales team. Your tasks Go-to-market: Define target segments and sales approach for commercial and small-scale industrial customers (e.g. SMEs, multi-site businesses, manufacturing, data centers) Pipeline: Generate leads through your network and partner channels (e.g. energy consultants, hardware providers, brokers) Deals: Close deals with our first C&I clients and onboard them Key account management: Build long-term relationships with our C&I clients and grow them over time Team: Build and lead the C&I sales team as the business grows Your profile 3+ years in C&I energy sales, key account management or origination (e.g. at a utility, supplier, trading house or flex",
+      "skills": [
+        "Finance"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/ostrom/ci-sales-lead-commercial-industrial-energy-berlin-276041",
+      "posted_at": "2026-12-27T15:40:12+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Full Time"
+        ]
+      },
+      "fetched_at": "2026-12-27T23:35:53.019473+00:00"
+    },
+    {
+      "external_id": "account-executive-steuerkanzleien-b2b-saas-fintech-berlin-433389",
+      "source": "arbeitnow",
+      "title": "Account Executive – Steuerkanzleien (m/w/d) | B2B SaaS Fintech, Berlin",
+      "company": "Pennylane",
+      "location": "Berlin Office",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Als Account Executive (m/w/d) – Steuerkanzleien gewinnst du die Steuerkanzleien in deiner Region für Pennylane – vom ersten Gespräch über die Demo bis zur Unterschrift, häufig persönlich vor Ort in der Kanzlei. Du bist Owner des Umsatzes in deiner Region und machst Pennylane dort zur bevorzugten Plattform für Kanzleien und ihre Mandanten. In Frankreich ist Pennylane in diesem Segment innerhalb von fünf Jahren zum Marktführer geworden. Du übernimmst das in Frankreich bewährte Playbook, entwickelst es gemeinsam mit dem Team für den deutschen Kanzleimarkt weiter und bringst zurück, was in deiner Region funktioniert. Du berichtest an den Team Lead Sales – Steuerkanzleien in Berlin. Unser Prozess: Erstgespräch, Interview mit dem Hiring-Team, Case Study, Gespräch mit deinen künftigen AE-Kolleg:innen, Abschlussgespräch mit dem Head of Sales – alles remote, Feedback nach jeder Runde innerhalb von 48 Stunden. Standort Berlin: Du arbeitest hybrid aus unserem Berliner Office – an Kundentagen bist du in Kanzleien in Berlin und Brandenburg unterwegs, die übrigen Tage flexibel. Zwei Account Executives verkaufen bereits in Deutschland an Steuerkanzleien, du kommst als Nächste:r dazu. Etwa einmal im Monat kommt das ganze deutsche Sales-Team für zwei Tage in Berlin zusammen. Deine Aufgaben als Account Executive – Steuerkanzleien: Du baust deine Pipeline auf: Rund 50 % kommen aus deinem eigenen Outbound – Cold Outreach, LinkedIn, Empfehlungen, Branchenevents –, die andere Hälfte aus qualifizierten Inbound-Leads. Du bleibst dran, auch wenn die ersten Antworten ein Nein sind. Du führst beratende Discovery-Gespräche mit Kanzleiinhaber:innen und Partner:innen, verstehst ihre Abläufe mit Mandanten und hinterfragst den Status quo. Du zeigst Pennylane im Kanzleialltag: Demos, die den konkreten Nutzen für Kanzlei und Mandanten zeigen, nicht die Feature-Liste. Du steuerst mehrstufige Deals mit mehreren Entscheider:innen bis zur Unterschrift – inklusive Einwand-Handling und Verhandlung. Du übe",
+      "skills": [
+        "Sales"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/pennylane/account-executive-steuerkanzleien-b2b-saas-fintech-berlin-433389",
+      "posted_at": "2026-12-27T15:40:13+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Full Time"
+        ]
+      },
+      "fetched_at": "2026-12-27T23:35:53.014799+00:00"
+    },
+    {
+      "external_id": "account-executive-southern-europe-1-central-european-time-135837",
+      "source": "arbeitnow",
+      "title": "Account Executive, Southern Europe",
+      "company": "NetBird",
+      "location": "+/-1 Central European Time",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "🏢 Who we are A team from Germany with the vision to make advanced network security accessible for everyone We are a software company developing an open source zero-trust network security platform that is both easy to use and affordable for teams of all sizes and budgets. Our mission is grounded in a simple yet powerful belief: secure private networking is a fundamental right of every modern company. Since our launch on GitHub in 2021, we have gained trust among thousands of companies seeking secure and seamless solutions for connecting remote employees and infrastructure. By replacing traditional centralized VPNs, NetBird has become a trusted choice for modern network security, connecting today hundreds of thousands of users and machines worldwide. Our open source, community-driven approach has been a key driver of our success. We listen to our users, and their input helps us make network security better for everyone. Want to see what we're working on? Check out our GitHub repo at https://github.com/netbirdio/netbird or https://netbird.io/knowledge-hub ✏️ What you will do As Account Executive for Southern Europe, you'll build NetBird's business in France, Spain, Portugal, Italy and Greece, with France as your anchor market. Many teams in the region already run NetBird through our open source and self-serve products, and you'll turn that adoption into annual cloud and self-hosted enterprise contracts while opening new mid-market and enterprise accounts. You own the full cycle, from first touch to signed contract and expansion. You'll report to our Head of Sales and work closely with our Solutions Engineers, Marketing and Product. You will: Own the full sales cycle in Southern Europe: prospecting, discovery, demos with a Solutions Engineer, proposals, negotiation and close. Turn open source and self-serve users into paying annual customers, using product usage signals to find the right accounts and the right moment. Run outbound into mid-market and enterprise companie",
+      "skills": [
+        "GTM"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/netbird/account-executive-southern-europe-1-central-european-time-135837",
+      "posted_at": "2026-12-27T15:40:19+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Full Time"
+        ]
+      },
+      "fetched_at": "2026-12-27T23:35:53.010341+00:00"
+    },
+    {
+      "external_id": "senior-account-executive-dach-austria-switzerland-250836",
+      "source": "arbeitnow",
+      "title": "Senior Account Executive - DACH",
+      "company": "Daylightsecurity",
+      "location": "Austria, Switzerland",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Daylight combines an AI-native security platform with human security expertise to detect, investigate, and respond to cyber threats. Its agents and security engineers work within each customer’s environment, adapting to their systems, workflows, and priorities to deliver security operations that fit how their teams work. Customers can choose a fully managed, co-managed, or forward-deployed model, scaling security operations without taking on more tools or operational overhead. To date, Daylight has raised $120 million from Goldman Sachs Alternatives, Bain Capital, Craft Ventures, Vintage Partners, Maple Capital, and angel investors including the founders of Wiz, Cyera, EON, and Armis. About the role We're looking for a Senior Account Executive in DACH to join us on our growth journey. This is a unique opportunity to play a key role in building our presence in the region and shaping how we go to market. You'll work closely with our sales leadership, taking ownership of the full sales cycle, from prospecting to closing and beyond. If you're passionate about solving complex security challenges for enterprise customers, thrive in building relationships, and want to make a real impact in a fast-moving startup, we'd love to meet you. Responsibilities Own the entire sales cycle from initial outreach and discovery, through solution presentations and demos, to contract negotiation and close. Build the DACH territory from scratch and generate your own pipeline through your network and relationship-based selling. Work with marketing to identify and target high-value accounts in the cybersecurity space. Partner with our security and engineering teams to deliver compelling technical demos and address complex customer requirements. Build strong, trust-based relationships with CISOs, security leaders, and other key decision-makers. Maintain accurate pipeline data in our CRM and provide reliable forecasting. Collaborate with the leadership team to refine our sales process, messagin",
+      "skills": [
+        "Sales"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/daylightsecurity/senior-account-executive-dach-austria-switzerland-250836",
+      "posted_at": "2026-12-27T15:55:49+00:00",
+      "raw_metadata": {
+        "job_types": []
+      },
+      "fetched_at": "2026-12-27T23:35:53.005488+00:00"
+    },
+    {
+      "external_id": "global-product-manager-machine-vision-berlin-493764",
+      "source": "arbeitnow",
+      "title": "Global Product Manager - Machine Vision (m/f/d)",
+      "company": "Vision Markets - Your global growth in Machine Vision",
+      "location": "Berlin",
+      "is_remote": true,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Our client is a leading player in industrial imaging and machine vision, valued by manufacturers worldwide for its precision-engineered cameras and deep application know how. For more than four decades, the company has built a strong presence across Europe, North America, and Asia. Its cameras are embedded in world-class systems for quality inspection, industrial sorting, aerial imaging, and other demanding systems. In line with the growth strategy, we are looking for a Global Product Manager - Machine Vision (m/f/d) You will own a part of a broad portfolio of cameras and imaging components, develop the portfolio strategy by combining global market needs and commercial goals, and coordinate product roadmaps with international R&D teams. This key position gives you the scope to apply your technical expertise and individual strengths, to shape our client's product portfolio and to develop with the role. Tasks Manage the full lifecycle of your product lines, from the initial idea, business case, and R&D requirements through their market launch, growth phase, and end-of-life. Integrate products from corporate acquisitions and create a harmonized portfolio. Serve as the product expert for Sales and Applications teams, translating technical details into clear messages and training. Engage directly with customers, OEMs and system integrators and turn field insights into requirements and roadmaps for R&D. Lead global product launches, including pricing and positioning, and support the global Sales team on strategic design-ins. Help to shape the transition from components to complete solutions. Requirements 5+ years’ experience in B2B Product Management, Field Application Engineering, Technical Sales, or Product Marketing within machine vision, industrial cameras, optics, sensors, metrology, or related high-tech industry. Master’s or bachelor’s degree in engineering, physics, business, or a related education, and a solid understanding of imaging, optics or sensor technology.",
+      "skills": [
+        "Remote",
+        "Product Management"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/vision-markets-your-global-growth-in-machine-vision/global-product-manager-machine-vision-berlin-493764",
+      "posted_at": "2026-12-27T17:00:45+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Permanent employment",
+          "manager"
+        ]
+      },
+      "fetched_at": "2026-12-27T23:35:53.000446+00:00"
+    },
+    {
+      "external_id": "operations-manager-partner-payments-german-speaking-berlin-374033",
+      "source": "arbeitnow",
+      "title": "Operations Manager - Partner & Payments (w/m/x) - German-speaking",
+      "company": "Patronus",
+      "location": "Berlin",
+      "is_remote": false,
+      "engagement_type": "freelance",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Über Patronus Patronus entwickelt intelligente Notruf-Technologie, die Senior*innen mehr Sicherheit und Unabhängigkeit im Alltag gibt. Mehr als 25.000 Menschen verlassen sich bereits auf uns. Als Berliner Healthcare-Start-up mit finanzstarken Investoren im Rücken wachsen wir schnell, und genau dieses Wachstum treibst du in deiner Rolle aktiv mit voran. Als Operations Manager (w/m/x) verantwortest du als Allrounder*in die Kostenübernahme durch die Pflegekassen, vom Antrag bis zum Zahlungseingang. Du bringst Themen voran, verbesserst und automatisierst Abläufe und hebst sie mit uns auf das nächste Level. Dabei Was uns als Team ausmacht: Schnelle Umsetzung, offene und transparente Kommunikation und echte Ownership. Das heißt für uns: Du steuerst dein Thema, fasst nach und machst es möglich. Und wenn du mal nicht weiterkommst, findest du bei uns immer jemanden zum Sparren. „Das haben wir schon immer so gemacht“ gibt es bei uns nicht. Wir sind ein bisschen nerdy, wenn es um saubere Prozesse und gute Daten geht, und mindestens genauso begeistert, wenn ein Problem endlich an der Wurzel gelöst ist. PS: Du musst nicht aus der Pflegeabrechnung kommen. Fachwissen ist lernbar. Deine Mission Du verantwortest eigene KPIs entlang des Customer Reimbursement Funnels. Du findest heraus, woran es hakt, und baust Abläufe, die mit uns mitwachsen. Du erkennst wiederkehrende Aufgaben und hast Bock darauf, sie mit AI- und No-Code-Tools zu automatisieren. Du bringst Themen gemeinsam mit Business Intelligence, Salesforce Tech, Customer Support und externen Dienstleistern ins Ziel. Du packst im Tagesgeschäft an. Prüfst z.B. Anträge, fasst bei den Pflegekassen nach und klärst ausstehende Zahlungen. Dein Talent Du hast mindestens 3 Jahre Berufserfahrung, z. B. in Operations, Prozess- oder Projektmanagement, Backoffice, Kundenservice, Abrechnung oder Versicherungen. Du arbeitest dich schnell in neue Themen ein und wechselst gern zwischen Tagesgeschäft und Verbesserungsprojekten. Du hast schon Pr",
+      "skills": [
+        "Operations"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/patronus/operations-manager-partner-payments-german-speaking-berlin-374033",
+      "posted_at": "2026-12-27T18:40:13+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Full Time"
+        ]
+      },
+      "fetched_at": "2026-12-27T23:35:52.995722+00:00"
+    },
+    {
+      "external_id": "remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-62562",
+      "source": "arbeitnow",
+      "title": "Cloud DevSecOps Engineer – Software Supply Chain Security (m/w/d)",
+      "company": "virtual7 GmbH",
+      "location": "Homeoffice",
+      "is_remote": true,
+      "engagement_type": "freelance",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktuell suchen wir für einen unserer Kunden eine:n Cloud DevSecOps Engineer – Software Supply Chain Security (m/w/d). Projektstandort: Bonn Zeitraum: 8.Februar 2027 bis 30. Juni 2027 Arbeitsmix: 82 Tage Remote/ 8 Tage vor Ort Wichtig: Remote Arbeit nur im Bundesgebiet möglich Wichtig: Erfüllung der Kriterien zur SÜ2 nach § 9 SÜG Geheim/Sabotageschutz DEINE MISSION Im Projekt geht es darum, eine sichere Software Supply Chain für eine hochsichere, physisch isolierte Multi-Cloud-Plattform (Air-gapped) im öffentlichen Sektor weiterzuentwickeln. Ziel des Projekts ist es, den automatisierten, sicheren und nachvollziehbaren Transfer von Software-Artefakten aus externen Quellen in isolierte Cloud-Umgebungen zu ermöglichen. Die Aufgaben im Detail: Konzeption und Weiterentwicklung einer flexiblen Secure Software Supply Chain für unterschiedliche Cloud-Technologie-Stacks Automatisierter Bezug von Software-Artefakten aus externen Repositories Integration skalierbarer, Kubernetes-basierter Antivirus-Scanner in Artefakt-Import-Pipelines Verarbeitung unterschiedlicher Artefaktformate (OCI Container Images, Helm Charts, ISO-Images, Archive und Binärdateien) Sicherstellung der Artefakt-Integrität durch kryptografische Prüfsummen und Signaturen (z. B. Cosign) Bündelung, Kompression und Vorbereitung von Artefakten für den Air-Gap-Transfer (z. B. OCI, TAR, OCM) Betrieb einer skalierbaren, mandantenfähigen Artefakt-Registry-Infrastruktur auf Kubernetes Entwicklung und Betrieb von Kubernetes-Operatoren in Go (Golang) und API Extensions zur automatisierten Beschaffung, Verwaltung und Prüfung von Artefakten MUST-HAVES FÜR DIESE POSITION Mindestens 3 Jahre Erfahrung mit Go (Golang), Python und der Entwicklung von Kubernetes-Operatoren Mind",
+      "skills": [
+        "Customer Cluster Defense & Public Security",
+        "Remote"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-62562",
+      "posted_at": "2026-12-27T18:51:59+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Experienced",
+          "freelance"
+        ]
+      },
+      "fetched_at": "2026-12-27T23:35:52.991182+00:00"
+    },
+    {
+      "external_id": "remote-senior-gca-infrastructure-engineer-bonn-249790",
+      "source": "arbeitnow",
+      "title": "Senior GCA Infrastructure Engineer (m/w/d)",
+      "company": "virtual7 GmbH",
+      "location": "Homeoffice",
+      "is_remote": true,
+      "engagement_type": "freelance",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktuell suchen wir für einen unserer Kunden eine:n Senior GCA Infrastructure Engineer (m/w/d). Projektstandort: deutschlandweit Zeitraum: 8. Februar 2027 bis 30. Juni 2027 Arbeitsmix: 82 Tage Remote/ 8 Tage vor Ort Wichtig: Remote Arbeit nur im Bundesgebiet möglich Wichtig: Erfüllung der Kriterien zur SÜ2 nach § 9 SÜG Geheim/Sabotageschutz DEINE MISSION Im Projekt geht es darum, eine hochsichere Cloud-Infrastruktur auf Basis von Google Distributed Cloud Air-gapped (GCA) im öffentlichen Sektor aufzubauen. Ziel des Projekts ist es, eine abgeschottete Cloud-Umgebung bereitzustellen und deren sicheren und stabilen Betrieb zu gewährleisten. Die Aufgaben im Detail: Deployment, Installation und Betrieb von GCA-Instanzen gemäß Google Operator Documentation Begleitung und Überprüfung von Hardwareanlieferungen einschließlich Transportschäden, Siegeln, Plomben und Hardware Delivery Checklists Durchführung von Rack-Inspektionen (Verkabelung, Patchpanels, Statusanzeigen, Boot Loops und redundante Stromversorgung) sowie Hardware-Resets Bearbeitung von Incident-, Service- und Change-Tickets Dokumentation technischer Aktivitäten in Jira, SharePoint und Confluence MUST-HAVES FÜR DIESE POSITION Abgeschlossenes Google GCA Infrastructure Operator Training oder vergleichbares Training Mindestens ein eigenständig durchgeführtes GCA-Deployment gemäß Google Operator Documentation Mindestens 5 Jahre Erfahrung in der Kubernetes-Administration Mindestens 5 Jahre Erfahrung in der Linux-Administration (OS- und Netzwerkmanagement, Troubleshooting, PXE Boot, systemd, journalctl, Container, Namespaces, Bash, Vim, tmux, SSH sowie Bash- oder Python-Scripting) Mindestens 5 Jahre Erfahrung im Networking (Switching, VLANs, Subnetting, Routing, IP-Adre",
+      "skills": [
+        "Customer Cluster Defense & Public Security",
+        "Remote"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-gca-infrastructure-engineer-bonn-249790",
+      "posted_at": "2026-12-27T18:51:59+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Experienced",
+          "freelance"
+        ]
+      },
+      "fetched_at": "2026-12-27T23:35:52.985557+00:00"
+    },
+    {
+      "external_id": "remote-data-analytics-engineer-bonn-203956",
+      "source": "arbeitnow",
+      "title": "Data Analytics Engineer (m/w/d)",
+      "company": "virtual7 GmbH",
+      "location": "Homeoffice",
+      "is_remote": true,
+      "engagement_type": "freelance",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktuell suchen wir für einen unserer Kunden einen Data Analytics Engineer (m/w/d). Projektstandort: Bonn Zeitraum: 08. Februar 2027 bis 30. Juni 2027 Arbeitsmix: 82 Tage Remote/ 8 Tage vor Ort Wichtig: Remote-Arbeit nur in Deutschland möglich Wichtig: Projektsprache in deutsch Wichtig: Bereitschaft zur SÜ2 nach § 9 SÜG Geheim/Sabotageschutz DEINE MISSION Bei unserem Kunden wird neben der zentralen Datenspeicherung und einer Datenanalyseplattform mit aktuellen Softwaretools zur Analyse auch eine simulationsbasierte Prognosefähigkeit zur zukunftsbezogenen Nutzungssteuerung erarbeitet. Die Aufgaben im Detail: Die Anwendung auf der grundbefähigten Cloud sicherzustellen und weiterzuentwickeln Arbeiten mit PaaS der Data Analytics und Big Data Platform Es werden im Rahmen verschiedener Domänen vorhandene Datenquellen zu zentralisiert, aggregiert, aufbereitet und zu analysiert Aufbau und Betrieb wesentlicher Anwendungskomponenten Deployment-Prozesse CI/CD, Imagebestellung und Bereitstellung, Automatisierung sicherzustellen Schnittstellen anzubinden sowie die Nutzung der Anwendung für Analytische Aufgaben MUST-HAVES FÜR DIESE POSITION Abgeschlossenes Studium im Bereich Data Analytics, Mathematik, Statistik oder vergleichbare Qualifikation mind. 5 Jahre Erfahrung mit Python, plotly/matplotlib/seaborn, Dash, Jupyter, PySpark oder Flink, Panads, Numpy, SciPy, Statsmodels mind. 5 Jahre Erfahrung mit ETL/ELT Prozessen/Workflows, MinIO, Apache Airflow, Apache Iceberg, Trino mind. 5 Jahre Erfahrung mit Deskriptiven und induktive Statistik, Explorative Datenanalyse zur Muster- und Trenderkennung in Massendaten, Statistische Absicherung von Testergebnissen mind. 3 Jahre Erfahrung im Bereich Machine Learning, Anomaly Detection, Featu",
+      "skills": [
+        "Customer Cluster Defense & Public Security",
+        "Remote"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-data-analytics-engineer-bonn-203956",
+      "posted_at": "2026-12-27T18:51:59+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Experienced",
+          "freelance"
+        ]
+      },
+      "fetched_at": "2026-12-27T23:35:52.981117+00:00"
+    },
+    {
+      "external_id": "senior-digital-transformation-process-optimisation-consultant-manufacturing-production-munich-56019",
+      "source": "arbeitnow",
+      "title": "Senior Digital Transformation & Process Optimisation Consultant - Manufacturing/Production",
+      "company": "celonis",
+      "location": "Munich",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into operational clarity. World's leading companies trust Celonis and its global ecosystem of partners to make their AI agents, people, systems, and processes work together, achieving transformational outcomes. We believe there's a massive opportunity to unlock global productivity and sustainability by giving AI the context to understand how every business process really works. Join our mission to make processes work for people, companies, and the planet. The position of the Senior Digital Transformation &amp; Process Optimisation Consultant (Internal Title:&nbsp; Senior&nbsp;Value Engineer ) is a trusted advisor helping customers achieve their strategic goals and realise significant value using the Celonis Process Intelligence Platform. A Value Engineer has full responsibility for the end-to-end value journey of our customers – landing, expanding, adopting and renewing. Responsibilities include translating customers’ objectives into value assessments or proof-of-value projects, building specific Celonis business cases and demos, running value workshops, and engaging with multiple senior stakeholders to deliver value driven results and secure long term partnership agreements. The Role: You are spearheading our mission of data-driven business transformation with our customers. You will work in partnership with the Celonis Sales Teams and have full responsibility for the end-to-end value journey of our customers. You are our customers' trusted advisor and help them achieve their strategic goals and realize significant value using Celonis Process Intelligence Platform. In collaboration with our partners and Celonis Services, you will drive measurable business impact across various proce",
+      "skills": [
+        "Value Engineering"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/celonis/senior-digital-transformation-process-optimisation-consultant-manufacturing-production-munich-56019",
+      "posted_at": "2026-12-27T18:55:42+00:00",
+      "raw_metadata": {
+        "job_types": []
+      },
+      "fetched_at": "2026-12-27T23:35:52.976517+00:00"
+    },
+    {
+      "external_id": "remote-senior-digital-transformation-process-optimisation-consultant-polizei-bundeswehr-428044",
+      "source": "arbeitnow",
+      "title": "Senior Digital Transformation & Process Optimisation Consultant - Polizei / Bundeswehr",
+      "company": "celonis",
+      "location": "Remote",
+      "is_remote": true,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into operational clarity. World's leading companies trust Celonis and its global ecosystem of partners to make their AI agents, people, systems, and processes work together, achieving transformational outcomes. We believe there's a massive opportunity to unlock global productivity and sustainability by giving AI the context to understand how every business process really works. Join our mission to make processes work for people, companies, and the planet. Help us build effective government in the age of AI. An effective government protects people, ensures security and delivers reliable public services. AI opens up new ways to fulfill this mission. Turning these opportunities into meaningful change together with public institutions is our mission at Celonis. We are continuing to expand our Public Sector team for Germany, Austria and Switzerland. Our ambition is to fundamentally reshape how public authorities work, support decision-making and fulfill their public mandate. To achieve this, we combine Celonis’ experience in improving complex operations with Process Intelligence, the Celonis Context Model and modern AI technologies. For the police, this means fulfilling their core mission: protecting people, ensuring security and maintaining their ability to respond effectively in complex situations. Together with our customers, we want to shape how information, people and AI work together in the future to support this mission effectively. As a Senior Digital Transformation &amp; Process Optimisation Consultant (internal title: Senior Value Engineer ), you play a central role in this effort. You combine strategic understanding, technological expertise and the ability to inspire people to ",
+      "skills": [
+        "Value Engineering"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/celonis/remote-senior-digital-transformation-process-optimisation-consultant-polizei-bundeswehr-428044",
+      "posted_at": "2026-12-27T18:55:42+00:00",
+      "raw_metadata": {
+        "job_types": []
+      },
+      "fetched_at": "2026-12-27T23:35:52.971810+00:00"
+    },
+    {
+      "external_id": "senior-digital-transformation-process-optimisation-consultant-polizei-bundeswehr-munich-283718",
+      "source": "arbeitnow",
+      "title": "Senior Digital Transformation & Process Optimisation Consultant - Polizei / Bundeswehr",
+      "company": "celonis",
+      "location": "Munich",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into operational clarity. World's leading companies trust Celonis and its global ecosystem of partners to make their AI agents, people, systems, and processes work together, achieving transformational outcomes. We believe there's a massive opportunity to unlock global productivity and sustainability by giving AI the context to understand how every business process really works. Join our mission to make processes work for people, companies, and the planet. Help us build effective government in the age of AI. An effective government protects people, ensures security and delivers reliable public services. AI opens up new ways to fulfill this mission. Turning these opportunities into meaningful change together with public institutions is our mission at Celonis. We are continuing to expand our Public Sector team for Germany, Austria and Switzerland. Our ambition is to fundamentally reshape how public authorities work, support decision-making and fulfill their public mandate. To achieve this, we combine Celonis’ experience in improving complex operations with Process Intelligence, the Celonis Context Model and modern AI technologies. For the police, this means fulfilling their core mission: protecting people, ensuring security and maintaining their ability to respond effectively in complex situations. Together with our customers, we want to shape how information, people and AI work together in the future to support this mission effectively. As a Senior Digital Transformation &amp; Process Optimisation Consultant (internal title: Senior Value Engineer ), you play a central role in this effort. You combine strategic understanding, technological expertise and the ability to inspire people to ",
+      "skills": [
+        "Value Engineering"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/celonis/senior-digital-transformation-process-optimisation-consultant-polizei-bundeswehr-munich-283718",
+      "posted_at": "2026-12-27T18:55:42+00:00",
+      "raw_metadata": {
+        "job_types": []
+      },
+      "fetched_at": "2026-12-27T23:35:52.967152+00:00"
+    },
+    {
+      "external_id": "172212",
+      "source": "jobicy",
+      "title": "Sr. Contracts Manager - Renewable Energy",
+      "company": "SB Energy",
+      "location": "USA",
+      "is_remote": true,
+      "engagement_type": "freelance",
+      "budget_or_salary": null,
+      "currency": "USD",
+      "description": "Do you want to work with high-caliber professionals in a dynamic and growing company? Are you entrepreneurial, hard-working, and collegial? Join us at SB Energy , a leading infrastructure company backed by SoftBank Group and Ares Infrastructure, pairing cutting-edge innovation with best-in-class execution. Our mission is to deliver reliable and secure data center and power infrastructure to strengthen America's future. Founded in 2019, SB Energy is a SoftBank Group company headquartered in Redwood City, California. In 2026, SoftBank Group and OpenAI announced a $1 billion investment to support SB Energy as their leading development and execution partner for data center campuses, while Ares Infrastructure continues its long-standing support of the company's growth. SB Energy develops, builds, owns, and operates some of the largest and most technically advanced energy and data center infrastructure projects in the United States. Since its founding, the company has rapidly grown into a top-tier integrated platform with more than 3 gigawatts (GW) in operation and a multi-GW pipeline of energy and data center infrastructure nationwide. SB Energy also leverages a strong culture of innovation to identify and integrate new technologies into its projects, including its AI-based digital platform, delivering energy infrastructure that is local, reliable, and matched to load. We are building the energy and infrastructure future—today. Come join us in accelerating the energy and infrastructure transition! Basic Function As a member of the Supply Chain team, the Sr. Contracts Manager will play a crucial role in developing, drafting, negotiating, and executing contracts for our renewable energy projects. The Sr. Contracts Manager will be able to work independently and collaborate effectively with cross-functional teams. They should possess excellent organizational skills, be capable of managing multiple contracts simultaneously, demonstrate excellent follow-through skills, and hav",
+      "skills": [
+        "Legal & Compliance"
+      ],
+      "url": "https://jobicy.com/jobs/172212-sr-contracts-manager-renewable-energy-2",
+      "posted_at": "2026-12-27T16:23:01+00:00",
+      "raw_metadata": {
+        "jobType": [
+          "Full-Time"
+        ],
+        "jobLevel": "Senior"
+      },
+      "fetched_at": "2026-12-27T23:35:52.962472+00:00"
+    },
+    {
+      "external_id": "remote-senior-management-technology-consultant-ai-focus-polizei-bundeswehr-205293",
+      "source": "arbeitnow",
+      "title": "Senior Management & Technology Consultant (AI-focus) - Polizei / Bundeswehr",
+      "company": "celonis",
+      "location": "Remote",
+      "is_remote": true,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into operational clarity. World's leading companies trust Celonis and its global ecosystem of partners to make their AI agents, people, systems, and processes work together, achieving transformational outcomes. We believe there's a massive opportunity to unlock global productivity and sustainability by giving AI the context to understand how every business process really works. Join our mission to make processes work for people, companies, and the planet. Help us build effective government in the age of AI. An effective government protects people, ensures security and delivers reliable public services. AI opens up new ways to fulfill this mission. Turning these opportunities into meaningful change together with public institutions is our mission at Celonis. We are continuing to expand our Public Sector team for Germany, Austria and Switzerland. Our ambition is to fundamentally reshape how public authorities work, support decision-making and fulfill their public mandate. To achieve this, we combine Celonis’ experience in improving complex operations with Process Intelligence, the Celonis Context Model and modern AI technologies. For the police, this means fulfilling their core mission: protecting people, ensuring security and maintaining their ability to respond effectively in complex situations. Together with our customers, we want to shape how information, people and AI work together in the future to support this mission effectively. As a Senior Management &amp; Technology Consultant (internal title: Senior Value Engineer ), you play a central role in this effort. You combine strategic understanding, technological expertise and the ability to inspire people to explore new possibilit",
+      "skills": [
+        "Value Engineering"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/celonis/remote-senior-management-technology-consultant-ai-focus-polizei-bundeswehr-205293",
+      "posted_at": "2026-12-27T18:55:42+00:00",
+      "raw_metadata": {
+        "job_types": []
+      },
+      "fetched_at": "2026-12-27T23:35:52.960655+00:00"
+    },
+    {
+      "external_id": "172213",
+      "source": "jobicy",
+      "title": "HRIS Technical Administrator",
+      "company": "CAI",
+      "location": "USA",
+      "is_remote": true,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": "USD",
+      "description": "Why this role Most HRIS roles keep the lights on. This one helps build the company. CAI , a technology consulting firm, grows through acquisitions, completing one or more every year and sometimes several at once. Each deal brings new colleagues, new countries and new HR systems. You will lead the HRIS side of every integration, from data mapping and migration to go-live, so new colleagues are recorded and paid correctly from their first day at CAI. That is hands-on M&A integration experience most HRIS professionals never get. You will build it while owning our HR technology: UKG Pro as our Human Resources Information System (HRIS), Lever as our Applicant Tracking System (ATS) and UKG Pro Learning as our Learning Management System (LMS). You will not be one administrator on a large HR technology team. You will be the owner, trusted to make configuration decisions, shape HR reporting and improve how HR works for about 800 employees in 15 countries and counting. You will report to the Head of HR Operations and partner with HR, Payroll, Finance and IT. Remote by design CAI has no physical offices in the United States. Everyone on our U.S. team works remotely, so remote is not a perk or an exception. It is how we work, with colleagues around the world connecting every day on Microsoft Teams. Work from a home office anywhere in the United States, with travel under 5% of working time. Spend most of the day on a computer, reviewing detailed data on screen and meeting by video. Keep a private, secure workspace and reliable internet, because you will handle confidential employee data. Work standard business hours, with occasional early or late meetings to support colleagues in other time zones. What you will do Lead acquisition integrations. Assess each acquired company's HR systems and data, map and migrate employee data into CAI's systems, configure the new entity and test the results. Own our HR systems. Configure and administer the HRIS, ATS and LMS, including business ru",
+      "skills": [
+        "HR & Recruiting"
+      ],
+      "url": "https://jobicy.com/jobs/172213-hris-technical-administrator",
+      "posted_at": "2026-12-27T16:23:03+00:00",
+      "raw_metadata": {
+        "jobType": [
+          "Full-Time"
+        ],
+        "jobLevel": "Senior"
+      },
+      "fetched_at": "2026-12-27T23:35:52.953269+00:00"
+    },
+    {
+      "external_id": "senior-management-technology-consultant-ai-focus-polizei-bundeswehr-munich-271160",
+      "source": "arbeitnow",
+      "title": "Senior Management & Technology Consultant (AI-focus) - Polizei / Bundeswehr",
+      "company": "celonis",
+      "location": "Munich",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into operational clarity. World's leading companies trust Celonis and its global ecosystem of partners to make their AI agents, people, systems, and processes work together, achieving transformational outcomes. We believe there's a massive opportunity to unlock global productivity and sustainability by giving AI the context to understand how every business process really works. Join our mission to make processes work for people, companies, and the planet. Help us build effective government in the age of AI. An effective government protects people, ensures security and delivers reliable public services. AI opens up new ways to fulfill this mission. Turning these opportunities into meaningful change together with public institutions is our mission at Celonis. We are continuing to expand our Public Sector team for Germany, Austria and Switzerland. Our ambition is to fundamentally reshape how public authorities work, support decision-making and fulfill their public mandate. To achieve this, we combine Celonis’ experience in improving complex operations with Process Intelligence, the Celonis Context Model and modern AI technologies. For the police, this means fulfilling their core mission: protecting people, ensuring security and maintaining their ability to respond effectively in complex situations. Together with our customers, we want to shape how information, people and AI work together in the future to support this mission effectively. As a Senior Management &amp; Technology Consultant (internal title: Senior Value Engineer ), you play a central role in this effort. You combine strategic understanding, technological expertise and the ability to inspire people to explore new possibilit",
+      "skills": [
+        "Value Engineering"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/celonis/senior-management-technology-consultant-ai-focus-polizei-bundeswehr-munich-271160",
+      "posted_at": "2026-12-27T18:55:42+00:00",
+      "raw_metadata": {
+        "job_types": []
+      },
+      "fetched_at": "2026-12-27T23:35:52.951386+00:00"
+    },
+    {
+      "external_id": "172222",
+      "source": "jobicy",
+      "title": "Candidate Experience Specialist, Contractor (AMER)",
+      "company": "GitLab",
+      "location": "USA",
+      "is_remote": true,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. Co-create the future with us as we build technology that transforms how the world develops software. * Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab. *This is a contract opportunity* An overview of this role As a Candidate Experience Specialist, you'll shape how candidates experience GitLab from first touch through offer and handoff to our People Operations team. You'll be a key partner to Recruiters, hiring managers, and recruiting leadership, helping them execute hiring plans, coordinate interviews, and maintain accurate, transparent processes in our applicant tracking system and GitLab repositories. You'll act as a brand ambassador who embodies our values in every interaction, ensuring candidates receive timely, thoughtful communication and a consistent, high quality experience ",
+      "skills": [
+        "HR & Recruiting"
+      ],
+      "url": "https://jobicy.com/jobs/172222-candidate-experience-specialist-contractor-amer",
+      "posted_at": "2026-12-27T16:35:59+00:00",
+      "raw_metadata": {
+        "jobType": [
+          "Contract"
+        ],
+        "jobLevel": "Any"
+      },
+      "fetched_at": "2026-12-27T23:35:52.945240+00:00"
+    },
+    {
+      "external_id": "senior-management-technology-consultant-manufacturing-production-munich-431515",
+      "source": "arbeitnow",
+      "title": "Senior Management & Technology Consultant - Manufacturing/Production",
+      "company": "celonis",
+      "location": "Munich",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into operational clarity. World's leading companies trust Celonis and its global ecosystem of partners to make their AI agents, people, systems, and processes work together, achieving transformational outcomes. We believe there's a massive opportunity to unlock global productivity and sustainability by giving AI the context to understand how every business process really works. Join our mission to make processes work for people, companies, and the planet. The position of the Senior Management &amp; Technology Consultant (Internal Title: Senior&nbsp;Value Engineer ) is a trusted advisor helping customers achieve their strategic goals and realise significant value using the Celonis Process Intelligence Platform. A Value Engineer has full responsibility for the end-to-end value journey of our customers – landing, expanding, adopting and renewing. Responsibilities include translating customers’ objectives into value assessments or proof-of-value projects, building specific Celonis business cases and demos, running value workshops, and engaging with multiple senior stakeholders to deliver value driven results and secure long term partnership agreements. The Role: You are spearheading our mission of data-driven business transformation with our customers. You will work in partnership with the Celonis Sales Teams and have full responsibility for the end-to-end value journey of our customers. You are our customers' trusted advisor and help them achieve their strategic goals and realize significant value using Celonis Process Intelligence Platform. In collaboration with our partners and Celonis Services, you will drive measurable business impact across various processes and industries and acce",
+      "skills": [
+        "Value Engineering"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/celonis/senior-management-technology-consultant-manufacturing-production-munich-431515",
+      "posted_at": "2026-12-27T18:55:42+00:00",
+      "raw_metadata": {
+        "job_types": []
+      },
+      "fetched_at": "2026-12-27T23:35:52.943387+00:00"
+    },
+    {
+      "external_id": "172237",
+      "source": "jobicy",
+      "title": "Contract Staff Software Engineer – Bug Burndown, Firefox",
+      "company": "Mozilla",
+      "location": "Canada",
+      "is_remote": true,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "You will help reduce Firefox’s WebCompat bug backlog by finishing or verifying the diagnosis of the long tail of site-breakage bugs, and by writing interventions or simple fixes (often with AI assistance). You turn a large queue of reported breakages into diagnosed, actionable, or fixed bugs. Responsibilities Finish diagnosing, or verify the diagnosis of, long-tail WebCompat bugs. Write WebCompat interventions where appropriate. Write simple fixes (AI-assisted) and land them. Reproduce and triage incoming site-breakage reports. Required qualifications Solid web development (HTML, CSS, JavaScript) and comfort debugging real-world site breakage. Fluent with browser devtools and cross-browser diagnosis. Comfortable using AI tooling to speed up diagnosis and fixes. Preferred Gecko knowledge is a strong plus (but can be taught). Prior WebCompat or web-standards experience.",
+      "skills": [
+        "Software Engineering"
+      ],
+      "url": "https://jobicy.com/jobs/172237-contract-staff-software-engineer-bug-burndown-firefox-2",
+      "posted_at": "2026-12-27T18:11:28+00:00",
+      "raw_metadata": {
+        "jobType": [
+          "Contract"
+        ],
+        "jobLevel": "Senior"
+      },
+      "fetched_at": "2026-12-27T23:35:52.937267+00:00"
+    },
+    {
+      "external_id": "remote-senior-presales-and-solution-consultant-polizei-bundeswehr-1307",
+      "source": "arbeitnow",
+      "title": "Senior PreSales and Solution Consultant - Polizei / Bundeswehr",
+      "company": "celonis",
+      "location": "Remote",
+      "is_remote": true,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into operational clarity. World's leading companies trust Celonis and its global ecosystem of partners to make their AI agents, people, systems, and processes work together, achieving transformational outcomes. We believe there's a massive opportunity to unlock global productivity and sustainability by giving AI the context to understand how every business process really works. Join our mission to make processes work for people, companies, and the planet. Help us build effective government in the age of AI. An effective government protects people, ensures security and delivers reliable public services. AI opens up new ways to fulfill this mission. Turning these opportunities into meaningful change together with public institutions is our mission at Celonis. We are continuing to expand our Public Sector team for Germany, Austria and Switzerland. Our ambition is to fundamentally reshape how public authorities work, support decision-making and fulfill their public mandate. To achieve this, we combine Celonis’ experience in improving complex operations with Process Intelligence, the Celonis Context Model and modern AI technologies. For the police, this means fulfilling their core mission: protecting people, ensuring security and maintaining their ability to respond effectively in complex situations. Together with our customers, we want to shape how information, people and AI work together in the future to support this mission effectively. As a Senior PreSales and Solution Consultant (internal title: Senior Value Engineer ), you play a central role in this effort. You combine strategic understanding, technological expertise and the ability to inspire people to explore new possibilities. Y",
+      "skills": [
+        "Value Engineering"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/celonis/remote-senior-presales-and-solution-consultant-polizei-bundeswehr-1307",
+      "posted_at": "2026-12-27T18:55:42+00:00",
+      "raw_metadata": {
+        "job_types": []
+      },
+      "fetched_at": "2026-12-27T23:35:52.935382+00:00"
+    },
+    {
+      "external_id": "172239",
+      "source": "jobicy",
+      "title": "Sr. Marketing Designer",
+      "company": "Imprint",
+      "location": "USA",
+      "is_remote": true,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": "USD",
+      "description": "Who We Are Imprint is on a mission to make every customer a regular. You know how it feels when you walk into your favorite coffee shop and they know your name and start prepping your usual? Imprint makes it possible for the largest brands to create that experience at scale. We bring payments, loyalty, and customer intelligence together in one platform, so brands can recognize and reward customers as individuals and keep them coming back. With the power of our technology and data, brands create financial products that their customers’ use everyday, earning more of their spend and increasing loyalty. Customers are rewarded with money and time saved, and surprised and delighted with a more unique, tailored experience. We first proved our business in co-brand credit cards. For decades, the same few banks dominated the industry, building brands’ programs on mainframes older than the internet. We took a different approach, rebuilding the technology from the ground up. Today, Imprint has more than two million members, with partners like Shell, Kroger, H-E-B, and Booking.com representing half a trillion dollars in total US consumer spend. Now, we’re growing our partnerships, bringing on more members, and expanding beyond credit cards so that brands offer more ways to pay and be rewarded to recognize their customers as individuals no matter their income or preferences. Better yet, we’re doing it differently with a lean team of the most talented people on earth. Historically, companies scaled by adding people. Imprint is taking on our opportunity with a small team of exceptional people, with the best AI and technology dramatically amplifying what each person can accomplish. That means you’ll learn faster here than you could anywhere else. You’ll be one of the few people building an entirely new technology with the ownership and trust to shape what Imprint becomes. You’ll work alongside people who make you sharper everyday, armed with tools that turn your best ideas into real",
+      "skills": [
+        "Creative & Design"
+      ],
+      "url": "https://jobicy.com/jobs/172239-sr-marketing-designer-2",
+      "posted_at": "2026-12-27T18:11:32+00:00",
+      "raw_metadata": {
+        "jobType": [
+          "Contract"
+        ],
+        "jobLevel": "Any"
+      },
+      "fetched_at": "2026-12-27T23:35:52.928082+00:00"
+    },
+    {
+      "external_id": "senior-presales-and-solution-consultant-polizei-bundeswehr-munich-105482",
+      "source": "arbeitnow",
+      "title": "Senior PreSales and Solution Consultant - Polizei / Bundeswehr",
+      "company": "celonis",
+      "location": "Munich",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into operational clarity. World's leading companies trust Celonis and its global ecosystem of partners to make their AI agents, people, systems, and processes work together, achieving transformational outcomes. We believe there's a massive opportunity to unlock global productivity and sustainability by giving AI the context to understand how every business process really works. Join our mission to make processes work for people, companies, and the planet. Help us build effective government in the age of AI. An effective government protects people, ensures security and delivers reliable public services. AI opens up new ways to fulfill this mission. Turning these opportunities into meaningful change together with public institutions is our mission at Celonis. We are continuing to expand our Public Sector team for Germany, Austria and Switzerland. Our ambition is to fundamentally reshape how public authorities work, support decision-making and fulfill their public mandate. To achieve this, we combine Celonis’ experience in improving complex operations with Process Intelligence, the Celonis Context Model and modern AI technologies. For the police, this means fulfilling their core mission: protecting people, ensuring security and maintaining their ability to respond effectively in complex situations. Together with our customers, we want to shape how information, people and AI work together in the future to support this mission effectively. As a Senior PreSales and Solution Consultant (internal title: Senior Value Engineer ), you play a central role in this effort. You combine strategic understanding, technological expertise and the ability to inspire people to explore new possibilities. Y",
+      "skills": [
+        "Value Engineering"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/celonis/senior-presales-and-solution-consultant-polizei-bundeswehr-munich-105482",
+      "posted_at": "2026-12-27T18:55:42+00:00",
+      "raw_metadata": {
+        "job_types": []
+      },
+      "fetched_at": "2026-12-27T23:35:52.926239+00:00"
+    },
+    {
+      "external_id": "172248",
+      "source": "jobicy",
+      "title": "Event Manager - Contract",
+      "company": "WalkMe",
+      "location": "USA",
+      "is_remote": true,
+      "engagement_type": "part-time-contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Industry leader? Well, how about an industry creator?! WalkMe , an SAP company, pioneered the world's leading Digital Adoption Platform, helping organizations navigate change across any application or system. Today it is the platform that drives AI adoption across the enterprise. Enterprise work stays fragmented across applications, and that fragmentation compounds as AI advances. Traditional training and vendor-provided help leave organizations managing change one application at a time. WalkMe guides people through change, brings AI into the flow of work, automates tasks and shows executives how workflows perform. Global leaders including IBM, Nestlé, Thermo Fisher Scientific, and the U.S. federal government trust WalkMe. WalkMe turns AI potential into AI performance. So, if you’re an expert in your field, and looking for an opportunity to work, collaborate, and innovate with some of the most talented people out there, WalkMe is the place for you! We are seeking an Event Manager to plan and deliver WalkMe's events, including third-party conferences, executive gatherings, and customer user groups. Reporting to the Sr. Director, Field Marketing NAMER, you will support logistics of multiple events at once, from intimate executive dinners to large trade shows, owning logistics and helping bring event themes to life with engaging experiences and activations that customers and prospects remember. Please note, this is a part-time (~30 hours per week), contract role. What You'll Own Event execution & logistics: Coordinate logistics from first plan to event day, including agency, hospitality, and catering partners, and support onsite at select priority events. Third-party event management: Own each sponsored show’s exhibitor portal from start to finish. Work with event organizers to meet every sponsorship requirement and deadline, submit all sponsor deliverables, including logos, session abstracts, speaker details, app listings, and order show services such as electrical, i",
+      "skills": [
+        "Marketing & Sales"
+      ],
+      "url": "https://jobicy.com/jobs/172248-event-manager-contract",
+      "posted_at": "2026-12-27T19:08:19+00:00",
+      "raw_metadata": {
+        "jobType": [
+          "Contract"
+        ],
+        "jobLevel": "Director"
+      },
+      "fetched_at": "2026-12-27T23:35:52.918484+00:00"
+    },
+    {
+      "external_id": "working-student-professional-services-berlin-253780",
+      "source": "arbeitnow",
+      "title": "Working Student, Professional Services",
+      "company": "planetlabs",
+      "location": "Berlin",
+      "is_remote": false,
+      "engagement_type": "part-time-contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Welcome to Planet. We believe in using space to help life on Earth. Planet designs, builds, and operates the largest constellation of imaging satellites in history. This constellation delivers an unprecedented dataset of empirical information via a revolutionary cloud-based platform to authoritative figures in commercial, environmental, and humanitarian sectors. We are both a space company and data company all rolled into one. Customers and users across the globe use Planet's data to develop new technologies, drive revenue, power research, and solve our world’s toughest obstacles. As we control every component of hardware design, manufacturing, data processing, and software engineering, our office is a truly inspiring mix of experts from a variety of domains. We have a people-centric approach toward culture and community and we strive to iterate in a way that puts our team members first and prepares our company for growth. Join Planet and be a part of our mission to change the way people see the world. Planet is a global company with employees working remotely world wide and joining us from offices in San Francisco, Washington DC, Germany, Austria, Slovenia, and The Netherlands. About the Role: This working student position is designed for individuals who are interested in applying technology to solve real customer challenges while growing into customer-facing technical professionals. Working alongside our Solutions Architects, you will support the discovery, design, piloting, and delivery of geospatial solutions by combining your technical background with Planet’s products and platforms. You will collaborate directly with customers, engineers, and cross-functional teams, progressively developing the technical and consulting skills required to become a trusted technical advisor. This is a temporary, part-time (20 hours/week) position and is expected to last 12 months, with the potential of extension or conversion. This hybrid position will require you to work from o",
+      "skills": [
+        "Pre-Sales and Services"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/planetlabs/working-student-professional-services-berlin-253780",
+      "posted_at": "2026-12-27T18:55:42+00:00",
+      "raw_metadata": {
+        "job_types": []
+      },
+      "fetched_at": "2026-12-27T23:35:52.916669+00:00"
+    },
+    {
+      "external_id": "172258",
+      "source": "jobicy",
+      "title": "Interim Communications Director",
+      "company": "Bobbie",
+      "location": "USA",
+      "is_remote": true,
+      "engagement_type": "part-time-contract",
+      "budget_or_salary": null,
+      "currency": "USD",
+      "description": "About Bobbie Bobbie makes European-style organic infant formula manufactured end-to-end in the U.S., because we believe every parent deserves to feed their baby with confidence, without judgment and without compromise. No mystery ingredients. No shortcuts. Just clean, thoughtfully made formula that parents can trust. But Bobbie has never been just a formula company. When the 2022 national infant formula shortage left parents across the country unable to feed their babies, we closed our storefront to new customers rather than leave a single existing family without formula. We went to Washington. We got loud. And we opened our Heath, Ohio manufacturing facility to make sure something like that could never happen again. That's who we are, and that's what you'd be joining. Bobbie for Change Our advocacy arm, Bobbie for Change, exists because making great formula isn't enough if the systems around parenthood are still broken. We fight for paid federal parental leave, push for legislation to prevent future formula shortages, advocate for feeding equity, and support families navigating impossible situations, including donating formula to parents impacted by breast and gynecologic cancers through the Bobbie Breasties program. We're a company that genuinely believes becoming a parent makes you an activist. The people who work here feel that too. The Role We are looking for an experienced, senior communications leader to step in as our Interim Director of Communications while our full-time Director is out on parental leave. Operating as a team of one embedded within our broader Brand Marketing team, you will own Bobbie’s external narrative, executive positioning, media relations, crisis response, and owned storytelling end-to-end. Because you will be the sole communications lead during this coverage window, this role requires a highly self-sufficient, independent go-getter who can hit the ground running with minimal ramp-up. You are equally comfortable advising the CEO and C-",
+      "skills": [
+        "Marketing & Sales"
+      ],
+      "url": "https://jobicy.com/jobs/172258-interim-communications-director",
+      "posted_at": "2026-12-27T19:45:52+00:00",
+      "raw_metadata": {
+        "jobType": [
+          "Part-Time"
+        ],
+        "jobLevel": "Director"
+      },
+      "fetched_at": "2026-12-27T23:35:52.909250+00:00"
+    },
+    {
+      "external_id": "head-of-electronics-software-munich-410814",
+      "source": "arbeitnow",
+      "title": "Head of Electronics & software",
+      "company": "The Exploration Company",
+      "location": "Munich",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Here at The Exploration Company, we are building spacecraft for humanity. Head of Electronics & Software Purpose We are looking for a Head of Electronics & Software to lead and develop the engineering capability behind some of the most critical systems in our spacecraft. This is a senior leadership role combining people leadership, engineering excellence, organisational development and technical breadth . You will lead a multidisciplinary organisation spanning: Avionics, communications and electrical power systems Flight software (FSW) Guidance, navigation and control (GNC) Electrical wiring and interconnection systems (EWIS), including harness engineering Future projects and advanced electronics and software development You will be responsible for ensuring our teams have the people, skills, processes, tools and engineering standards needed to deliver ambitious space programmes today, while building the capabilities we will need for the future. This is not a role for someone looking to step away from engineering. We are looking for a leader who can engage credibly with highly technical teams, challenge constructively, develop strong technical leaders and help create an environment where exceptional engineering can happen. Matrix Organisation Our engineering teams work in a matrix organisation, combining strong functional leadership with project-based delivery. As Head of Electronics & Software, you will lead the functional organisation, developing its people and capabilities while working closely with Project Managers, Project Chief Engineers, technical authorities and engineering Leads responsible for programme delivery. You will: Lead and develop Project Leads, discipline Leads, Principal Engineers and transversal engineering resources Partner with project leadership to align capability, resources and priorities with programme needs Help teams navigate competing priorities across projects Ensure clear ownership and accountability between functional leadership and ",
+      "skills": [
+        "Engineering"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/head-of-electronics-software-munich-410814",
+      "posted_at": "2026-12-27T21:40:27+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Full Time"
+        ]
+      },
+      "fetched_at": "2026-12-27T23:35:52.907044+00:00"
+    },
+    {
+      "external_id": "172262",
+      "source": "jobicy",
+      "title": "Customer Success Manager, East",
+      "company": "Algolia",
+      "location": "USA",
+      "is_remote": true,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": "USD",
+      "description": "Algolia is the retrieval intelligence layer that turns intent into trusted, decision-grade outcomes. Powering more than 1.7 trillion queries a year for over 18,000 customers with millisecond latency and 99.999% reliability, we are the recognized leader for Search and Product Discovery by top industry analyst firms. The Algolia platform turns a company's products, content, and business rules into data that humans, applications and AI agents can act upon. The result is trusted customer experiences with stronger conversions for measurable business impact. At Algolia, we are passionate about our customers so we’re looking for an all star Customer Success Manager who is ready to join our team and help support our growing AMER customer base. We’re looking for a strategic, business-minded Customer Success Manager with direct ecommerce experience who thrives in a fast-paced, customer-first environment. In this role, you’ll partner with our most strategic customers as their trusted business consultant, helping them turn Algolia’s platform into measurable business outcomes such as conversion, average order value, product discoverability and merchandising efficiency. You will lead the customer relationship on the business side, working closely with Technical Owners, Solutions Architects and Account Executives to ensure customers achieve their business objectives, and act as the voice of the customer internally. We want resilient problem solvers who aren’t afraid to think outside the box and get their hands dirty. We expect you to take ownership and be able to execute without defined processes and implicit direction, and be a self-starter who maintains up-to-date expertise of our constantly evolving product. We’re looking for candidates who raise the level of our teams. You should value and practice transparency, have the humility and grit to continuously strive to improve both personally and professionally. Are you ready for the challenge? YOUR ROLE WILL CONSIST OF: Own the bu",
+      "skills": [
+        "Customer Support & Success"
+      ],
+      "url": "https://jobicy.com/jobs/172262-customer-success-manager-east-2",
+      "posted_at": "2026-12-27T19:45:57+00:00",
+      "raw_metadata": {
+        "jobType": [
+          "Full-Time"
+        ],
+        "jobLevel": "Director"
+      },
+      "fetched_at": "2026-12-27T23:35:52.899657+00:00"
+    },
+    {
+      "external_id": "senior-sales-engineer-germany-154347",
+      "source": "arbeitnow",
+      "title": "Senior Sales Engineer - Germany",
+      "company": "zscaler",
+      "location": "Remote",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world’s largest in-line cloud security platform. We believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the world’s hardest security challenges. Driven by deep customer obsession, we are committed to the mission, outcome, and to each other. We bring these commitments to life through three core behaviors: ownership and collaboration, trust through outcomes and impact, and a challenge culture with ongoing feedback. Ready to make an impact at the company pioneering security transformation in the AI era? Join us at Zscaler. We are looking for a Senior Sales Engineer to join our team. This is a fully remote role based in Germany, reporting to the Sales Engineering Manager in the Solutions Consulting department. You will be a key technical driver in our mission, presenting the Zscaler cloud security platform to prospective customers and translating their goals into enticing, relevant recommendations. You’ll act as a trusted advisor, guiding clients through their transformational journey while delivering technical victories. What you’ll do (Role Expectations) Present the Zscaler cloud security platform to prospective customers Set the vision and translate goals into enticing and relevant recommendations Become the trusted advisor to our clients while aiding their transformational journey Gather customer technical requirements and promote the value proposition in POV, presentations, and demos Who You Are (Success Profile) You thrive in ambiguity. ",
+      "skills": [
+        "EMEA Field Sales"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/zscaler/senior-sales-engineer-germany-154347",
+      "posted_at": "2026-12-27T21:55:31+00:00",
+      "raw_metadata": {
+        "job_types": []
+      },
+      "fetched_at": "2026-12-27T23:35:52.897716+00:00"
+    },
     {
       "external_id": "senior-consultant-sap-mm-s-4hana-sourcing-and-procurement-heidelberg-448450",
       "source": "arbeitnow",
