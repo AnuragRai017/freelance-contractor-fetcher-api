@@ -1,7 +1,1169 @@
 {
-  "updated_at": "2026-12-29T16:19:50.151531+00:00",
-  "total_roles": 330,
+  "updated_at": "2026-12-30T01:15:38.879236+00:00",
+  "total_roles": 380,
   "roles": [
+    {
+      "external_id": "senior-accountant-zurich-255953",
+      "source": "arbeitnow",
+      "title": "Senior Accountant",
+      "company": "PureGym AG",
+      "location": "Zurich, Zürich, Schweiz",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "The PureGym Way As part of the international PureGym Group , we are the second largest European gym operator . With over 700 gyms worldwide , you can currently find us in the UK, USA, Saudi Arabia, Switzerland and Denmark. We are a dynamic and international team driven by our mission to strengthen the health and well-being of the population. Our goal is to provide a high quality and affordable fitness experience for everyone, everywhere. We offer: · A free gym membership for you + 1 · Exclusive perks with our benefits package, including substantial discounts on a variety of products and services, both within our gyms and through other external providers · Our office is located in the greater Zurich area, including direct gym access · Our working hours are flexible · We provide 25 days of vacation + 1 personal day The Role Location: Zurich Hybrid (3 days per week) Type: Full Time Contract type: Permanent Application Closing Date: 5th January 2027 To help us review applications consistently across our international team, we kindly ask that you please submit your CV and application in English. The Senior Financial Accountant is responsible for ensuring the accurate and timely accounting, reporting, and control of key financial processes, with a focus on payroll, property and lease accounting. The role leads critical month-end close activities, balance sheet reconciliations, budgeting and forecasting for payroll and property-related costs, while maintaining compliance with accounting standards and internal controls. Working closely with internal stakeholders and external service providers, the Senior Financial Accountant supports tax reporting, drives continuous process improvements, and contributes to finance transformation initiatives by standardising processes, enhancing efficiencies, and strengthening financial controls to support informed business decision-making. This is a hybrid working role, with 3 days in the office • Prepare and post payroll journals, ensuring",
+      "skills": [
+        "Headquarters"
+      ],
+      "url": "https://www.arbeitnow.ch/jobs/companies/puregym-ag/senior-accountant-zurich-255953",
+      "posted_at": "2026-12-28T21:31:37+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Mid",
+          "fulltime fixed term"
+        ]
+      },
+      "fetched_at": "2026-12-30T01:15:38.873938+00:00"
+    },
+    {
+      "external_id": "senior-insights-consultant-zurich-346994",
+      "source": "arbeitnow",
+      "title": "Senior Insights Consultant",
+      "company": "Moodtalk",
+      "location": "Zürich",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "# Senior Insights Consultant – 100 % Kundenberatung · Research · Account Management Zürich · Homeoffice möglich · Ab sofort oder nach Vereinbarung Du bringst Beratungserfahrung und methodisches Know-how mit, arbeitest gerne mit Kunden und nutzt KI aktiv in deinem Arbeitsalltag? Bei Moodtalk verbindest du diese Stärken: Du entwickelst fundierte Befragungen, machst Erkenntnisse für Kunden nutzbar und baust die Zusammenarbeit mit ihnen weiter aus. Über Moodtalk Viele Organisationen stehen vor demselben Problem: Sie müssen sich weiterentwickeln, um zukunftsfähig zu bleiben, wissen aber zu wenig darüber, was ihre Mitarbeitenden oder Kunden tatsächlich erleben und brauchen. Herkömmliche Befragungen zeigen Bewertungen, decken aber die Gründe dahinter oft nicht auf. Persönliche Gespräche liefern diese Tiefe, sind jedoch enorm zeitintensiv. Moodtalk verbindet beides: Unsere Befragungssoftware kombiniert Bewertungen mit individuellen KI-Interviews und fragt gezielt nach – wie in einem persönlichen Gespräch. Die Antworten werden vollautomatisch ausgewertet. So erkennen Entscheidungsträger:innen, was passiert, warum und wer was tun kann. Von der Befragung zu klaren Insights: in Stunden statt Monaten. Deine Rolle Du verbindest fundierte Research-Kompetenz mit strategischer Kundenberatung und Account Management. Du begleitest unsere Kunden fachlich und verantwortest die langfristige inhaltliche und kommerzielle Entwicklung der Zusammenarbeit. Du verstehst ihre Ziele und Herausforderungen, entwickelst gemeinsam mit ihnen Messkonzepte, Befragungen und Feedbacksysteme und setzt diese mit Moodtalk um. Dabei begleitest du Kunden von der ersten Fragestellung bis zur Nutzung der Ergebnisse. Du denkst über einzelne Befragungen hinaus, erkennst neue Einsatzmöglichkeiten und entwickelst daraus konkrete Folgeprojekte und Angebote. Du übernimmst eigenständig Kundenprojekte, gestaltest unseren AI-first Ansatz mit und entwickelst unseren Ansatz für die Kundenbetreuung weiter. Deine Aufgaben Du",
+      "skills": [
+        "Business Consulting"
+      ],
+      "url": "https://www.arbeitnow.ch/jobs/companies/moodtalk/senior-insights-consultant-zurich-346994",
+      "posted_at": "2026-12-29T11:00:38+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Unbefristeter arbeitsvertrag",
+          "berufserfahren"
+        ]
+      },
+      "fetched_at": "2026-12-30T01:15:38.872403+00:00"
+    },
+    {
+      "external_id": "manufacturing-industrialization-engineer-lausanne-435560",
+      "source": "arbeitnow",
+      "title": "Manufacturing & Industrialization Engineer",
+      "company": "Coprod",
+      "location": "Lausanne",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "About coprod At coprod, we're developing a complete ecosystem of robotic components, including actuators, gearboxes, sensors, power systems, and embedded electronics. We're looking for a Manufacturing & Industrialization Engineer to bring our products from prototype to volume production, ensuring manufacturing quality, efficiency, and scalability. What You'll Work On Lead the industrialization of electronic and mechanical products, from prototyping to volume production. Review and optimize designs for manufacturing and assembly (DFM/DFA). Work with EMS providers, PCB manufacturers, CNC machining suppliers, and other manufacturing partners. Review technical drawings, tolerances, BOMs, PCB manufacturing files, and assembly documentation. Define and optimize manufacturing, assembly, calibration, and end-of-line testing processes. Coordinate prototype builds, pilot production runs, and production ramp-up. Investigate manufacturing defects, implement corrective actions, and improve production yield. Evaluate and qualify manufacturing processes, equipment, tooling, and suppliers. Ensure product compliance with applicable EU regulations, including CE marking requirements. Coordinate conformity assessments, certification testing, and technical documentation with external laboratories. What We're Looking For Core qualifications Experience industrializing electronic, mechanical, or electromechanical products. Knowledge of PCB fabrication, SMT assembly, CNC machining, and mechanical assembly. Experience with DFM/DFA, mechanical tolerancing, and manufacturing documentation. Experience coordinating with contract manufacturers and resolving production issues. Knowledge of manufacturing quality control, inspection, and root-cause analysis. Experience developing manufacturing, assembly, and testing processes. Understanding of CE marking, EMC requirements, and applicable EU product regulations. Particularly valuable experience Experience industrializing robotic actuators, motors, pr",
+      "skills": [
+        "Engineering"
+      ],
+      "url": "https://www.arbeitnow.ch/jobs/companies/coprod/manufacturing-industrialization-engineer-lausanne-435560",
+      "posted_at": "2026-12-29T15:40:19+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Full Time"
+        ]
+      },
+      "fetched_at": "2026-12-30T01:15:38.870851+00:00"
+    },
+    {
+      "external_id": "supply-chain-procurement-manager-lausanne-8633",
+      "source": "arbeitnow",
+      "title": "Supply Chain & Procurement Manager",
+      "company": "Coprod",
+      "location": "Lausanne",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "About coprod At coprod, we're developing a complete ecosystem of robotic components, including actuators, gearboxes, sensors, power systems, and embedded electronics. As we scale production, we're looking for a Supply Chain & Procurement Manager to manage supplier relationships, procurement, production coordination, and logistics. What You'll Work On Identify, evaluate, and manage suppliers for electronic and mechanical components. Source and coordinate EMS providers, PCB manufacturers, CNC machining suppliers, and component distributors. Manage RFQs, negotiate pricing, MOQs, lead times, and supply agreements. Handle purchasing, purchase orders, supplier follow-ups, and delivery tracking. Optimize BOM costs and component availability in collaboration with engineering teams. Monitor supplier capacity, lead times, and supply risks, and establish alternative sourcing strategies. Coordinate production schedules, inventory planning, and logistics with manufacturing partners. Manage international shipping, customs, and import/export operations. Establish procurement and inventory management processes as production scales. What We're Looking For Core qualifications Experience in procurement and supply-chain management for electronic, mechanical, or electromechanical products. Experience sourcing and negotiating with suppliers and contract manufacturers. Knowledge of RFQs, pricing negotiations, MOQs, lead times, and purchasing agreements. Familiarity with electronic component sourcing, BOM management, and manufacturing processes. Experience with inventory management, production planning, and logistics. Ability to evaluate suppliers based on cost, quality, capacity, and delivery performance. Strong organizational, analytical, and negotiation skills. Particularly valuable experience Experience in robotics, industrial automation, or electronics manufacturing. Established supplier networks for EMS, PCB manufacturing, CNC machining, and precision mechanical components. Experienc",
+      "skills": [
+        "Business Dev"
+      ],
+      "url": "https://www.arbeitnow.ch/jobs/companies/coprod/supply-chain-procurement-manager-lausanne-8633",
+      "posted_at": "2026-12-29T15:40:19+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Full Time"
+        ]
+      },
+      "fetched_at": "2026-12-30T01:15:38.869355+00:00"
+    },
+    {
+      "external_id": "member-of-the-operational-staff-lausanne-495111",
+      "source": "arbeitnow",
+      "title": "Member of the Operational Staff",
+      "company": "Coprod",
+      "location": "Lausanne",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Keep a hardware company running. You own the back office of coprod: legal, accounting, admin and the workshop itself, so the founders and engineers can spend their time on robots. What you’ll do Run the office and workshop: suppliers, deliveries, equipment, insurance, the things nobody notices until they break Keep the books in order: invoices, expense flow, bank reconciliation, monthly close with our accountant, VAT and payroll filings Handle contracts and legal admin: NDAs, employment contracts, supplier agreements, commercial register updates, work permits Own procurement and vendor relationships, from PCB fabs to the coffee machine Set up the processes a growing team needs: onboarding, expense policy, document management Take whatever comes off the founders’ desks next What we’re looking for 1 to 4 years in operations, office management, accounting or legal admin, ideally in a startup or small company Comfortable with Swiss admin: AVS, LPP, VAT, commercial register, the usual Fluent French and English; German is a plus Organised, discreet, allergic to loose ends You’d rather fix a process than complain about it Junior and senior profiles welcome. No degree requirement. Read our values first; if you’re a fit, the rest will follow. Find more English Speaking Jobs in Switzerland on Arbeitnow",
+      "skills": [
+        "Business Dev"
+      ],
+      "url": "https://www.arbeitnow.ch/jobs/companies/coprod/member-of-the-operational-staff-lausanne-495111",
+      "posted_at": "2026-12-29T15:40:19+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Full Time"
+        ]
+      },
+      "fetched_at": "2026-12-30T01:15:38.867885+00:00"
+    },
+    {
+      "external_id": "lead-konzernauditor-privatbank-zurich-19616",
+      "source": "arbeitnow",
+      "title": "Lead Konzernauditor Privatbank",
+      "company": "coni+partner AG",
+      "location": "Zürich",
+      "is_remote": false,
+      "engagement_type": "freelance",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "coni + partner ist ein seit 1993 bestehendes Beratungshaus mit Sitz in Zürich und Niederlassungen in Düsseldorf und Shanghai. Unsere Stärke ist die passgenaue Besetzung von Positionen entsprechend der Unternehmenskultur, unter genauer Betrachtung fachlicher Kompetenzen, Referenzen und «soft skills» der Kandidaten. Unser Kunde ist das Konzernaudit eines internationalen Bankkonzerns in Zürich. Wir suchen einen zertifizierten Revisionsspezialisten (m, w, d) als Lead Konzernauditor Privatbank Ihre Aufgaben: Leitung und Durchführung umfassender Prüfungen in verschiedenen Buseinessbereichen des Private Bankings / Steuerung des gesamten Prüfungszyklus, einschliesslich Planung, laufender Kontrolle und Überwachung der Prüfungsdauer sowie der fristgerechten Präsentation der Ergebnisse / Mitwirkung an der Bewertung verschiedener Anlageklassen, darunter Aktien, Fixed Income, Derivate, Kredite, Fonds, Immobilien, etc. / Erarbeitung von Empfehlungen zur Verbesserung der Effizienz und Qualität von Prozesse, Implementierung von KI-Lösungen und Minimierung der Risiken / Enge Zusammenarbeit mit den Stakeholdern als zentraler Ansprechpartner sowie Aufbau starker Beziehungen zu Schlüsselmitarbeitern / Zusammenarbeit mit dem Leiter der internen Revision und Optimierung der Prüfungsmethodik, einschliesslich innovativer Ansätze / Mitwirkung an wichtigen internen Initiativen, einschliesslich der Durchführung von Schulungsprogrammen / Teilnahme an Ad-hoc-Prüfungen. Ihr Profil: Bachelor- oder Master-Abschluss in Betriebs- oder Volkswirtschaftslehre / CIA-, CPA-, CA- oder ACCA-Qualifikation / Einschlägige praktische Berufserfahrung als Auditor im Private Banking in einer internationalen Bank oder als Wirtschaftsprüfer im Prüfungsteam für Banken / Kenntnis der Schweizer Bankregulierung / Ausgeprägtes analytisches Denken mit Blick für das grosse Ganze / Selbstständig in der Entscheidungsfindung / Erfahrung in der Datenanalyse von Vorteil / Kritisches Denken und empathische Persönlichkeit / Flai",
+      "skills": [
+        "Auditor"
+      ],
+      "url": "https://www.arbeitnow.ch/jobs/companies/conipartner-ag/lead-konzernauditor-privatbank-zurich-19616",
+      "posted_at": "2026-12-29T17:00:46+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Unbefristeter arbeitsvertrag",
+          "teamleitung"
+        ]
+      },
+      "fetched_at": "2026-12-30T01:15:38.866354+00:00"
+    },
+    {
+      "external_id": "manager-internal-auditor-asset-management-zurich-158909",
+      "source": "arbeitnow",
+      "title": "Manager Internal Auditor Asset Management",
+      "company": "coni+partner AG",
+      "location": "Zürich",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "coni + partner, established 1993, is a consultancy company with headquarters in Zurich and subsidiaries in Düsseldorf and Shanghai. We are specialised in custom-fit staffing in tune with the corporate culture by ensuring a perfect match of professional skills, references and personal as well as social skills of successful candidates. Our client is the asset management audit of an international bank in Zurich. We are searching for a reporting specialist (m, f, d) as Manager Internal Auditor Asset Management Your Tasks: Leading and conducting comprehensive audits of financial statements for private equity, private debt and private real estate funds / Management of the entire audit cycle, including planning, ongoing control and monitoring of the audit duration, including the timely presentation of findings / Contributing to the complex valuation of various asset classes, including property, debt securities, equities, non-performing loans and fund of funds / Developing and implementing recommendations to improve the efficiency and quality of processes, including AI solutions / Cooperate closely with stakeholders as the main point of contact, building strong relationships with key staff / Collaboration with the Head of Internal Audit and optimisation of audit methodology, including innovation / Involvement in key internal initiatives, including the delivery of training programs / Participation in ad hoc audits. Your Profile: Master’s or Bachelor’s degree in Business Administration, Finance or Economics / CPA, CIA or ACCA / Professional experience at a ‘Big Four’ firm, in asset management or with a fund manager / Knowledge of Swiss banking regulation / Knowledge and understanding of current concepts and practices relating to internal audit and internal control systems / Analytical thinking / Ability to think and act independently / Self-motivated and team-oriented / Willingness to take on responsibility / Conscientiousness / Good communication and teamwork skills / Commit",
+      "skills": [
+        "Auditor"
+      ],
+      "url": "https://www.arbeitnow.ch/jobs/companies/conipartner-ag/manager-internal-auditor-asset-management-zurich-158909",
+      "posted_at": "2026-12-29T17:00:47+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Indefinite contract (unbefristeter arbeitsvertrag)",
+          "manager"
+        ]
+      },
+      "fetched_at": "2026-12-30T01:15:38.863735+00:00"
+    },
+    {
+      "external_id": "customer-engineering-partner-switzerland-487173",
+      "source": "arbeitnow",
+      "title": "Customer Engineering Partner- Switzerland",
+      "company": "colabsoftware",
+      "location": "Remote",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "About CoLab At CoLab, we help mechanical engineering teams bring life-changing products to market years sooner. We build AI for engineers designing cars, medical devices, and jet engines. Products this complex aren't sketched and sent to production. Teams spend months on iterations, reviews, and tests, predicting how every part performs before anything is built. CoLab is where those reviews happen, and we capture the rationale behind every change. Other tools show what changed between versions. Only CoLab knows why. That's how our AI helps manufacturers like Bobcat, Triumph Motorcycles, and GE Appliances make better decisions, eliminate rework cycles, and get to market faster. Proudly based in St. John’s, Newfoundland, CoLab started with one customer in 2018. Since then we’ve raised a $72M Series C , been named the 57th fastest growing company in North America by Deloitte ( Fast 500™ ), signed multi-year AI partnerships with companies like Bombardier , and grown to a team of 250+. About the Role Customer Engineering is CoLab's frontline technical team for solving customer challenges. Our customers reach market sooner only when their engineering teams change how they design, review, and release products. Customer engineers lead that change. Customer engineers work alongside Sales and Product. Sales focuses on the commercial side, including pricing, contracts, and renewals. Product focuses on the roadmap, shaped by what we learn from customers. The Customer Engineering team focuses on the technical side: understanding the customer's problems, designing the solution, and driving the change that makes it stick. For some customer engineers, that means being a part of the entire customer journey: from the first problem statement, through initial deployment, to expansion across the enterprise. Others build a specialty craft, going deep on how we sell CoLab, complex solution design, or how we drive change across large engineering organizations. You can move between these pa",
+      "skills": [
+        "Sales"
+      ],
+      "url": "https://www.arbeitnow.ch/jobs/companies/colabsoftware/customer-engineering-partner-switzerland-487173",
+      "posted_at": "2026-12-29T18:55:33+00:00",
+      "raw_metadata": {
+        "job_types": []
+      },
+      "fetched_at": "2026-12-30T01:15:38.860997+00:00"
+    },
+    {
+      "external_id": "enterprise-account-executive-paris-france-262338",
+      "source": "arbeitnow",
+      "title": "Enterprise Account Executive",
+      "company": "Alan",
+      "location": "Paris, France",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Health can’t wait . Not for symptoms to get worse. Not for a six‑month appointment. Not for a system to catch up. But that’s exactly how healthcare works today. You wait, until you can’t. Alan exists to end the wait. Health is a universal right, and we believe this right can only become real when it’s coupled with prevention. We need to stop treating health as something we repair and start treating it as something we build, every day. It’s not solely a question of willpower. It’s the healthcare system itself that needs to work for everyone, in a sustainable way. So we are building the new standard in prevention insurance. Alan is the first company that integrates insurance, prevention, and care into a single, acclaimed user experience. We are on an incredible journey to build a global leading company, with a unique culture . We already partner with 40K+ companies of all sizes, serving more than 1M+ members, and have reached €800M+ in ARR. Prevention as the new norm. That's what we're building with our team of 1000+ people. If it speaks to you: we're hiring across France, Spain, Belgium, and Canada. And beyond. Disclaimer: We're open to hire Account Executives across our Paris, Bordeaux, Marseille, Lyon, Annecy, Nantes, Lille and Biarritz offices. ⭐️ The Enterprise Account Executive job We’re expanding our Sales team in France and are looking for a ‘full-stack’ Enterprise Sales to engage with prospects and turn them into happy Alan customers. You will join a team that mostly focuses on large companies from Tech, Syntec, HCR, and B2B services, interacting with everyone from HR executives to CEOs. Why is this segment interesting? Diverse workforce : Mix of 60% cadres / 40% non-cadres, often with subsidiaries or multi-site operations, ranging from highly tech-savvy employees to those requiring digital adoption support. Critical challenges : Multi-stakeholder decision processes involving HRD, CFO, CEO, Payroll, CSE, Legal, Purchasing, Comp & Ben, Accounting, Brokers (cre",
+      "skills": [
+        "Sales 🇫🇷"
+      ],
+      "url": "https://www.arbeitnow.fr/jobs/companies/alan/enterprise-account-executive-paris-france-262338",
+      "posted_at": "2026-12-29T00:40:12+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Full Time"
+        ]
+      },
+      "fetched_at": "2026-12-30T01:15:38.858454+00:00"
+    },
+    {
+      "external_id": "procurement-category-manager-gpu-as-a-service-paris-477208",
+      "source": "arbeitnow",
+      "title": "Procurement Category Manager, GPU as a Service",
+      "company": "Mistral.ai",
+      "location": "Paris",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "About Mistral Mistral provides full-stack AI solutions: from frontier models to developer tools, applications, and compute. We partner with enterprises tackling the hardest problems across high-stakes industries like finance, manufacturing, defense, healthcare, and the public sector, co-creating customized AI systems that they can run on their terms. We are a dynamic, collaborative team passionate about AI and its potential to transform society. Our diverse workforce thrives in competitive environments and is committed to driving innovation. Our teams are distributed between Europe, North America, Asia and the Middle East. We are creative, low-ego and team-spirited. The Role As a Procurement Category Manager – GPU as a Service on the General Procurement team, you will own Mistral's rented GPU and cloud compute capacity end to end, from sourcing to contract management. Mistral is scaling the training and inference of its models on rented GPU capacity, and this spend is growing fast. You will build this category from scratch and secure the capacity Mistral needs at the best possible cost and terms, negotiating with a small panel of global providers. You will manage different types of suppliers: large cloud providers on multi-year agreements, specialized GPU cloud providers, and short-term brokers for surge needs such as training runs. You will allocate capacity across internal workloads, customer offerings, and external fallback. What You Will Do Negotiate multi-year capacity agreements with major cloud providers covering GPU, CPU, storage, and data Contract GPU-as-a-service capacity with specialized providers, and short-term bridge capacity with brokers for urgent needs such as model training Maintain up-to-date market intelligence on GPU capacity and pricing to ground negotiations, and maintain a forward capacity roadmap Manage the capacity portfolio across internal use, customer offerings, and external fallback, with clear allocation rules Lead RFPs/RFQs, benchmark",
+      "skills": [
+        "Finance"
+      ],
+      "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/procurement-category-manager-gpu-as-a-service-paris-477208",
+      "posted_at": "2026-12-29T15:40:19+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Full Time"
+        ]
+      },
+      "fetched_at": "2026-12-30T01:15:38.842329+00:00"
+    },
+    {
+      "external_id": "head-of-alliances-manager-f-h-paris-314564",
+      "source": "arbeitnow",
+      "title": "Head of Alliances - Manager (F/H)",
+      "company": "Vmlenterprisesolutions",
+      "location": "Paris",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Who We Are WPP Enterprise Solutions designs, builds, and operates the growth systems that competitive businesses rely on. In a world where Al is reshaping how companies drive growth, we lead clients in business transformation and marketing modernization, connecting strategy directly to execution. Our 12,000 experts in engineering and platforms, commerce, consulting, content transformation, CRM, and CX work within a unified global operating unit across 40+ markets. WPP Enterprise Solutions works alongside best-in-class partners including Adobe, AWS, Braze, Google, Microsoft, Salesforce, and Shopify, as well as innovators in AI, to deliver growth solutions tailored to the needs of our clients’ businesses. VML, part of WPP, supports WPP Enterprise Solutions by helping brands activate transformation through creativity and experience. Nous recrutons, pour renforcer nos équipes Sales, un.e Head of Alliances. Missions En tant que Head of Alliances, vous pilotez le go-to-market de WPP Enterprise Solutions avec nos partenaires technologiques stratégiques (Adobe, AWS, Braze, Google, Microsoft, Salesforce, Shopify) et les innovateurs de l’IA. Point de convergence entre nos partenaires, nos équipes commerciales et nos Business Units, vous transformez la force de l’écosystème en pipeline, en différenciation et en croissance. Comme l’ensemble de l’équipe de Business Développement, vous reposez sur un profil hybride dont les 2 piliers sont d’être : Responsable du go-to-market conjoint avec nos partenaires technologiques stratégiques : co-construction des offres, des plans d’affaires et de la démarche de co-selling autour de nos capabilities auprès de clients et prospects, Orchestrateur de l’écosystème en interne : enablement des équipes, montée en compétence et certifications sur les plateformes partenaires, pour activer la bonne expertise au sein de WPP Enterprise Solutions et du réseau WPP Cette hybridation est la clé du succès : être à la fois moteur du business généré via l’éc",
+      "skills": [
+        "Client & Business Leadership"
+      ],
+      "url": "https://www.arbeitnow.fr/jobs/companies/vmlenterprisesolutions/head-of-alliances-manager-f-h-paris-314564",
+      "posted_at": "2026-12-29T18:55:39+00:00",
+      "raw_metadata": {
+        "job_types": []
+      },
+      "fetched_at": "2026-12-30T01:15:38.839474+00:00"
+    },
+    {
+      "external_id": "setter-instagram-community-manager-confirme-h-f-paris-348926",
+      "source": "arbeitnow",
+      "title": "Setter Instagram / Community Manager confirmé (H/F)",
+      "company": "Eva Travel",
+      "location": "Paris",
+      "is_remote": true,
+      "engagement_type": "freelance",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Tu sais transformer un DM en rendez-vous ? Ici, les conversations t'attendent déjà. ET Academy, c'est l'académie d'Eva Travel : elle forme des femmes à vivre de la création de contenu. Ton job : répondre vite et bien en DM et en commentaires sur les comptes Instagram d'Eva Travel et d'ET Academy, et guider chaque personne vers la bonne ressource ou vers un appel avec l'équipe. Les chiffres Plus de 339 000 abonnés sur le compte d'Eva Travel. Plus de 11 000 abonnés sur le compte ET Academy. Un volume intense de messages et de commentaires, tous les jours. Ce que tu fais Tu réponds aux DM des deux comptes : nouvelles abonnées, réactions aux stories, messages entrants. Tu réponds aux commentaires et tu ouvres la conversation en privé quand c'est pertinent. Tu comprends où en est la personne : sa situation, son objectif, ce qui la bloque. Tu l'orientes vers la bonne ressource, ou vers un appel avec l'équipe. Tu es très réactif·ve : ici, la vitesse de réponse fait la différence. Tu suis tes conversations dans nos outils et tu fais un point chaque soir. Ta rémunération Pas de fixe : ta rémunération est principalement variable, et supérieure au marché. Mission en indépendant, 100 % à distance. Le détail est donné aux profils retenus. Pour postuler, il faut tout cocher Tu as plus de 2 ans d'expérience en setting Instagram ou en community management, avec des résultats à montrer. Tu gères un gros volume de conversations sans perdre en qualité. Tu écris un français impeccable, naturel et chaleureux. Tu connais les codes d'Instagram et de la création de contenu. Tu es autonome et digne de confiance : tu parles au nom de la marque. Tu acceptes une rémunération variable, sans fixe. Envoie dans ta candidature Postule avec le bouton de cette page, avec ton CV et ta lettre de motivation. Dans ta lettre, mets : Le lien de ta vidéo Loom de 2 minutes : ton profil, ton expérience et tes performances (obligatoire). Tes résultats en chiffres sur ta dernière mission : conversations par jou",
+      "skills": [
+        "Remote",
+        "Social Media Manager"
+      ],
+      "url": "https://www.arbeitnow.fr/jobs/companies/eva-travel/setter-instagram-community-manager-confirme-h-f-paris-348926",
+      "posted_at": "2026-12-29T21:00:40+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Auto-entrepreneur/indépendant",
+          "freelance",
+          "professionnel / expérimenté"
+        ]
+      },
+      "fetched_at": "2026-12-30T01:15:38.836817+00:00"
+    },
+    {
+      "external_id": "director-enterprise-sales-france-paris-430347",
+      "source": "arbeitnow",
+      "title": "Director Enterprise Sales, France",
+      "company": "veeamsoftware",
+      "location": "Paris",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Veeam is the Data and AI Trust Company, specializing in helping organizations ensure their data and AI are fully understood, secured, and resilient to enable the acceleration of safe AI at scale. As the market leader in both data resilience and data security posture management, Veeam is built for the convergence of identity, data, security, and AI risk. Headquartered in Seattle with offices in more than 30 countries, Veeam protects over 550,000 customers worldwide, who trust Veeam to keep their businesses running. Join us as we go fearlessly forward together, growing, learning, and making a real impact for some of the world’s biggest brands. About the Role The Director , Enterprise Sales leads Veeam’s enterprise sales team in the region, turning company strategy into actionable account and pipeline plans that grow revenue in our most strategic accounts. You will coach and empower Enterprise Account Executive (EA s ), personally help close large, complex opportunities, and work across Sales Engineering, Alliances, Channel, Marketing, and Customer Success to deliver consistent, accurate results against ambitious targets . &nbsp; What You’ll Do Own the enterprise segment’s commercial strategy, account coverage model, and priorities, balancing between short-term revenue and building long-term business. &nbsp; Lead key account and customer relationship strategies, partnering with Customer Success, PreSales, Channel and Marketing teams to deliver a consistent experience to expand into existing installed base. &nbsp; Translate market trends and prospects needs into qualified pipeline of new customers to deliver a sustainable growth. &nbsp; Shape deals strategy for major opportunities, engage executive sponsors, and orchestrate Sales Engineering, Deal Desk, and Legal, to move complex, multi-stakeholder deals to close. Guide commercial policies and pricing that support profitable growth. &nbsp; Set the standard for solutions selling, value-based selling, and competitive posi",
+      "skills": [
+        "Field Sales",
+        "South 1000065"
+      ],
+      "url": "https://www.arbeitnow.fr/jobs/companies/veeamsoftware/director-enterprise-sales-france-paris-430347",
+      "posted_at": "2026-12-29T21:55:29+00:00",
+      "raw_metadata": {
+        "job_types": []
+      },
+      "fetched_at": "2026-12-30T01:15:38.834075+00:00"
+    },
+    {
+      "external_id": "funds-associate-london-234748",
+      "source": "arbeitnow",
+      "title": "Funds Associate",
+      "company": "Navys",
+      "location": "London",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "About Navys Navys is building the operational backbone of private capital. Private funds invest on behalf of pension funds, universities and families, yet much of the work behind them still runs through email and spreadsheets. Navys takes on that work through Sam, our AI associate for fund operations. Sam understands the processes a fund depends on, reads and analyzes the documents, chases the individuals who owe a response and sees the matter through to completion. Decisions that call for judgment go to the people responsible for them. Fund managers and some of the largest law firms in the world already rely on Navys. We have supported more than $100 million of secondary transactions and more than $10 billion of fundraising. We are backed by The LegalTech Fund and belong to the NVIDIA, Google and Anthropic startup programs. You will join early enough to shape both the product and the company. London, in the office. £30 to £60 an hour, depending on experience. The role Sam can check an investor’s subscription documents for errors and missing information, and run an LP transfer from the first request to signature. You will review that work as counsel would, and teach Sam how to do it better. You will take part in our work for clients, alongside our funds lawyers and engineers, and use what clients tell us to improve how Sam works. You will work only from documents that we provide. Please never bring us client documents or confidential information from elsewhere. What you will do Work with our team on fundraising, investor onboarding, capital calls, transfers and portfolio sales. Correct Sam’s work and explain the reasoning behind every correction. Teach Sam how experienced practitioners approach a matter, and turn the problems you have seen in practice into tests that Sam must pass. Take in client feedback and work with our engineers to act on it. What you need Private funds experience, as a paralegal or associate at a law firm, or in-house at a fund manager. Hands-o",
+      "skills": [
+        "Legal"
+      ],
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/navys/funds-associate-london-234748",
+      "posted_at": "2026-12-29T15:40:18+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Contract"
+        ]
+      },
+      "fetched_at": "2026-12-30T01:15:38.831228+00:00"
+    },
+    {
+      "external_id": "sales-and-marketing-intern-london-364754",
+      "source": "arbeitnow",
+      "title": "Sales and Marketing Intern",
+      "company": "Navys",
+      "location": "London",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "About Navys Navys is building the operational backbone of private capital. Private funds invest on behalf of pension funds, universities and families, yet much of the work behind them still runs through email and spreadsheets. Navys takes on that work through Sam, our AI associate for fund operations. Sam understands the processes a fund depends on, reads and analyzes the documents, chases the individuals who owe a response and sees the matter through to completion. Decisions that call for judgment go to the people responsible for them. Fund managers and some of the largest law firms in the world already rely on Navys. We have supported more than $100 million of secondary transactions and more than $10 billion of fundraising. We are backed by The LegalTech Fund and belong to the NVIDIA, Google and Anthropic startup programs. You will join early enough to shape both the product and the company. London, in the office five days a week for six months. £28,120 a year pro rata, about £14,060 in total. The role Fund managers are responsible for billions, and many still run their operations through email. You will help us reach them and show them the work that Navys can take on for them. You will learn how software is marketed and sold to fund managers and law firms, from the first post they read to the signed contract. You will have your own targets and speak with prospects from the first weeks. What you will do Research fund managers and law firms, and identify the right person to approach. Write outreach that earns a reply, and maintain our pipeline so that the next step with every firm is clear. Help produce our LinkedIn posts, newsletter and articles. Help prepare demonstrations, pitches and events. What you need An interest in marketing and in finance, law or technology, as a student or recent graduate. Clear writing, and the confidence to open a conversation with someone you have never met. The discipline to follow up without being reminded. Availability for six mont",
+      "skills": [
+        "Commercial"
+      ],
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/navys/sales-and-marketing-intern-london-364754",
+      "posted_at": "2026-12-29T15:40:18+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Intern"
+        ]
+      },
+      "fetched_at": "2026-12-30T01:15:38.828094+00:00"
+    },
+    {
+      "external_id": "senior-customer-success-manager-12-month-ftc-london-426918",
+      "source": "arbeitnow",
+      "title": "Senior Customer Success Manager (12 month FTC)",
+      "company": "Permutive",
+      "location": "London, England",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "About the Role We’re looking for a Senior Customer Success Manager to join us on a 12 month FTC, you'll build strategic relationships and improve client health across a portfolio of 15–20 publishing customers in EMEA. Your book will be mainly mid-market publishers, from innovative national and regional news brands to some of the most exciting specialist titles in the region, alongside a small number of enterprise accounts. You'll help your customers create and plan their data driven advertising strategy, and make sure they're taking the right steps to grow revenue through first-party data. About the Team You’ll be joining a collaborative, diverse customer success team based in London, Berlin, Paris and across the United States. We’re focused on ensuring our customers meet their organisations’ strategic goals while helping us achieve world-class customer satisfaction and net revenue retention. We’re a forward-thinking team who cares deeply about our customers’ businesses; we’re industry experts and consultants. We’re the voice, eyes and ears of our customers at Permutive, and we work hard to spread customer empathy across every internal team. What you’ll be doing? Achieve and maintain high customer health through strategic success and account planning, executive engagement (e.g. Executive Business Reviews), improving product usage, and helping clients meet their business objectives Manage a book of 15–20 EMEA publishers, mostly mid-market with some enterprise accounts, several of which run global businesses. Understand their commercial strategy, needs and pain points, and bring those insights back to the business Help your clients build and optimise their direct-sold advertising business, and support their go-to-market through 1:1 and at-scale enablement Build relationships across each customer's organisation, from senior leaders to day-to-day stakeholders Partner with teams across Permutive to deliver the most value for our customers and maintain high customer satis",
+      "skills": [
+        "Customer Success"
+      ],
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/permutive/senior-customer-success-manager-12-month-ftc-london-426918",
+      "posted_at": "2026-12-29T15:40:18+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Full Time"
+        ]
+      },
+      "fetched_at": "2026-12-30T01:15:38.825287+00:00"
+    },
+    {
+      "external_id": "customer-success-director-london-64705",
+      "source": "arbeitnow",
+      "title": "Customer Success Director",
+      "company": "Permutive",
+      "location": "London, England",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "About the Role As Customer Success Director, you’ll be a senior member of the team in EMEA, owning a portfolio of our most strategic enterprise customers, across publishers, broadcasters and audio businesses activating advertising across web, app, audio and CTV. You’ll be fully accountable for the commercial health of your book, owning renewals, upsell and cross-sell, and measured on Gross Retention and Net Dollar Retention. You’ll also be an example to the rest of the team, setting best practice for customer relationship management and acting as a mentor for the team.. What you’ll be doing As Customer Success Director, you’ll deepen our strategic relationships with top tier customers in the UK and Europe, most of which have a global presence. You’ll drive continuous improvements in customer health, help customers advance their first party audience strategies, enable collaboration with advertiser partners, and guide them in leveraging first-party data to unlock new revenue opportunities. Great CSDs here connect the dots. You’ll understand the value of each product use case and link it to others, driving holistic adoption of Permutive rather than a single product. You’ll know what each customer needs to achieve over the year, build the sequential plan to get them there, and take them on that journey. Your goal should be to continuously identify ways to evolve their strategy and lead a creative process to unlock additional pockets of value for them, deeply solidifying our position as their strategic, long-term partner. About the Team You’ll be joining a collaborative, diverse customer success team based in London, Berlin, Paris and across the United States. We’re focused on ensuring our customers meet their organisations’ strategic goals while helping us achieve world-class customer satisfaction and net revenue retention. We’re a forward thinking team who cares deeply about our customers’ businesses; we’re industry experts and consultants. We’re the voice, eyes and ea",
+      "skills": [
+        "Customer Success"
+      ],
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/permutive/customer-success-director-london-64705",
+      "posted_at": "2026-12-29T15:40:18+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Full Time"
+        ]
+      },
+      "fetched_at": "2026-12-30T01:15:38.822390+00:00"
+    },
+    {
+      "external_id": "manager-gipmd-direct-sales-london-456845",
+      "source": "arbeitnow",
+      "title": "Manager, GIP&MD (Direct Sales)",
+      "company": "Square Enix Europe",
+      "location": "London, UK",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Job Description The Manager, Direct Sales Global IP and Merchandise (GIP&MD) is responsible for planning and executing events, pop-up shops, as well as the launch of owned stores across European territories. This role will handle the full-cycle of our merchandise business where it pertains to direct sales. This includes planning, budgeting, contracting, execution, post-analysis, and continuously improving our direct sales business to maximize growth and sales. Additionally, they may manage relationships with merchandise vendors, distributors, and retail partners to optimise and enhance business opportunities, specifically when it is necessary to execute Direct Sales related activations and initiatives. This role will also specifically support event planning and strategy relating to growth opportunities of the Final Fantasy trading card game (FFTCG). This includes working with internal stakeholders, retailers, and distributors to execute events such as FFTCG organized play. A highly organized, efficient, and productive leader, this person plays a critical role in building strong connections between Square Enix merchandise with a global audience. Role, Responsibilities, & KPIs Conduct research on direct sales activities of competitors in the video game and IP business within the assigned region and share insights with supervisors to support company profit growth. Develop monthly strategic plans to participate and maximize sales at events (conventions, in-store events, FFTCG events), pop-up stores, and owned stores. Coordinate with relevant departments and stakeholders to promptly execute approved projects, optimizing operations with a strong sense of urgency. Hold regular meetings with Square Enix Japan direct Sales Division to continuously improve operations across regions. Plan pop-up shops, develop concepts, prepare proposal materials for Headquarters approval, and present to supervisors. Create P&L statements for each project to maximize sales and profit and prese",
+      "skills": [
+        "Merchandise"
+      ],
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/square-enix-europe/manager-gipmd-direct-sales-london-456845",
+      "posted_at": "2026-12-29T15:40:18+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Full Time"
+        ]
+      },
+      "fetched_at": "2026-12-30T01:15:38.819607+00:00"
+    },
+    {
+      "external_id": "global-account-executive-at-united-media-london-462790",
+      "source": "arbeitnow",
+      "title": "Global Account Executive at United Media",
+      "company": "United Media",
+      "location": "London, England, United Kingdom",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Are you someone who thrives in a fast-paced environment, where you are given the autonomy and support to handle large amounts of responsibility? Are you looking for the opportunity to accelerate your sales career whilst also being surrounded by an exceptional entrepreneurial team with motivated and extremely driven people? The role You'll be responsible for managing and growing a portfolio of sponsors across our international conferences, building long-term relationships with senior decision-makers and driving sponsorship revenue. This is a high-performance B2B sales role with a strong focus on sponsor retention, renewals and account growth, alongside identifying and closing new sponsorship opportunities. What we're looking for We're looking for a commercially driven salesperson who enjoys building strong client relationships, growing accounts and consistently delivering against revenue targets. You should have: At least 2 years of B2B sales experience. A proven track record of achieving or exceeding individual revenue targets. Experience managing client relationships, retaining customers and identifying opportunities to grow existing accounts. Confidence engaging, pitching and negotiating with senior decision-makers. Strong commercial instincts and the ability to identify new revenue opportunities. Ambition, resilience and ownership – you take responsibility for your portfolio, performance and results. Excellent communication and relationship-building skills. This role might not be the right fit if... You prefer a role focused purely on relationship management, without responsibility for sales and revenue. You don't enjoy negotiating, closing deals and working towards commercial targets. You're not comfortable taking ownership of client relationships and proactively identifying opportunities to grow accounts. You're looking for a hybrid or remote position – our London team works together from the office five days a week. What you'll do Manage and retain sponsors: B",
+      "skills": [],
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/united-media/global-account-executive-at-united-media-london-462790",
+      "posted_at": "2026-12-29T15:45:31+00:00",
+      "raw_metadata": {
+        "job_types": []
+      },
+      "fetched_at": "2026-12-30T01:15:38.816819+00:00"
+    },
+    {
+      "external_id": "dach-senior-solution-engineer-london-11194",
+      "source": "arbeitnow",
+      "title": "DACH Senior Solution Engineer (f/m/d)",
+      "company": "contentful",
+      "location": "London",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "About The Opportunity Our Solution Engineers (f/m/d) are close partners of our sales team and own key components of the sales process, including infrastructural/architectural discovery, collaborative solution design, and technical validation. Solution Engineers may travel up to 50% of the time and will have the opportunity to work with teams worldwide, from visionary brands to innovative digital agencies. What To Expect?&nbsp; Work directly with our Account Executives to support DACH customers Support our sales team in helping prospects understand what’s possible with Contentful and how it compares to older legacy technologies Understand prospects' project requirements, help prospects validate these requirements against our platform, identify and mitigate technical and business risks Create product demonstrations and assist with technical evaluations to demonstrate how our platform solves identified business problems and integrates into a prospect’s technology stack Communicate prospect and customer needs and product feedback to product management, marketing, and sales. Collaborate with Solution Architects and Customer Success Managers to ensure that newly-signed customers successfully implement and launch their projects with Contentful What You Need To Be Successful Fluency in English and German are required The desire to work in a fast-paced environment, across multiple opportunities and teams 3-5 years experience as a Sales/Solution Engineer/Architect or Solution Consultant for a cloud-based, growth-oriented PaaS or SaaS company; or 5-10 years experience as a developer working on digital experience delivery utilising marketing technology platforms focused on CMS, Commerce, Personalisation, etc. Strong presentation skills that demonstrate the ability to clearly and sympathetically convey business and technical knowledge to our varying personas that are both marketing-focused and technical-focused. Proven experience with current web technologies (JavaScript framewo",
+      "skills": [
+        "Sales"
+      ],
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/contentful/dach-senior-solution-engineer-london-11194",
+      "posted_at": "2026-12-29T15:55:34+00:00",
+      "raw_metadata": {
+        "job_types": []
+      },
+      "fetched_at": "2026-12-30T01:15:38.813483+00:00"
+    },
+    {
+      "external_id": "spa-manager-ultra-luxury-spa-opportunity-stoke-poges-198435",
+      "source": "arbeitnow",
+      "title": "Spa Manager - Ultra-Luxury Spa Opportunity",
+      "company": "Spa Elite",
+      "location": "Stoke Poges",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "SPA MANAGER STOKE PARK | BUCKINGHAMSHIRE Location: Stoke Park Road, Stoke Poges, Slough, Buckinghamshire, SL2 4PG A rare opportunity to shape and lead the newly renovated luxury spa at one of Britain's most prestigious private estates. THE OPPORTUNITY Spa Elite is delighted to be exclusively recruiting an exceptional Spa Manager for Stoke Park, one of Britain's most distinguished and iconic private estates. Following an extensive period of restoration and transformation, Stoke Park is entering an exciting new chapter. This is a rare opportunity to play a management role in establishing and shaping an exclusive spa experience within an extraordinary luxury estate. This is an excellent opportunity for an accomplished Manager to shape an exceptional Spa at one of the most prestigious hotels in the UK. You will play a hands-on role in building a talented team, delivering guest experience and ensuring the 5-star standards are met. The newly refurbished, stunningly appointed spa features three high-end luxurious treatment rooms, a hair salon with three styling stations and further scope to introduce other services. We are looking for an individual who has the vision, confidence and commercial understanding to ensure guest satisfaction alongside profitability and can make their mark and take the spa forward. THE ROLE | EXPERIENCE & QUALIFICATIONS REQUIRED This is a hands-on Management role. The successful applicant will be happy to lead by example, delivering treatments to support the team and meet business demands. We are inviting experienced Spa Managers to apply who have a proven background in five-star hotels, luxury destination spas, exclusive private estates or equivalent high-end hospitality environments. You will have overall responsibility for the management, commercial performance and guest experience of the spa, ensuring every aspect of the operation runs seamlessly and to exceptional standards. Experienced in delivering exceptional service to HNWIs and discerni",
+      "skills": [
+        "Beauty",
+        "Wellness"
+      ],
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/spa-elite/spa-manager-ultra-luxury-spa-opportunity-stoke-poges-198435",
+      "posted_at": "2026-12-29T18:00:37+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Permanent employment contract (open-ended contract)",
+          "manager"
+        ]
+      },
+      "fetched_at": "2026-12-30T01:15:38.810519+00:00"
+    },
+    {
+      "external_id": "global-account-executive-at-private-equity-insights-london-499982",
+      "source": "arbeitnow",
+      "title": "Global Account Executive at Private Equity Insights",
+      "company": "Privateequityinsights",
+      "location": "London",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Are you someone who thrives in a fast-paced environment, where you are given the autonomy and support to handle large amounts of responsibility? Are you looking for the opportunity to accelerate your sales career whilst also being surrounded by an exceptional entrepreneurial team with motivated and extremely driven people? The role You’ll be responsible for managing and growing a portfolio of sponsors across our international conferences, building long-term relationships with senior decision-makers and driving sponsorship revenue. This is a high-performance B2B sales role with a strong focus on sponsor retention, renewals and account growth, alongside identifying and closing new sponsorship opportunities. What we’re looking for We’re looking for a commercially driven salesperson who enjoys building strong client relationships, growing accounts and consistently delivering against revenue targets. You should have: At least 2 years of B2B sales experience. A proven track record of achieving or exceeding individual revenue targets. Experience managing client relationships, retaining customers and identifying opportunities to grow existing accounts. Confidence engaging, pitching and negotiating with senior decision-makers. Strong commercial instincts and the ability to identify new revenue opportunities. Ambition, resilience and ownership – you take responsibility for your portfolio, performance and results. Excellent communication and relationship-building skills. This role might not be the right fit if... You prefer a role focused purely on relationship management, without responsibility for sales and revenue. You don't enjoy negotiating, closing deals and working towards commercial targets. You're not comfortable taking ownership of client relationships and proactively identifying opportunities to grow accounts. You're looking for a hybrid or remote position – our London team works together from the office five days a week. What you’ll do Manage and retain sponsors: B",
+      "skills": [
+        "Sales"
+      ],
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/privateequityinsights/global-account-executive-at-private-equity-insights-london-499982",
+      "posted_at": "2026-12-29T18:55:35+00:00",
+      "raw_metadata": {
+        "job_types": []
+      },
+      "fetched_at": "2026-12-30T01:15:38.807784+00:00"
+    },
+    {
+      "external_id": "account-executive-296480",
+      "source": "arbeitnow",
+      "title": "Account Executive",
+      "company": "Zone & Co",
+      "location": "Remote",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Zone &amp; Company Software Consulting LLC (“Zone”) is the ERP-native AI platform for financial operations, purpose-built for organizations running on Oracle NetSuite. We are redefining how finance teams operate by delivering an AI-powered system that automates, connects, and scales financial workflows directly within the ERP. As the AI operating system for finance teams in NetSuite, Zone enables more than 4,500 customers worldwide to run smarter, faster, and with greater accuracy. Our platform spans the full financial lifecycle, including Quote-to-Cash, Procure-to-Pay, Treasury, Payroll Management, and Record-to-Report, eliminating manual processes and unlocking real-time financial intelligence. By embedding intelligence directly into NetSuite, Zone helps finance teams move beyond reactive work to proactive, strategic impact. Learn more at www.zoneandco.com or follow us on LinkedIn: linkedin.com/company/zoneandco . About the role Zone &amp; Co. is looking for a high-velocity Account Executive to sell finance automation solutions to the Office of the CFO. We move fast, set ambitious goals, and expect our team to deliver. Our targets are designed to be achievable, and we're looking for disciplined, driven sellers who know how to manage a pipeline, maintain deal momentum, and consistently convert opportunities into closed business. You'll own pipeline generation through strategic outbound prospecting, complemented by additional opportunities from our partner ecosystem and marketing team. If you thrive in a fast-paced sales environment, are comfortable navigating short sales cycles, bring rigor to your MEDDPICC process, and enjoy building relationships face-to-face with partners and customers, this could be the opportunity for you. You'll also have the chance to develop deep expertise across a broad and growing product portfolio in a dynamic, expanding market. What you'll do: Own a net new number. Win new logos across a defined EMEA territory against an annual ARR targ",
+      "skills": [
+        "Direct Sales"
+      ],
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/zone-co/account-executive-296480",
+      "posted_at": "2026-12-29T18:55:37+00:00",
+      "raw_metadata": {
+        "job_types": []
+      },
+      "fetched_at": "2026-12-30T01:15:38.804694+00:00"
+    },
+    {
+      "external_id": "optimisation-principal-london-5981",
+      "source": "arbeitnow",
+      "title": "Optimisation Principal",
+      "company": "Vmlenterprisesolutions",
+      "location": "London",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Who We Are WPP Enterprise Solutions designs, builds, and operates the growth systems that competitive businesses rely on. In a world where Al is reshaping how companies drive growth, we lead clients in business transformation and marketing modernization, connecting strategy directly to execution. Our 12,000 experts in engineering and platforms, commerce, consulting, content transformation, CRM, and CX work within a unified global operating unit across 40+ markets. WPP Enterprise Solutions works alongside best-in-class partners including Adobe, AWS, Braze, Google, Microsoft, Salesforce, and Shopify, as well as innovators in AI, to deliver growth solutions tailored to the needs of our clients’ businesses. VML, part of WPP, supports WPP Enterprise Solutions by helping brands activate transformation through creativity and experience. We are seeking an experienced Optimisation Principal to lead experimentation-led growth (ELG) initiatives for our key global clients. In this role, you will define and execute data-driven growth strategies, champion a culture of continuous testing and learning, and integrate modern tech stacks to deliver measurable ROI and long-term business impact. What You’ll Be Doing 1. Strategy &amp; Innovation Drive Growth Strategy: Define and deploy scalable Experimentation-Led Growth (ELG) frameworks, methodologies, and best practices tailored to client business objectives. Cultivate Testing Culture: Champion an evidence-driven mindset across client organisations, shifting teams from basic A/B testing to sophisticated, hypothesis-led experimentation. Insights to Action: Lead cross-functional teams in designing, executing, and analysing experiments, translating complex data into strategic growth initiatives. 2. Global Client &amp; Stakeholder Partnership Strategic Ownership: Act as the principal advisor for all global optimisation activities, building trusted relationships with senior client stakeholders across diverse regions. Performance Storytellin",
+      "skills": [
+        "Marketing Effectiveness & Intelligence"
+      ],
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/vmlenterprisesolutions/optimisation-principal-london-5981",
+      "posted_at": "2026-12-29T18:55:38+00:00",
+      "raw_metadata": {
+        "job_types": []
+      },
+      "fetched_at": "2026-12-30T01:15:38.802057+00:00"
+    },
+    {
+      "external_id": "design-leader-senior-design-manager-narvik-campus-165848",
+      "source": "arbeitnow",
+      "title": "Design Leader (Senior Design Manager) - Narvik Campus",
+      "company": "Nscaleoperationsukltd",
+      "location": "Remote",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Design Leader (Senior Design Manager) – Narvik Campus Own the design of one of Europe's largest AI campuses – and help build it. Above the Arctic Circle, on the edge of a Norwegian fjord, we are building a 230MW AI campus powered by renewable hydropower. It is the largest AI infrastructure investment Norway has seen, it is under construction right now, and it will house tens of thousands of next-generation GPUs. We need someone to own the design. Not just manage drawings and consultants, but sit at the heart of the project, shape the technical decisions and work shoulder to shoulder with our delivery teams until the campus is live. If you have spent your career on complex, technically demanding projects and want the one that defines the next chapter, this is it. Why Nscale, why now There has never been a better moment to join us. Nscale is building the infrastructure behind Europe's AI future, and 2026 has been the year that ambition became reality: Backed to build. A $2bn Series C in March, led by Aker and 8090 Industries, plus a further $790m from five major European and Nordic banks to accelerate Narvik. Real scale, real momentum. Flagship campuses in Norway, Portugal and the US, serving some of the world's most demanding AI customers. Room to grow. Narvik has a further 115MW of planned expansion beyond the current 230MW build. But here is what makes this moment special. We are still small and agile enough that one person's judgement genuinely shapes the outcome: decisions are made quickly, by the people closest to the work. At the same time, we are building out the internal teams, standards and ways of working that will deliver for our customers for years to come. That means you will not inherit a rulebook. You will help write it. Join now and you will be one of the people who built the foundations of Nscale, not someone who arrived after the hard part was done. The role This role is bigger than the title suggests. You will own the design function on our Narvik ",
+      "skills": [
+        "Engineering Design EMEA"
+      ],
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/nscaleoperationsukltd/design-leader-senior-design-manager-narvik-campus-165848",
+      "posted_at": "2026-12-29T21:55:26+00:00",
+      "raw_metadata": {
+        "job_types": []
+      },
+      "fetched_at": "2026-12-30T01:15:38.799295+00:00"
+    },
+    {
+      "external_id": "173192",
+      "source": "jobicy",
+      "title": "Counsel, Commercial & Product",
+      "company": "SeatGeek",
+      "location": "USA",
+      "is_remote": true,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": "USD",
+      "description": "SeatGeek believes live events are powerful experiences that unite humans. With our technological savvy and fan-first attitude we’re simplifying and modernizing the ticketing industry. As Counsel, Commercial and Product, you will help drive SeatGeek's growth on two fronts: facilitating deal negotiation and execution for our enterprise SaaS business, and partnering with our product teams to bring new features and experiences to market. You’ll work directly with business stakeholders across Sales, Product, Engineering, Marketing, and Operations and you’ll have real ownership from day one on a legal team that is still building the playbooks it will scale with. What you'll do Commercial Draft, negotiate, and structure complex enterprise SaaS and sponsorship agreements with major sports franchises and other strategic partners, managing deals from first draft through signature and working closely with our enterprise sales team and prospective clients Review, draft, and negotiate a wide variety of other commercial agreements and amendments, including analytics, product integration, licensing, professional services, and general vendor and operations agreements Lead negotiations directly with counterparties and their counsel, driving open issues to resolution and keeping deals moving on business timelines Create and update contract templates and playbooks as our business evolves and grows Help develop processes to ensure ongoing compliance with contractual commitments, and provide practical, solutions-oriented advice to help client teams navigate issues that arise in the customer relationship, such as service outages and SLA remedies Build strong, day-to-day relationships with our sales and business leaders as a responsive and reliable point of contact Product Partner with product and business teams throughout all stages of product development, from ideation and design through testing and launch Proactively identify, analyze, and mitigate legal and regulatory risks at every s",
+      "skills": [
+        "Legal & Compliance"
+      ],
+      "url": "https://jobicy.com/jobs/173192-counsel-commercial-product-2",
+      "posted_at": "2026-12-29T17:06:22+00:00",
+      "raw_metadata": {
+        "jobType": [
+          "Full-Time"
+        ],
+        "jobLevel": "Senior"
+      },
+      "fetched_at": "2026-12-30T01:15:38.760769+00:00"
+    },
+    {
+      "external_id": "171960",
+      "source": "jobicy",
+      "title": "Senior Manager, Network Medical Economics",
+      "company": "Oscar",
+      "location": "USA",
+      "is_remote": true,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": "USD",
+      "description": "Hi, we're Oscar . We're hiring a Senior Manager, Network Medical Economics to join our Actuarial team. Oscar is the first health insurance company built around a full stack technology platform and a relentless focus on serving our members. We started Oscar in 2012 to create the kind of health insurance company we would want for ourselves—one that behaves like a doctor in the family. About the role: The Senior Manager, Network Medical Economics leads financial analysis and provides actuarial insight to support Oscar's provider contracting and network strategy. You will own end-to-end financial evaluation of complex, high-impact provider negotiations and develops contracting guardrails, unit cost targets, and financial benchmarks to advance network affordability and performance. In close partnership with Network Strategy & Performance, Regional Actuarial, Medical Economics, and Data teams, the Senior Manager evaluates new network strategies, identifies financial risks and opportunities, and strengthens analytical methods and tools. You will translate complex analyses into clear recommendations and reporting, helping business and operational leaders make informed decisions about provider reimbursement and network initiatives. You will report into the Director, Actuarial. Work Location: This is a remote position based in the field, open to candidates who reside in: ((Alabama; Arizona; Arkansas; California; Colorado; Connecticut; District Of Columbia; Florida; Georgia; Idaho; Illinois; Indiana; Iowa; Kansas; Kentucky; Maine; Maryland; Massachusetts; Michigan; Minnesota; Mississippi; Missouri; Nebraska; Nevada; New Hampshire; New Jersey; New Mexico; New York; North Carolina; Ohio; Oregon; Pennsylvania; Rhode Island; South Carolina; South Dakota; Tennessee; Texas; Utah; Vermont; Virginia; Washington; Wisconsin.)). While your daily work will be completed from your home office, occasional travel may be required for team meetings and company events. #LI-Remote Pay Transparenc",
+      "skills": [
+        "Finance & Accounting"
+      ],
+      "url": "https://jobicy.com/jobs/171960-senior-manager-network-medical-economics",
+      "posted_at": "2026-12-29T17:15:14+00:00",
+      "raw_metadata": {
+        "jobType": [
+          "Full-Time"
+        ],
+        "jobLevel": "Director"
+      },
+      "fetched_at": "2026-12-30T01:15:38.755761+00:00"
+    },
+    {
+      "external_id": "173199",
+      "source": "jobicy",
+      "title": "Email Marketing Specialist",
+      "company": "Distro",
+      "location": "Mexico",
+      "is_remote": true,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Email Marketing Specialist Listo Global Colombia (Remote) Save Apply About Thriveworks Thriveworks is one of the leading mental healthcare companies in the USA, with over 2,800 employees, founded by and still led by clinicians. We have recently launched a new vision to become America's most valued mental healthcare company—where our teams can fulfill their purpose and do their best work, where clients are treated with warmth and respect, and where communities benefit from access to high-quality care that helps them heal and thrive in life. Thriveworks is committed to providing accessible, top-tier mental health services through a network of licensed therapists and mental health professionals. As we enter this exciting new chapter, our mission remains focused on helping people live happier, healthier lives through both in-person and online counseling services. About the Job We're looking for a Lifecycle Marketing Specialist to join our marketing team and help us scale a growing lifecycle program. You'll own B2B campaign briefing and build simple, single-path email and SMS journeys, working closely with our Senior Lifecycle Marketing Manager to keep programs moving and QA'd before they launch. This is a great fit for someone who wants to build real hands-on lifecycle marketing skills — briefing stakeholders, translating requirements into build-ready specs, and executing clean, well-tested journeys — while learning from a senior lifecycle marketer and growing toward more complex campaign work over time. What Success Looks Like You're detail-oriented and comfortable owning a checklist from brief to launch. You know how to ask stakeholders the right questions to turn a rough request into a clear, build-ready brief. You take QA seriously — you'd rather catch a broken link or a wrong segment before it ships than after. You're comfortable working across teams (B2B stakeholders, QA, and your manager) and you communicate clearly and proactively when something needs input or i",
+      "skills": [
+        "Marketing & Sales"
+      ],
+      "url": "https://jobicy.com/jobs/173199-email-marketing-specialist",
+      "posted_at": "2026-12-29T18:12:04+00:00",
+      "raw_metadata": {
+        "jobType": [
+          "Full-Time"
+        ],
+        "jobLevel": "Senior"
+      },
+      "fetched_at": "2026-12-30T01:15:38.750670+00:00"
+    },
+    {
+      "external_id": "173200",
+      "source": "jobicy",
+      "title": "Change Manager",
+      "company": "Lingaro",
+      "location": "Mexico",
+      "is_remote": true,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Growth through diversity, equity, and inclusion. As an ethical business, we do what is right — including ensuring equal opportunities and fostering a safe, respectful workplace for each of us. We believe diversity fuels both personal and business growth. We're committed to building an inclusive community where all our people thrive regardless of their backgrounds, identities, or other personal characteristics. What you'll be doing You shape the change direction with the client and deliver it wave by wave. Develop the global change strategy and governance with the client, and act as the central point of accountability for change across overlapping deployment waves. Build the Case for Change, Leader Action Plans and a phased change resourcing model aligned to the deployment roadmap, accounting for overlapping go-lives and peak business periods. Lead change impact assessments across the end-to-end process, by function and by market, and explain in plain language what the new technology changes for each role. Influence senior executives across functions and regions at programme level, and coordinate change work with the technology delivery partners. Manage change at project level in each wave, including stakeholder maps, communication plans, change networks and readiness checks before go-live. Produce change materials yourself when required, from strategic decks for leadership to change videos, training content and job aids, and brief designers when the volume calls for it. Design adoption measurement, starting with manual metrics such as login frequency, cases resolved, AI acceptance rate and auto-match rate, moving to digital adoption tracking such as WalkMe and Ardoq once deployed, and linking adoption to business results such as cycle time. Build change capability in the programme team and among senior stakeholders through coaching, and contribute to the client's change framework, methods and templates. What we're looking for We look for proven change management on ",
+      "skills": [
+        "Project & Program Management"
+      ],
+      "url": "https://jobicy.com/jobs/173200-change-manager",
+      "posted_at": "2026-12-29T18:12:06+00:00",
+      "raw_metadata": {
+        "jobType": [
+          "Contract"
+        ],
+        "jobLevel": "Senior"
+      },
+      "fetched_at": "2026-12-30T01:15:38.745842+00:00"
+    },
+    {
+      "external_id": "remote-senior-elixir-engineer-germany-106507",
+      "source": "arbeitnow",
+      "title": "Senior Elixir Engineer",
+      "company": "Driftrock",
+      "location": "Germany",
+      "is_remote": true,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Driftrock is hiring a Senior Elixir Engineer to join one of our product squads and help build the marketing technology that powers vehicle sales for some of the world's biggest car brands. Quick facts Team: Engineering Reports to: Engineering Team Lead Location: Remote, UK or abroad, with a few hours of daily UK overlap Contract: Full time, permanent Salary: £60,000 to £80,000, plus share options Start date: As soon as we find the right person Driftrock's product runs on a pragmatic Elixir and Phoenix LiveView stack, solving real marketing challenges for our B2B customers. As more of the world's biggest car brands come on board, we're growing our engineering team and the volume of data we process for them. Right now we're building lead qualification across communication channels and bringing it together in our Single Customer View, optimising our event-driven architecture for growing workloads, and expanding into a new vertical where people will use Driftrock day to day. You'll join a small, high-discipline squad, ship to production from your first weeks, and take ownership of substantial features from design through to rollout. You'll work alongside engineers who care about how they build, and you'll have a real say in how the squad works and what it builds. What you'll be working with Our platform is a set of Elixir services that talk to each other over APIs and RabbitMQ, store data in PostgreSQL and Redis, and run background work with Oban. The UI is server-rendered with Phoenix LiveView and TailwindCSS. We lean on Extreme Programming, test-driven development and pair programming, plan weekly, and keep a close eye on how the product behaves through observability and data. A small amount of legacy Ruby is on its way to Elixir. What you'll own You'll own the delivery of features within your squad end to end, shipping well-tested, production-ready Elixir that moves our product and our customers' results forward, and helping set the technical bar for the people aroun",
+      "skills": [
+        "Engineering",
+        "Marketing and Advertising",
+        "Engineering Team",
+        "Remote"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/driftrock/remote-senior-elixir-engineer-germany-106507",
+      "posted_at": "2026-12-29T15:20:21+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Full time",
+          "mid-senior"
+        ]
+      },
+      "fetched_at": "2026-12-30T01:15:38.744328+00:00"
+    },
+    {
+      "external_id": "173201",
+      "source": "jobicy",
+      "title": "Fullstack Python Developer - freelance",
+      "company": "Lingaro",
+      "location": "Poland",
+      "is_remote": true,
+      "engagement_type": "freelance",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Growth through diversity, equity, and inclusion. As an ethical business, we do what is right — including ensuring equal opportunities and fostering a safe, respectful workplace for each of us. We believe diversity fuels both personal and business growth. We're committed to building an inclusive community where all our people thrive regardless of their backgrounds, identities, or other personal characteristics. Freelance Cooperation – What Does It Mean? Open-ended freelance agreement. An active sole proprietorship (B2B) is required throughout the duration of the agreement. Part-time engagement. Work up to 50% of full-time workload, depending on current project needs. Flexibility that fits your schedule. We’ll reach out whenever a suitable project opportunity comes up. If you’re available and interested, you can choose to join the project. If the timing isn’t right, you’re always free to decline without terminating the agreement. No need to worry about the equipment. Freelancers typically work using equipment provided by us. Depending on the project, you may receive access to a virtual machine instead. What you'll be doing Design, develop, and maintain backend services using Python. Build and optimize RESTful APIs and microservices. Work with Microsoft Azure (priority) or GCP to design, deploy, and manage cloud solutions. Implement CI/CD pipelines and automated testing workflows. Work with Docker and Kubernetes in production environments. Collaborate in an Agile/Scrum team and participate in code reviews, planning, and architecture discussions. Optionally contribute to frontend development using JavaScript/TypeScript, HTML, CSS, and frameworks such as React or Angular. What we're looking for Strong commercial experience in Python backend development at Lead or Senior level. Hands-on experience with Microsoft Azure (preferred), including designing, deploying, and maintaining cloud-based solutions. Experience with GCP is also acceptable. Proven experience with backend f",
+      "skills": [
+        "Software Engineering"
+      ],
+      "url": "https://jobicy.com/jobs/173201-fullstack-python-developer-freelance",
+      "posted_at": "2026-12-29T18:12:30+00:00",
+      "raw_metadata": {
+        "jobType": [
+          "Contract"
+        ],
+        "jobLevel": "Senior"
+      },
+      "fetched_at": "2026-12-30T01:15:38.740412+00:00"
+    },
+    {
+      "external_id": "gtm-strategy-operations-manager-post-sales-berlin-321780",
+      "source": "arbeitnow",
+      "title": "GTM Strategy & Operations Manager, Post-Sales",
+      "company": "N8N",
+      "location": "Berlin, Germany",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "The AI orchestration of your wildest imagination. n8n is the open workflow orchestration platform built for the new era of AI. We give technical teams the freedom of code with the speed of no-code, so they can automate faster, smarter, and without limits. Backed by a fiercely inventive community and 500+ builder-approved integrations, we’re changing the way people bring systems together and scale ideas for impact. Since our founding in 2019, we’ve grown into a diverse team of over 450 - working across Europe and the US, connected by a shared builder spirit and with our centre of gravity in Berlin. Along the way, we’ve: Cultivated a community of more than 650,000 active developers and builders Earned 210K+ GitHub stars, making us one of the world’s Top 40 most popular projects Backed by top investors, from Sequoia’s first German seed to our SAP's recent strategic investment - bringing us to a $5.2bn valuation Built an awesome culture (check out our latest offsite ) That’s the company we’ve built. Now we’d love to see what you can build. If you’re applying, try n8n out - whether you’re technical or not - and share a screenshot of your first workflow with us. The easiest place to start is here: app.n8n.cloud/register . We’re in a defining moment of an incredible journey. Come and build with us. 🎯 Your main goal will be to be the strategic partner to our post-sales leadership : build the plans, operating rhythm and automation that grow NRR and make Customer Success, Renewals and Support faster and better. This is a hands-on individual contributor role in n8n’s Strategy & Operations team. You don’t need a Customer Success background: we care more about sharp analytical thinking, ownership and the ability to drive programs across teams. Strong GTM Strategy & Ops, GTM program management, consulting or BizOps profiles are very welcome. PLANNING & ANALYSIS Build capacity and coverage models, and own book design, rebalancing and segmentation for the post-sales team. Analyse r",
+      "skills": [
+        "Operations"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/n8n/gtm-strategy-operations-manager-post-sales-berlin-321780",
+      "posted_at": "2026-12-29T15:40:15+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Full Time"
+        ]
+      },
+      "fetched_at": "2026-12-30T01:15:38.738859+00:00"
+    },
+    {
+      "external_id": "173203",
+      "source": "jobicy",
+      "title": "English to Bulgarian Review Lead for UI, Marketing & Product Content",
+      "company": "Welo Global",
+      "location": "Argentina,  Australia,  Austria,  Belgium,  Brazil,  Bulgaria,  Canada,  China,  Costa Rica,  Croatia,  Czechia,  Denmark,  Finland,  France,  Germany,  Greece,  Hong Kong,  Hungary,  Ireland,  Israel,  Italy,  Japan,  Lithuania,  Malaysia,  Mexico,  Netherlands,  New Zealand,  Norway,  Philippines,  Poland,  Portugal,  Romania,  Singapore,  South Korea,  Spain,  Sweden,  Switzerland,  Thailand,  Türkiye,  UAE,  UK,  USA,  Vietnam",
+      "is_remote": true,
+      "engagement_type": "freelance",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "About Welo Global Welo Global is a leader in multilingual AI, technology, and content solutions serving over 2,000 clients in 300 languages. The company combines globally scaled multilingual infrastructure, including a network of over 500,000 linguists and domain experts, with advanced NLP, computational linguistics, and best-in-class compliance backed by seven ISO certifications. Welo Global’s five brands—Welocalize (multilingual content and localization services for global enterprises), Park IP (intellectual property and patent translation services for law firms and corporate legal teams), Welo Life Sciences (regulated language and compliance-aligned content solutions for pharmaceutical, biotech, and medical device organizations), Adapt (multilingual performance-led digital marketing agency), and Welo Data (multilingual data generation, evaluation, and human data infrastructure for AI systems)—serve distinct customer segments with purpose-built expertise, fit-for-purpose solutions, and supporting technology. weloglobal.com The Role We are seeking an experienced English into Bulgarian Review Lead / Back-up Review Lead to serve as the language quality owner and primary client-facing linguistic expert for a leading global technology client. You will own the locale’s interpretation of the client’s quality standards and make sure that the Post-Editing Lead, Post Editors, and Reviewers all work to the same shared understanding of “good”. You will be the main point of contact for the client’s Language Manager on quality discussions, arbitration, and escalations, and you will drive consistency, quality governance, and continuous improvement across UI, marketing, product, informational, legal, and support content. Project Details - Location: Remote (based in one of the approved countries below - Bulgaria included ) - Expected volume: Approximately 24 hours per month based on project needs - Employment type: Freelance / Independent Contract - Task type: Language Lead Suppor",
+      "skills": [
+        "QA & Testing"
+      ],
+      "url": "https://jobicy.com/jobs/173203-english-to-bulgarian-review-lead-for-ui-marketing-product-content",
+      "posted_at": "2026-12-29T18:32:53+00:00",
+      "raw_metadata": {
+        "jobType": [
+          "Contract"
+        ],
+        "jobLevel": "Senior"
+      },
+      "fetched_at": "2026-12-30T01:15:38.734936+00:00"
+    },
+    {
+      "external_id": "senior-implementation-consultant-munchen-bavaria-17914",
+      "source": "arbeitnow",
+      "title": "Senior Implementation Consultant (m/f/d)",
+      "company": "soficonv",
+      "location": "München, Bavaria",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "About the job You are the expert navigator for our most complex client projects. As a Senior Implementation Consultant, you leverage your deep industry knowledge and technical expertise to steer global automotive and leasing giants through critical software implementations. You don't just configure a system; you design the future operational landscape of our clients. In this pivotal role within a hidden champion of mobility tech, you act as a mentor to your team and a strategic partner to our customers, ensuring that our software \" Miles \" delivers maximum impact. Your responsibilities will include: &nbsp; You take full ownership of large-scale implementation projects, from initial scoping to final delivery You analyze intricate business requirements and design sophisticated solutions that push the boundaries of what is possible with Miles You act as a primary point of contact for key stakeholders, managing expectations and building strong, trust-based relationships You mentor and coach junior and mid-level consultants, fostering a culture of excellence and continuous learning within the team You identify opportunities for process improvements and contribute to the strategic roadmap of our implementation methodology You collaborate closely with product management and development teams to translate market needs into new software features Your skills and interests: &nbsp; You have built an impressive track record in software implementation, IT consulting, or business analysis over several years You possess expert-level knowledge of the automotive finance, leasing, or fleet management industry You thrive in challenging environments and have successfully managed complex projects with multiple stakeholders You are passionate about sharing your knowledge and have experience in leading or mentoring teams You combine strong analytical skills with a pragmatic, solution-oriented mindset You communicate fluently in German and English and enjoy working in a diverse, internation",
+      "skills": [
+        "Customer Service Team Germany - CDE"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/soficonv/senior-implementation-consultant-munchen-bavaria-17914",
+      "posted_at": "2026-12-29T15:55:30+00:00",
+      "raw_metadata": {
+        "job_types": []
+      },
+      "fetched_at": "2026-12-30T01:15:38.733463+00:00"
+    },
+    {
+      "external_id": "173206",
+      "source": "jobicy",
+      "title": "Engagement Manager, Customer Success",
+      "company": "Nash",
+      "location": "USA",
+      "is_remote": true,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "If you've spent the last few years in consulting, you know the work: get inside a client's operation, find where value is leaking, and go after it. This is that job, except here you keep the clients. You keep an ongoing relationship with the clients where your engagement would normally end. You'll run a book of Nash 's strategic and enterprise customers, four or five strategic accounts or about ten enterprise ones. When a deal is sold, a Solutions Consultant scopes and builds each deployment. Your role during onboarding is to learn the operation alongside them and take the lead once the customer is live.From there, your job is to make sure every account gets the most out of Nash, and to keep finding what would make it better. What you'll do Learn each operation from the inside. Join during onboarding with the Solutions Consultant and Engineers, so by go-live you know how the customer runs as well as the people who built it. Find the opportunities and go after them. Every account has four kinds: Adoption: customers are engaged with the services they purchased, as well as all future releases of Nash that are applicable to their operations, including our AI Agents. Operations: better on-time performance, lower cost per delivery, fewer exceptions. Efficiency: accounts that run cleanly, with day-to-day work handled by Support instead of you. Growth: a well-run account surfaces new opportunities. You bring them to the Account Executive and Solutions Consultant to pursue. Run each account on a cadence. Quarterly adoption goals, a regular operating review with the customer's team, and business reviews with their leadership. Spot risk early. Know the health of every account in your book, and act before a problem becomes an escalation. Work across Nash. Support handles day-to-day requests, Solutions Consultants and Engineering handle builds, and Account Executives handle the commercial side. You're the one who knows what each account needs from all of them. Keep up with the p",
+      "skills": [
+        "Customer Support & Success"
+      ],
+      "url": "https://jobicy.com/jobs/173206-engagement-manager-customer-success-2",
+      "posted_at": "2026-12-29T18:35:36+00:00",
+      "raw_metadata": {
+        "jobType": [
+          "Full-Time"
+        ],
+        "jobLevel": "Director"
+      },
+      "fetched_at": "2026-12-30T01:15:38.729684+00:00"
+    },
+    {
+      "external_id": "senior-integration-consultant-munchen-bavaria-453938",
+      "source": "arbeitnow",
+      "title": "Senior Integration Consultant (m/f/d)",
+      "company": "soficonv",
+      "location": "München, Bavaria",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "About the job You are the strategic mastermind behind the digital connectivity of our enterprise clients. As a Senior Integration Consultant, you don't just build interfaces; you define the integration architecture for massive automotive and financial ecosystems. You operate at the highest level of technical complexity, ensuring that \" Miles \" serves as the beating heart of a connected landscape. In this high-impact role at a hidden champion of mobility tech, you act as a technical authority, a trusted advisor to client CIOs, and a mentor who elevates the entire integration practice within Sofico. Your responsibilities will include: &nbsp; You take full architectural ownership of large-scale integration projects, designing resilient, high-volume data exchange ecosystems You act as a strategic advisor to our clients' IT leadership, guiding them through complex decisions regarding API strategies and system decoupling You define and enforce integration best practices and standards, ensuring consistency and quality across multiple projects You serve as the ultimate escalation point for the most critical and complex technical challenges, solving problems others cannot You lead and mentor a team of integration consultants, fostering a culture of technical excellence and continuous innovation You collaborate directly with our R&amp;D department to shape the future of our core integration framework based on real-world enterprise needs Your skills and interests: &nbsp; You have an extensive track record in software architecture and system integration, ideally within the financial or automotive sector You possess mastery of integration patterns (e.g., SOA, Microservices, Event-Driven Architecture) and technologies (Java, REST, SOAP, Kafka, Camel) You are driven by the challenge of orchestrating complex IT landscapes and have a vision for how modern systems should communicate You have proven experience in technical leadership, enjoying the role of a mentor and knowledge multip",
+      "skills": [
+        "Customer Service Team Germany - CDE"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/soficonv/senior-integration-consultant-munchen-bavaria-453938",
+      "posted_at": "2026-12-29T15:55:30+00:00",
+      "raw_metadata": {
+        "job_types": []
+      },
+      "fetched_at": "2026-12-30T01:15:38.728174+00:00"
+    },
+    {
+      "external_id": "173215",
+      "source": "jobicy",
+      "title": "Account Manager",
+      "company": "SOCi",
+      "location": "USA",
+      "is_remote": true,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": "USD",
+      "description": "Who We Are: SOCi is redefining how multi-location enterprises achieve local and AI search visibility with the world’s first agentic workforce. Built specifically for distributed brands, SOCi’s brand-trained agents are guided by a unified visibility engine that autonomously executes and optimizes local marketing work across AI search, GEO ecosystems, social, and reviews — ensuring every location is visible, discoverable, and growing in today’s geo-driven landscape. Trusted by leading brands like Ford, Ace Hardware, and Liberty Tax, and recognized by Fast Company as one of the World’s Most Innovative Companies, SOCi transforms marketing from software you manage into work that gets done — intelligently, consistently, and at scale. About the role: We’re looking for a results-driven Account Manager to focus on expanding and retaining revenue within our existing client base. This role partners closely with our Customer Success Managers, who own day-to-day client relationships, to identify growth opportunities and manage all aspects of upsell and renewal negotiations. You’ll play a critical role in driving revenue expansion by executing renewal strategies, negotiating contracts, and ensuring a smooth, timely process from proposal to signature. Responsibilities: Build and execute account plans to drive growth and retention across SOCi’s commercial multi-location customer base. Cultivate deep, long-term relationships with executive stakeholders and decision-makers within your accounts. Act as a trusted advisor, ensuring clients maximize value from SOCi’s platform and services. Represent SOCi at customer-facing events, industry conferences, and strategic account reviews. Serve as a subject matter expert on localized marketing at scale, helping clients solve complex challenges with SOCi solutions. Partner cross-functionally with customer success, product, and marketing to deliver exceptional customer experiences. Identify upsell and cross-sell opportunities to expand SOCi’s fo",
+      "skills": [
+        "Sales"
+      ],
+      "url": "https://jobicy.com/jobs/173215-account-manager",
+      "posted_at": "2026-12-29T19:05:47+00:00",
+      "raw_metadata": {
+        "jobType": [
+          "Full-Time"
+        ],
+        "jobLevel": "Director"
+      },
+      "fetched_at": "2026-12-30T01:15:38.723315+00:00"
+    },
+    {
+      "external_id": "ki-implementierer-berlin-463056",
+      "source": "arbeitnow",
+      "title": "KI-Implementierer (m/w/d)",
+      "company": "innovIT AG",
+      "location": "Berlin",
+      "is_remote": true,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Über innovIT AG Die innovIT AG denkt Rechenzentren neu: schneller geplant, modular aufgebaut und technisch präzise umgesetzt. Hinter unseren Lösungen steht ein Team mit mehr als 15 Jahren Erfahrung in Planung, Bau und Betrieb von Rechenzentren – alle Gewerke kommen aus dem eigenen Haus. Wir bauen die Infrastruktur für KI – und wollen KI auch selbst so nutzen, dass sie unseren Alltag wirklich leichter macht. Dafür suchen wir keinen reinen Techie, sondern jemanden, der Menschen begeistert und mitnimmt. Aufgaben Du findest gemeinsam mit den Fachbereichen heraus, wo KI echten Nutzen bringt, und setzt Prioritäten. Du führst KI-gestützte Abläufe ein – vom Prozessdesign über den Pilot bis zum Rollout. Du befähigst unsere Mitarbeitenden: mit Schulungen, Begleitung im Alltag und einem offenen Ohr. Du entwickelst die Prozesse laufend weiter und machst den Erfolg messbar. Du bist die Schnittstelle zwischen Fachbereichen, IT und Geschäftsführung. Qualifikation Mehrjährige Erfahrung in Prozess-, Projekt- oder Change-Management, idealerweise in Digitalisierung oder Organisationsentwicklung Anwendungsorientiertes KI-Verständnis: Möglichkeiten, Grenzen und Datenschutz Du nutzt KI-Assistenten und Automatisierung selbst ganz selbstverständlich Starke Kommunikation und Moderation – du überzeugst, statt zu verordnen Verhandlungssicheres Deutsch Ein Plus: Erfahrung als Coach oder Trainer. Das bieten wir Gestaltungsfreiheit: Du baust die KI-Nutzung bei uns von Grund auf mit auf Direkte Zusammenarbeit mit dem CEO und kurze Entscheidungswege Ein Zukunftsthema in einem Unternehmen, das die Infrastruktur für KI selbst baut Home-Office mit flexiblem Standort Unbefristeter Arbeitsvertrag und 30 Tage Erholungsurlaub Hochwertiges Smartphone und Laptop Du erfüllst nicht jeden Punkt zu 100 %? Schick uns deinen Lebenslauf trotzdem und erzähl uns, warum es passen könnte! Entscheidend sind Erfahrung darin, Veränderungen mit Menschen umzusetzen, und echte Begeisterung für KI. Du bist bei uns richtig, ",
+      "skills": [
+        "Remote",
+        "Business Consulting"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/innovit-ag/ki-implementierer-berlin-463056",
+      "posted_at": "2026-12-29T16:00:52+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Unbefristeter arbeitsvertrag",
+          "berufserfahren"
+        ]
+      },
+      "fetched_at": "2026-12-30T01:15:38.721184+00:00"
+    },
+    {
+      "external_id": "173222",
+      "source": "jobicy",
+      "title": "Account Manager (Property)",
+      "company": "SOCi",
+      "location": "USA",
+      "is_remote": true,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": "USD",
+      "description": "Who We Are: SOCi is redefining how multi-location enterprises achieve local and AI search visibility with the world’s first agentic workforce. Built specifically for distributed brands, SOCi’s brand-trained agents are guided by a unified visibility engine that autonomously executes and optimizes local marketing work across AI search, GEO ecosystems, social, and reviews — ensuring every location is visible, discoverable, and growing in today’s geo-driven landscape. Trusted by leading brands like Ford, Ace Hardware, and Liberty Tax, and recognized by Fast Company as one of the World’s Most Innovative Companies, SOCi transforms marketing from software you manage into work that gets done — intelligently, consistently, and at scale. About the role: We’re looking for a results-driven Account Manager to focus on expanding and retaining revenue within our existing client base. This role partners closely with our Customer Success Managers, who own day-to-day client relationships, to identify growth opportunities and manage all aspects of upsell and renewal negotiations. You’ll play a critical role in driving revenue expansion by executing renewal strategies, negotiating contracts, and ensuring a smooth, timely process from proposal to signature. Responsibilities: Build and execute account plans to drive growth and retention across SOCi’s commercial multi-location customer base. Cultivate deep, long-term relationships with executive stakeholders and decision-makers within your accounts. Act as a trusted advisor, ensuring clients maximize value from SOCi’s platform and services. Represent SOCi at customer-facing events, industry conferences, and strategic account reviews. Serve as a subject matter expert on localized marketing at scale, helping clients solve complex challenges with SOCi solutions. Partner cross-functionally with customer success, product, and marketing to deliver exceptional customer experiences. Identify upsell and cross-sell opportunities to expand SOCi’s fo",
+      "skills": [
+        "Sales"
+      ],
+      "url": "https://jobicy.com/jobs/173222-account-manager-property-2",
+      "posted_at": "2026-12-29T19:06:25+00:00",
+      "raw_metadata": {
+        "jobType": [
+          "Full-Time"
+        ],
+        "jobLevel": "Director"
+      },
+      "fetched_at": "2026-12-30T01:15:38.716042+00:00"
+    },
+    {
+      "external_id": "werkstudentin-account-management-kundensupport-berlin-314227",
+      "source": "arbeitnow",
+      "title": "Werkstudent:in – Account Management & Kundensupport (m/w/d)",
+      "company": "idealo internet GmbH",
+      "location": "Berlin",
+      "is_remote": false,
+      "engagement_type": "part-time-contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Als Werkstudent:in wirst du Teil unseres Teams, das täglich dafür sorgt, dass unsere Longtail-Händler erfolgreich auf idealo vertreten sind – und unsere Endkund:innen ein verlässliches Shopping-Erlebnis genießen. Du arbeitest operativ mit, bekommst fundierte Einblicke in modernes Account Management und hilfst dabei, Prozesse aktiv mitzugestalten. Deine Aufgaben Unterstützung unserer Longtail-Händler bei allen Fragen rund um ihre Präsenz und Zusammenarbeit auf idealo Beantwortung von Endkundenanfragen rund um die Nutzung der idealo Plattform. Mitarbeit bei der Prüfung von Händlern auf Einhaltung unserer Qualitätsstandards. Unterstützung des Account Managements bei vertrieblichen Themen (z. B. durch Vorbereitung von Account-Analysen, Identifikation von Optimierungspotenzialen). Das bringst du mit Laufendes Studium, idealerweise mit wirtschaftlichem Schwerpunkt. Zuverlässige, strukturierte und eigenständige Arbeitsweise. Interesse an vertrieblichen Themen. Gute Deutschkenntnisse in Wort und Schrift. Zuverlässige, strukturierte und eigenständige Arbeitsweise. Analytisches Denkvermögen und schnelle Auffassungsgabe. Bei idealo erwartet dich Du brauchst Urlaub? Wir bieten dir 30 Tage Urlaub. Reicht nicht? Du kannst jedes Jahr 15 weitere Tage zusätzlich per Gehaltsumwandlung “kaufen”. Du willst dich weiterbilden? Wir nehmen deine persönlichen Entwicklungsziele ernst und bieten dir neben unserem idealo Learning Hub, eLearning Angeboten (z.B. Udemy), Coachings & Mediation auch die Möglichkeit individuell von unserem Weiterbildungsbudget zu profitieren. Und was kann das Büro? Unser Büro, im Herzen Berlins, bietet neben dem “Standard-Kicker” auch hervorragendes kostenfreies Mittagessen, sowie kostenfreien Kaffee, Limonade und Feierabend-Bier. Dabei kannst du auf unserer wunderschönen Dachterrasse mit Kolleg:innen aus unserer Unternehmensgruppe netzwerken. Du willst auch mobil sein? Mit Job-Bike oder Deutschlandticket kein Problem – und das ist auch noch umweltfreundlich! Du möc",
+      "skills": [
+        "Sales",
+        "college coursework completed"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/idealo-internet-gmbh/werkstudentin-account-management-kundensupport-berlin-314227",
+      "posted_at": "2026-12-29T16:20:08+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Part-time fixed-term",
+          "student (college)"
+        ]
+      },
+      "fetched_at": "2026-12-30T01:15:38.714202+00:00"
+    },
+    {
+      "external_id": "173223",
+      "source": "jobicy",
+      "title": "Senior Software Engineer",
+      "company": "Convera",
+      "location": "APAC",
+      "is_remote": true,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Senior Software Engineer- (Data Engineering, AWS & MLOPs) Core skills: AWS, Snowflake, data ingestion, data transformation, SQL, MLOps and Python Location: Pune, India (Work from home) Role Overview We are seeking a Senior Data Engineer to design, build and operate scalable data pipelines and analytical solutions using AWS and Snowflake. This role will integrate data from enterprise applications, APIs, databases and files, transforming it into reliable datasets for analytics, reporting and AI/ML use cases. The ideal candidate combines strong engineering skills with experience delivering secure, reliable and cost-effective data platforms in production. You will be responsible for: Design and maintain batch and incremental data ingestion pipelines from APIs, relational databases, SaaS applications and file sources. Build AWS ingestion solutions using services such as Amazon S3, AWS Glue, Lambda, IAM and Step Functions. Develop Snowflake data models and transformation pipelines using SQL, Python, dbt or equivalent tools. Implement Bronze, Silver and Gold layers within a medallion architecture, with clear data contracts and lineage. Process structured and semi-structured data, including JSON, CSV and Parquet. Implement change data capture, incremental loading, deduplication, schema evolution and historical data management. Integrate datasets across systems using consistent business keys, reference mappings and transformation rules. Build data quality checks, reconciliation controls, monitoring, alerting and recovery procedures. Optimize Snowflake queries, warehouse usage and storage to improve performance and control costs. Implement access controls, encryption, secrets management and data protection requirements. Establish automated testing, CI/CD and repeatable deployment practices for data pipelines. Troubleshoot production issues, perform root cause analysis and improve pipeline reliability. Collaborate with analysts, data scientists, architects and business stakeho",
+      "skills": [
+        "Data Science & Analytics"
+      ],
+      "url": "https://jobicy.com/jobs/173223-senior-software-engineer",
+      "posted_at": "2026-12-29T19:06:33+00:00",
+      "raw_metadata": {
+        "jobType": [
+          "Full-Time"
+        ],
+        "jobLevel": "Senior"
+      },
+      "fetched_at": "2026-12-30T01:15:38.710317+00:00"
+    },
+    {
+      "external_id": "recruiting-consultant-berlin-316039",
+      "source": "arbeitnow",
+      "title": "Recruiting Consultant (m/w/d)",
+      "company": "ONE HAND RECRUITMENT",
+      "location": "Berlin",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Wir bei ONE HAND RECRUITMENT sind eine spezialisierte Personalberatung für den IT- und Technologiesektor. Wir bringen Menschen und Unternehmen zusammen, verstehen technologische Entwicklungen und begleiten unsere Kunden beim Aufbau leistungsstarker IT-Teams. Was uns antreibt? Persönliche Beziehungen, fachliche Exzellenz, unternehmerisches Denken und der gemeinsame Wille, jeden Tag besser zu werden. Aufgaben Du baust nachhaltige Beziehungen zu Kandidat:innen und Unternehmen auf. Du gewinnst neue Kunden, erkennst Geschäftsmöglichkeiten und entwickelst langfristige Partnerschaften. Du beschäftigst dich mit Technologien, Geschäftsprozessen und Unternehmensentwicklungen, um Entscheider auf Augenhöhe zu beraten. Du verantwortest den gesamten Vermittlungsprozess vom ersten Kundenkontakt bis zur erfolgreichen Besetzung. Du baust deine eigene Community auf und positionierst dich langfristig als Experte in deinem Markt. Du arbeitest eigenverantwortlich, bringst deine Ideen ein und gestaltest unsere gemeinsame Entwicklung aktiv mit. Qualifikation Begeisterung für Menschen, Technologien und wirtschaftliche Zusammenhänge. Erste Erfahrungen im Vertrieb, Recruiting oder Consulting oder den klaren Willen, dich in diesem Umfeld zu entwickeln. Unternehmerisches Denken, Eigeninitiative und den Ehrgeiz, etwas Eigenes aufzubauen. Empathie, Kommunikationsstärke und ein gutes Gespür für unterschiedliche Persönlichkeiten. Die Bereitschaft, Feedback anzunehmen, dich zu hinterfragen und aus Fehlern zu lernen. Freude an Networking, Social Media und persönlichem Austausch. Sehr gute Deutschkenntnisse in Wort und Schrift. Du musst kein IT-Experte sein. Viel wichtiger ist uns deine Neugier, technische Zusammenhänge verstehen zu wollen. Benefits Finanzielle Perspektive: Attraktives Fixgehalt und ungedeckelte Provisionen, die deinen persönlichen Erfolg honorieren. Strukturiertes Onboarding: Persönliches Mentoring, technische Fachtrainings, Vertriebscoachings und gemeinsame Kunden- und Kandidatenge",
+      "skills": [
+        "Recruitment and Selection"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/one-hand-recruitment/recruiting-consultant-berlin-316039",
+      "posted_at": "2026-12-29T17:30:46+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Unbefristeter arbeitsvertrag",
+          "berufseinstieg"
+        ]
+      },
+      "fetched_at": "2026-12-30T01:15:38.708753+00:00"
+    },
+    {
+      "external_id": "173226",
+      "source": "jobicy",
+      "title": "Manager, Recruiting Operations",
+      "company": "Kong Inc.",
+      "location": "UK",
+      "is_remote": true,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Help the world move AI. At Kong, we're building the connectivity layer that brings AI, APIs, and applications together. Our work helps organizations innovate faster, more securely, and more efficiently. We're looking for people who think boldly, lead with purpose, and want to make an impact. If you're ready to take on meaningful challenges, do work that matters, and help build what comes next for technology, we'd love to meet you. About the role Come help us make hiring at Kong feel effortless for candidates, hiring managers and recruiters alike! As our Manager, TA Operations, you’ll own the global engine behind Talent Acquisition: scheduling, offers, systems, and onboarding readiness. You’ll lead our Recruiting Coordinators, serve as the product owner of Ashby, partner closely across Kong, and find smart ways to take manual work off everyone’s plate so we can spend more time with candidates. This is a fast-paced role for someone who loves a good process, gets excited about solving problems, and is just as happy rolling up their sleeves as they are leading a team. You’ll work closely with the entire TA team and key stakeholders, always with an eye on candidate experience and continuous improvement. What you’ll do Leading the team and the candidate experience Lead, mentor and grow our superb team of Recruiting Coordinators across multiple regions, including coverage, workload and development. Own scheduling performance: set and track SLAs, bring reschedule rates down, and partner with recruiters and hiring managers on scheduling best practices. Keep candidate care front and center, so every candidate has a smooth, timely and positive experience. Align resources, communicate progress, and spot and fix process bottlenecks early. Offers and contracts Own governance of employment documents worldwide, including country-specific templates, in partnership with Legal, People Ops and HRIS, and also involving EOR processes. Handle the special cases with care, such as internal ",
+      "skills": [
+        "HR & Recruiting"
+      ],
+      "url": "https://jobicy.com/jobs/173226-manager-recruiting-operations",
+      "posted_at": "2026-12-29T20:17:49+00:00",
+      "raw_metadata": {
+        "jobType": [
+          "Full-Time"
+        ],
+        "jobLevel": "Senior"
+      },
+      "fetched_at": "2026-12-30T01:15:38.701925+00:00"
+    },
+    {
+      "external_id": "freelance-content-creator-short-form-video-berlin-408766",
+      "source": "arbeitnow",
+      "title": "Freelance Content Creator (m/f/d) – Short-Form Video",
+      "company": "BerlinXperience",
+      "location": "Berlin",
+      "is_remote": false,
+      "engagement_type": "freelance",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Job title: Freelance Content Creator (m/f/d) – Short-Form Video, Berlin Employment type: Freelance / self-employed (not an employment contract) Location: Berlin, on site at venues; editing from anywhere Start: Flexible Language of the ad: English ABOUT US BerlinXperience shows Berlin the way locals love it: restaurants, events, hidden spots and real city moments. Around 107K people follow us on Instagram and 25K on TikTok. We're looking for freelance creators in Berlin who can turn a visit to a venue into a short video people want to save and share. WHAT YOU'LL CREATE Short vertical videos (Reels and TikToks) at restaurants, cafés, events and other places in Berlin Footage with good light, clean sound and steady shots A finished edit, ready to post, with cuts, text and music that fit the format A strong hook and a caption suggestion in our brand voice Your own ideas for trends, formats and places to feature WHAT WE'RE LOOKING FOR You're based in Berlin You work as a freelancer or are self-employed and can issue invoices You use your own equipment: iPhone 15 Pro / 16 or newer, or a phone with comparable video quality You have a good eye for framing, light, sound and pacing You edit your own videos confidently You know Instagram and TikTok well and understand what makes people keep watching You speak fluent English. German is a plus. HOW WE WORK TOGETHER Paid per post by invoice. Fee and scope are agreed before each project. You decide which projects you take on and organise your own time You're free to work for other clients We agree on the topic, format and delivery date in advance; how you create the video is up to you WHY WORK WITH US Your work is seen by a large Berlin community You get to discover restaurants, events and new places in the city Flexible projects that fit around studies or other clients HOW TO APPLY Take a look at our content first: Instagram: https://www.instagram.com/berlinxperience/ TikTok: https://www.tiktok.com/@berlinxperience No cover lette",
+      "skills": [
+        "Social Media Manager"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/berlinxperience/freelance-content-creator-short-form-video-berlin-408766",
+      "posted_at": "2026-12-29T18:00:37+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Freelancer / independent contractor (freiberufler / selbstständiger)",
+          "freelance",
+          "professional / experienced"
+        ]
+      },
+      "fetched_at": "2026-12-30T01:15:38.700389+00:00"
+    },
+    {
+      "external_id": "173239",
+      "source": "jobicy",
+      "title": "Engineer",
+      "company": "Novel",
+      "location": "USA",
+      "is_remote": true,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Novel is the no-code platform for NFT commerce backed by top angels and funds across e-commerce and web3. Novel’s first product is a Shopify plug-in that gives brands and creators the ability to create and sell NFTs within their existing store or a brand new one. At Novel, we are driven by a vision to accelerate the mainstream adoption of NFTs by reducing the sale and purchase of them to a trivial concern. The market cap for NFTs is already over $31bn; by eliminating large technical barriers for both creators and consumers, Novel will open the floodgates for NFT adoption. On our team, you will bring this vision to life alongside a world-class team backed by investors deeply integrated in the e-commerce ecosystems. Joining a company at the earliest and most dynamic stage— in a market that’s equally early and quickly evolving— means you must be both ambitious and resourceful, keen to solve problems with no set playbook. Technologies: Typescript React Node Postgres Kubernetes Shopify Solidity Hardhat Need to Have: Experience working on a production development environment Passion for software development A mindset of ownership Nice to Have: Experience working with smart contracts Experience working in e-commerce Experience working at a startup Perks Comprehensive medical, vision and dental health plans Competitive compensation and equity Flexible vacation policy",
+      "skills": [
+        "Software Engineering"
+      ],
+      "url": "https://jobicy.com/jobs/173239-engineer",
+      "posted_at": "2026-12-29T20:31:41+00:00",
+      "raw_metadata": {
+        "jobType": [
+          "Full-Time"
+        ],
+        "jobLevel": "Any"
+      },
+      "fetched_at": "2026-12-30T01:15:38.694253+00:00"
+    },
+    {
+      "external_id": "senior-event-producer-hamburg-183463",
+      "source": "arbeitnow",
+      "title": "Senior Event Producer",
+      "company": "adjoe",
+      "location": "Hamburg",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "adjoe is a global tech company shaping the next chapter of the app economy. Our technology enables businesses to acquire valuable users, unlock new revenue streams, and build stronger relationships with their audiences by creating experiences people actively choose to engage with. We reach 880 million mobile users worldwide and are trusted by 450+ leading apps and digital brands. Headquartered in Hamburg, we have teams across Europe, Asia and the Americas. Our tech makes every interaction the start of lasting value, driven by the expertise and ambition of our people. We challenge, support and push each other to build better solutions. At adjoe, your contribution shapes the direction of a company with global reach. And what we build together moves you forward, too – personally and professionally. About the role As Senior Event Producer, you’ll shape how adjoe shows up across the EMEA B2B landscape, from the events that move our business forward to Bitsummit , our own flagship conference into a must attend for 500+ people building the future of tech. You’ll own every detail that brings our presence to life: mapping the event roadmap, curating a “deep tech, no sales pitch” conference programme, negotiating sponsorships, and running the show on-site . Based at our Hamburg headquarters and reporting to Marketing leadership, you’ll have the trust and ownership to connect strategy with standout experiences—and build an event portfolio that puts adjoe at the heart of the conversations shaping our industry. What you’ll do Own EMEA events from strategy to showtime: Working with the events team, the specific event formats tied to pipeline goals, targets/budgets/suppliers, venue & production, and post-event follow-up/measurement Make Bitsummit a tech conference people want to be part of: Founding conference and operations lead, shaping identity/attendee experience/reputation, multi-track format, Call for Papers, and recruiting/supporting senior technical speakers. Turn great pr",
+      "skills": [
+        "adjoe"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/adjoe/senior-event-producer-hamburg-183463",
+      "posted_at": "2026-12-29T18:40:14+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Full Time"
+        ]
+      },
+      "fetched_at": "2026-12-30T01:15:38.692389+00:00"
+    },
+    {
+      "external_id": "173242",
+      "source": "jobicy",
+      "title": "Director of Marketing",
+      "company": "Novel",
+      "location": "USA",
+      "is_remote": true,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Novel is the no-code platform for NFT commerce backed by top angels and funds across e-commerce and web3. Novel’s first product is a Shopify plug-in that gives brands and creators the ability to create and sell NFTs within their existing store or a brand new one. At Novel, we are driven by a vision to accelerate the mainstream adoption of NFTs by reducing the sale and purchase of them to a trivial concern. The market cap for NFTs is already over $31bn; by eliminating large technical barriers for both creators and consumers, Novel will open the floodgates for NFT adoption. On our team, you will bring this vision to life alongside world-class engineers backed by investors deeply integrated in the e-commerce ecosystems. Joining a company at the earliest and most dynamic stage— in a market that’s equally early and quickly evolving— means you must be both ambitious and resourceful, keen to solve problems with no set playbook. You will Own all digital marketing strategies to develop a portfolio of diverse customers and help shape the company’s brand Own product marketing of products and features including positioning, messaging, gathering customer feedback Need to Have Mastery of B2B marketing Experience working with Hubspot Ability to thrive in fast-paced, high-growth environments, with experience working cross-functionally with product, engineering, and design Strong leadership skills with a history of building successful marketing orgs A scrappy self-starter mentality with an interest in helping build processes and tools as needed Nice to Have Experience working with smart contracts Experience working in e-commerce Experience working at a startup Perks Comprehensive medical, vision and dental health plans Competitive compensation and equity Flexible vacation policy",
+      "skills": [
+        "Marketing & Sales"
+      ],
+      "url": "https://jobicy.com/jobs/173242-director-of-marketing",
+      "posted_at": "2026-12-29T20:32:04+00:00",
+      "raw_metadata": {
+        "jobType": [
+          "Full-Time"
+        ],
+        "jobLevel": "Director"
+      },
+      "fetched_at": "2026-12-30T01:15:38.685020+00:00"
+    },
+    {
+      "external_id": "account-executive-german-speaking-berlin-258504",
+      "source": "arbeitnow",
+      "title": "Account Executive (m/f/x) - German Speaking",
+      "company": "DemoUp Cliplister",
+      "location": "Berlin, Berlin, Germany",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "At DemoUp Cliplister, we’re not just about content creation; we’re revolutionizing how over 3,000 brands and retailers like MediaMarkt, Otto, Fnac, Microsoft, Logitech, and Bosch bring their products to life with innovative solutions like video, augmented reality, and user-generated content. Our unique approach combines content creation services with a state-of-the-art digital asset management platform and content syndication, making us a key SaaS player in Europe’s retail landscape. Join us to expand our network and make an impact! Your Role and your tasks: As an Account Executive (m/f/x), you will drive our growth across Europe. In your role, you will be responsible for the entire sales cycle - from customer acquisition to contract closure. You will: Manage both inbound and outbound sales opportunities with new brands and retailers across Europe. Build and maintain long-term customer relationships through proactive communication. Create proposal contracts and conduct negotiations. Attend trade fairs and events to generate qualified leads. Collaborate on the development and implementation of sales strategies. Work closely with the Product and Sales Leadership Team to continuously enhance our solution in the best interest of our customers. Now let’s talk about you: You bring 1-4 years experience in B2B SaaS Sales. You are a passionate sales talent with a hunter mentality, who is driven to succeed by building valuable and long-lasting customer relationships. You have excellent communication skills, both verbal and written, in German and English. Any additional language is an advantage You have a proven track record of overachievement and hitting sales targets. The perks of working with us: Build and expand your network in our exciting customer portfolio with global brands like Phillips, Samsung, Bosch, Adidas, and many more. Report directly to the Chief Sales Officer - quick decision making and flat hierarchy. Competitive base salary and a motivating, uncapped commis",
+      "skills": [
+        "Sales"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/demoup-cliplister/account-executive-german-speaking-berlin-258504",
+      "posted_at": "2026-12-29T21:31:56+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Mid",
+          "fulltime permanent"
+        ]
+      },
+      "fetched_at": "2026-12-30T01:15:38.682778+00:00"
+    },
+    {
+      "external_id": "173255",
+      "source": "jobicy",
+      "title": "Solutions Consultant (Health Plans)",
+      "company": "Lantern",
+      "location": "USA",
+      "is_remote": true,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": "USD",
+      "description": "About Lantern Lantern is the specialty care platform connecting people with the best care when they need it most. By curating a Network of Excellence comprised of the nation's top specialists for surgery, cancer care, infusions and more, Lantern delivers excellent care with significant cost savings to employers and their workforces. Lantern also pairs members with a dedicated care team, including Care Advocates and nurses, for the entirety of their care journey, helping them get back to good health, back to their families and back to work. With convenient access to specialists nationwide, Lantern means quality care is within driving distance for most. Lantern is trusted by the nation's largest employers to deliver care to more than 6 million members across the country. Learn more about us at lanterncare.com. Solutions Consultant (Health Plans) *This is an individual contributor role* Lantern is looking for a Solutions Consultant to join our fast-growing Health Plan team. This is an individual contributor Solutions Architect-like role serving as a trusted advisor and solutions leader, partnering with Health Plan Sales leadership to drive and win new business. The individual will leverage deep health plan and vendor expertise to design creative, scalable solutions and integration strategies, particularly in risk products, that align with partner goals and operational priorities. Acting as the bridge between business challenges and technical/product solutions, this role will collaborate cross-functionally to shape infrastructure for growth, manage new initiative intake, resolve escalations, and inform go to market and implementation strategy. Success requires balancing detailed technical and financial conversations along with strategic, executive-level discussions, fostering strong stakeholder relationships, and championing innovative approaches that maintain long-term business growth. Location : Remote; travel required Responsibilities : Act as a trusted advisor by pa",
+      "skills": [
+        "Business Development"
+      ],
+      "url": "https://jobicy.com/jobs/173255-solutions-consultant-health-plans",
+      "posted_at": "2026-12-29T21:06:30+00:00",
+      "raw_metadata": {
+        "jobType": [
+          "Full-Time"
+        ],
+        "jobLevel": "Director"
+      },
+      "fetched_at": "2026-12-30T01:15:38.676257+00:00"
+    },
+    {
+      "external_id": "sales-outbound-specialist-german-speaking-all-genders-munich-465048",
+      "source": "arbeitnow",
+      "title": "Sales Outbound Specialist - German Speaking (all genders)",
+      "company": "Kertos",
+      "location": "Munich",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Compliance is what stands between a European company and its next enterprise deal. Kertos clears it. Information security, data protection, and AI management run in one system covering ISO 27001, GDPR, NIS2, the EU AI Act, and more, with certified experts on the project from start to finish. KAIA, our AI assistant , drafts the policies, checks the evidence, and monitors the controls, eliminating roughly 80% of manual work . 400+ customers, including Personio, Enpal, Flink, and Blacklane use Kertos. Every audit with us has been successful. A powerhouse of 75+ people in Munich and Berlin and a €14M Series A behind us. We are hiring for what comes next! Deine Mission bei Kertos Du wirst ein wesentlicher Bestandteil unseres Growth Teams und bist Ambassador unserer Mission, Europas führende SaaS-Lösung für eine vollautomatische Compliance zu etablieren. Unterstützt von führenden VCs, haben wir letztes Jahr ein Wachstum von 4x erzielt und sind nun auf dem Weg die führende Compliance Plattform in Europa zu werden - und dafür brauchen wir dich! Du sorgst für eine volle Pipeline, qualifizierst und begeisterst Leads im Erstkontakt von unserer Lösung und treibst so gemeinsam mit dem Team unser Umsatzwachstum voran. Ownership vom ersten Tag an: Du generierst Opportunities über Messages, Calls oder andere kreative Kampagnen und bringst sie durch geschicktes Prospecting in unsere Pipeline Strategische Lead-Generierung: Du nutzt moderne Tools wie Cognism, Amplemarket, Clay und HubSpot, um zielgerichtet und effizient neue B2B-Kunden zu identifizieren und für uns zu begeistern Pitching auf C-Level: Du sprichst mit Entscheider*innen aus Startups, Scale-ups und Mittelstandsunternehmen und überzeugst sie von unserem Produkt Data-Driven Selling: Du analysierst Metriken, optimierst deine Outreach-Strategie und lernst, datenbasiert bessere Ergebnisse zu erzielen Enge Zusammenarbeit mit Sales & Marketing: Du arbeitest eng mit unseren Account Executives und dem Growth-Team zusammen, um eine",
+      "skills": [
+        "Growth"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/kertos/sales-outbound-specialist-german-speaking-all-genders-munich-465048",
+      "posted_at": "2026-12-29T21:40:23+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Full Time"
+        ]
+      },
+      "fetched_at": "2026-12-30T01:15:38.674581+00:00"
+    },
     {
       "external_id": "auditeur-preleveur-h-f-en-restauration-collective-lille-374204",
       "source": "arbeitnow",

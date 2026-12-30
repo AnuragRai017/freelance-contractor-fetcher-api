@@ -1,7 +1,110 @@
 {
-  "updated_at": "2026-12-29T16:19:50.151531+00:00",
-  "total_batches": 7,
+  "updated_at": "2026-12-30T01:15:38.879236+00:00",
+  "total_batches": 8,
   "batches": [
+    {
+      "trigger": "scheduled",
+      "batch_size_target": 50,
+      "total_fetched_candidates": 135,
+      "new_roles_saved": 50,
+      "duplicates_skipped": 85,
+      "status": "partial",
+      "started_at": "2026-12-30T01:15:31.867715+00:00",
+      "finished_at": "2026-12-30T01:15:38.875252+00:00",
+      "source_results": [
+        {
+          "source": "remoteok",
+          "status": "ok",
+          "fetched_count": 100,
+          "matched_contract_count": 18,
+          "error": null,
+          "duration_ms": 480,
+          "note": null
+        },
+        {
+          "source": "remotive",
+          "status": "ok",
+          "fetched_count": 10,
+          "matched_contract_count": 5,
+          "error": null,
+          "duration_ms": 87,
+          "note": null
+        },
+        {
+          "source": "arbeitnow",
+          "status": "ok",
+          "fetched_count": 300,
+          "matched_contract_count": 50,
+          "error": null,
+          "duration_ms": 254,
+          "note": null
+        },
+        {
+          "source": "jobicy",
+          "status": "ok",
+          "fetched_count": 50,
+          "matched_contract_count": 14,
+          "error": null,
+          "duration_ms": 275,
+          "note": null
+        },
+        {
+          "source": "weworkremotely",
+          "status": "ok",
+          "fetched_count": 100,
+          "matched_contract_count": 44,
+          "error": null,
+          "duration_ms": 153,
+          "note": null
+        },
+        {
+          "source": "hackernews",
+          "status": "ok",
+          "fetched_count": 60,
+          "matched_contract_count": 4,
+          "error": null,
+          "duration_ms": 6762,
+          "note": null
+        },
+        {
+          "source": "themuse",
+          "status": "error",
+          "fetched_count": 0,
+          "matched_contract_count": 0,
+          "error": "HTTPStatusError: Client error '404 Not Found' for url 'https://www.themuse.com/api/public/jobs?page=1'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+          "duration_ms": 257,
+          "note": null
+        },
+        {
+          "source": "linkedin_public",
+          "status": "gated",
+          "fetched_count": 0,
+          "matched_contract_count": 0,
+          "error": null,
+          "duration_ms": 0,
+          "note": "Skipped: LinkedIn requires authentication or official API access; no login/anti-bot bypass is performed."
+        },
+        {
+          "source": "fiverr_public",
+          "status": "gated",
+          "fetched_count": 0,
+          "matched_contract_count": 0,
+          "error": null,
+          "duration_ms": 0,
+          "note": "Skipped: Fiverr gates automated unauthenticated access; no CAPTCHA/anti-bot bypass is performed."
+        },
+        {
+          "source": "upwork_public",
+          "status": "gated",
+          "fetched_count": 0,
+          "matched_contract_count": 0,
+          "error": null,
+          "duration_ms": 0,
+          "note": "Skipped: Upwork requires official OAuth API access; no login/anti-bot bypass is performed."
+        }
+      ],
+      "run_number": 8
+    },
     {
       "trigger": "scheduled",
       "batch_size_target": 50,
