@@ -1,7 +1,1310 @@
 {
-  "updated_at": "2026-12-31T16:07:50.309842+00:00",
-  "total_roles": 519,
+  "updated_at": "2027-01-01T01:17:23.515896+00:00",
+  "total_roles": 569,
   "roles": [
+    {
+      "external_id": "b2b-sales-manager-im-aussendienst-bergisches-land-wuppertal-408313",
+      "source": "arbeitnow",
+      "title": "B2B Sales Manager (x/f/m) im Außendienst / Bergisches Land",
+      "company": "Doctolib",
+      "location": "Wuppertal",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Großer Markt, perfektes Timing: Deine Verantwortung Der deutsche Gesundheitsmarkt befindet sich an einem entscheidenden Wendepunkt. Als B2B Sales Manager (x/f/m) im Vertriebsgebiet Dreieck Solingen, Bergisch Gladbach und Gummersbach (rechtsrheinisch) führst du dein Territory wie ein eigenes Business und bringst mit unserer KI-gestützten All-in-One-Lösung echten Mehrwert direkt in den Praxisalltag. Du gewinnst neue Zahnarztpraxen für Doctolib und begleitest sie auf dem Weg zu einer effizienteren, digitaleren Organisation. Die Chance, die vor uns liegt, ist noch weit größer als das, was wir bisher aufgebaut haben. Deine Aufgaben Outbound und Inbound Sales: Du kombinierst die aktive Ansprache potenzieller Kund:innen über bereitgestellte Leads, telefonisch und vor Ort, mit der Bearbeitung eingehender Inbound-Anfragen. Dein Ziel ist es, qualifizierte Ersttermine zu vereinbaren und neue Geschäftsmöglichkeiten zu entwickeln. Erste Verkaufsgespräche und Bedarfsermittlung: Du führst erste Gespräche mit Zahnärzt:innen und Praxisteams, verstehst ihre Herausforderungen und identifizierst ihren individuellen Bedarf. Full-Cycle-Sales: Du verantwortest den gesamten Sales Cycle, von der ersten Kontaktaufnahme über die Bedarfsermittlung, Produktpräsentation und Verhandlung bis zum erfolgreichen Abschluss. Pipeline, Umsatz und Wachstum: Du baust deine Pipeline eigenständig auf und verantwortest die Entwicklung deines Vertriebsgebiets. Kundenzentrierte Beratung: Du zeigst potenziellen Kund:innen den konkreten Mehrwert unserer digitalen HealthTech-Lösung für ihren Praxisalltag. Datengetriebene Erfolgsmessung: Du trackst deine Performance regelmäßig mit Salesforce und nutzt Daten für eine gezielte Vertriebsstrategie. Strukturierte Übergabe nach Vertragsabschluss: Nach dem Abschluss übergibst du deine neuen Kund:innen strukturiert an unser Projektmanagement-Team. Dort werden sie anschließend vollständig betreut und bis zur erfolgreichen Umsetzung begleitet. Die Position ist vollständig a",
+      "skills": [
+        "Sales"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/doctolib/b2b-sales-manager-im-aussendienst-bergisches-land-wuppertal-408313",
+      "posted_at": "2026-12-31T18:40:13+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Full Time"
+        ]
+      },
+      "fetched_at": "2027-01-01T01:17:23.509431+00:00"
+    },
+    {
+      "external_id": "customer-success-consultant-berlin-64039",
+      "source": "arbeitnow",
+      "title": "Customer Success Consultant (x/f/m)",
+      "company": "Doctolib",
+      "location": "Berlin",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Werde Teil unserer Mission, werde Teil von Doctolib! Gemeinsam mit uns gestaltest du die Zukunft der Gesundheitsversorgung – digital, zugänglich und besser für alle. Als Customer Success Consultant (m/w/d) bist du eine zentrale Stütze für dein Team und trägst entscheidend dazu bei, dass unsere Arbeitsabläufe reibungslos funktionieren. Du bearbeitest Kundenanfragen effizient, stellst höchste Datenqualität sicher und schaffst damit die Grundlage für langfristige Kundenzufriedenheit und nachhaltiges Wachstum. Mit deinem Engagement hilfst Du dabei, Gesundheitsfachkräften den Arbeitsalltag zu erleichtern – damit sie mehr Zeit für das haben, was wirklich zählt: die bestmögliche Versorgung ihrer Patientinnen und Patienten. Deine Aufgaben Du unterstützt Dein Team operativ : Du sorgst für reibungslose Abläufe im Tagesgeschäft durch die Durchführung standardisierter Prozesse bei der Betreuung deines Kundenportfolios Du bewertest und leitest Kundenanfragen weiter : Du prüfst eingehende Anliegen, koordinierst die Weitergabe innerhalb des Teams und stellst eine effiziente Bearbeitung sicher Du sicherst hohe Datenqualität : Du pflegst und aktualisierst relevante Kundendaten und dokumentierst Kundeninteraktionen sowie wichtige Informationen strukturiert Du richtest Produkteinstellungen ein und optimierst sie : Du konfigurierst und verbesserst Einstellungen in Doctolib, um die Nutzung für deine Kunden optimal zu gestalten Du begleitest Kunden durch alle Phasen der Zusammenarbeit : Du unterstützt bei Vertragsabschlüssen, Kündigungen sowie organisatorischen Themen wie Lizenzübertragungen Du arbeitest eng mit Deinem Team zusammen : Du setzt gemeinsam operative Schwerpunkte um und trägst zu den Zielen bei – Kundenzufriedenheit, Bindung und Wachstum Dein Profil Vorab der kurze Hinweis: Falls du dem unten beschriebenen Profil nicht exakt entsprichst, aber trotzdem der Meinung bist, dass die Stellenausschreibung zu Deinen Fähigkeiten passt: Bewirb dich gerne trotzdem! Um Teil unseres Team",
+      "skills": [
+        "Customer Services & Solutions"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/doctolib/customer-success-consultant-berlin-64039",
+      "posted_at": "2026-12-31T18:40:13+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Full Time"
+        ]
+      },
+      "fetched_at": "2027-01-01T01:17:23.505428+00:00"
+    },
+    {
+      "external_id": "senior-account-executive-saas-munchen-488842",
+      "source": "arbeitnow",
+      "title": "Senior Account Executive SaaS (x/f/m) - München",
+      "company": "Doctolib",
+      "location": "München",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Großer Markt, perfektes Timing: Deine Verantwortung Der deutsche Gesundheitsmarkt befindet sich an einem entscheidenden Wendepunkt – und du digitalisierst ihn, Praxis für Praxis. Als Senior Account Executive (x/f/m) in München führst du dein Territory wie ein eigenes Business und bringst mit unserer KI-gestützten All-in-One Lösung echten Mehrwert direkt in den Praxisalltag. Die Chance, die vor uns liegt, ist noch weit größer als das, was wir bisher aufgebaut haben. Deine Aufgaben Eigenverantwortlicher Vertrieb: Du begleitest den gesamten Sales-Prozess – von der ersten Kontaktaufnahme bis zum erfolgreichen Abschluss Umsatz & Wachstum: Du bist verantwortlich für deine Pipeline, den Umsatz (MRR), Beziehungen und das Wachstum in deiner Region Kundenzentrierte Beratung: Du analysierst die Bedürfnisse von Ärzt:innen, verstehst ihre Herausforderungen und begeisterst sie mit unserer digitalen Lösung Datengetriebene Erfolgsmessung: Du trackst deine Performance regelmäßig mit Salesforce und nutzt Daten für eine gezielte Vertriebsstrategie Dein Profil Du bist der festen Überzeugung, dass du genau das mitbringst, was es für die Position braucht? Dann ermutigen wir dich, dich zu bewerben. Selbst wenn du nicht jede Anforderung erfüllst, bist du vielleicht genau die/der richtige zukünftige Doctoliber:in für diese oder andere Stellen! Sales ist deine Welt: Du hast mindestens 5 Jahre Erfahrung im Vertrieb (idealerweise im Außendienst und B2B-Bereich) Proaktivität und Akquise-Talent: Du glänzt mit exzellenten Akquise- und Pitching-Skills Energie & Überzeugungskraft: Du hast ein hohes Energielevel, verkaufst mit Leidenschaft und überzeugst mit deinem sicheren und professionellen Auftreten Entrepreneurial Mindset: Du bist ergebnisorientiert, hast ein hohes Organisationsgeschick und behältst auch bei Herausforderungen den Fokus Kommunikation auf Top-Niveau: Du kannst dich sehr gut mündlich und schriftlich auf Deutsch (C1-Niveau oder höher) ausdrücken Flexibilität & Mobilität: Dein Vertr",
+      "skills": [
+        "Sales"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/doctolib/senior-account-executive-saas-munchen-488842",
+      "posted_at": "2026-12-31T18:40:13+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Full Time"
+        ]
+      },
+      "fetched_at": "2027-01-01T01:17:23.502255+00:00"
+    },
+    {
+      "external_id": "founding-account-executive-munich-117250",
+      "source": "arbeitnow",
+      "title": "Founding Account Executive",
+      "company": "Bowatt",
+      "location": "Munich",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "About BoWatt BoWatt is building AI agents for requirements and systems engineering in manufacturing. We help the teams engineering cars, planes, rockets, factories, chips, and medical devices tackle complex engineering work with software. We bootstrapped to €500k+ ARR before raising our first round. Our investors include Atlantic Foodlabs, Buildery (CDTM affiliates), and Prequel Ventures, alongside angels from Cohere and Luminovo. Now we’re looking for an ambitious Account Executive to turn customer interest into closed deals. The role You want to become exceptional at selling. You’re early in your sales career, but you’ve already shown that you learn fast, create opportunities, and take ownership of results. At BoWatt, you’ll own your pipeline from first conversation to signed customer. You’ll sell a technical product to manufacturing companies across DACH, learn directly from our CEO, and help turn what works into a repeatable sales process. This is a hands-on individual-contributor role, not a sales-management position. You don’t need to have built a sales team. You do need the drive and judgement to move deals forward without waiting for a finished playbook. What you’ll do Build pipeline through targeted outbound, alongside leads generated with BDR support. Run discovery with engineering and business stakeholders to understand their workflows, pain points, and buying process. Deliver tailored product demos and build a clear business case for BoWatt. Own opportunities through qualification, pilot discussions, negotiation, and close. Keep your CRM and forecasts accurate, with clear next steps for every opportunity. Bring customer feedback to the product team and help improve our messaging, demos, and sales process. What you bring Early experience in B2B software or technical sales. You may already be closing deals as an AE, or be a standout SDR/BDR ready to take on the full sales cycle. Evidence that you perform: targets exceeded, pipeline you created, deals you h",
+      "skills": [
+        "Growth"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/bowatt/founding-account-executive-munich-117250",
+      "posted_at": "2026-12-31T18:40:13+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Full Time"
+        ]
+      },
+      "fetched_at": "2027-01-01T01:17:23.498999+00:00"
+    },
+    {
+      "external_id": "senior-account-manager-all-genders-hamburg-198422",
+      "source": "arbeitnow",
+      "title": "Senior Account Manager (all genders)",
+      "company": "Scholz Friends",
+      "location": "Hamburg",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Hey, Meister*in der Beziehungen! Bereit dein Organisationstalent in Szene zu setzen? Nimmst du das Ruder in die Hand, um 360° Kampagnen, Kund*innen, Kreation und Strategie sicher auf den großen Weltmeeren der Kommunikation zu steuern? Dann lies weiter – wir haben Großes vor! Was du bei uns machst: Eigenständige Führung und Beratung deiner Kund*innen End-to-End-Steuerung orchestrierter Kampagnen über Print, OOH, Web/App sowie digitale In-Store-Screens Unterstützung der Teamleitung bei der Projektentwicklung, der Planung von Teamkapazitäten und Budgetverwaltung KI ist dein ständiger Partner (mehr Zeit für partnerschaftliche Kundenbeziehungen) Anleitung von Auszubildenden und (Junior) Account Manager*innen im Team Organisation und Durchführung von Foto-Shootings und Drehs in Abstimmung mit externen Partnern Hier landest du nicht in irgendeiner Abteilung, sondern in einer Crew, die zusammenhält, sich inspiriert und Erfolge feiert – eben wie echte Friends. Das bringst du mit: Mehrjährige Berufserfahrung im Agenturumfeld Umfassende Produktionserfahrung (Foto/Bewegtbild, Print) Teamfähigkeit, Souveränität & Eigeninitiative Ausgeprägte Präsentationsskills auf Deutsch und Englisch Begeisterung für Prozesse und die damit verbundenen Optimierungen Hohe Belastbarkeit, souveränes Multitasking und erprobte Methoden zur Priorisierung bei schnellen Workflows Uns ist vor allem wichtig, dass du in unser Team passt. Bei deinem weiteren Wachstum unterstützen wir dich! Das bringen wir mit: Well-being Hybrides Arbeiten im Rahmen unserer Mobile-Office-Richtlinie & flexible Arbeitszeiten Arbeiten aus dem EU-Ausland | bis zu 45 Tage/Jahr Discounts bei Dienstleistern und Fitnessstudios im Umkreis unserer Standorte Vergünstigter Paketpreis von \"Wellhub\" für Sport-, Freizeit-, Wellness- oder App-Angebote Mental Health Support in Kooperation mit unseren Partner*innen von Telus Health Career & Education Scholz & Friends Academy: Offene Weiterbildungsangebote zu vielfältigen Fachthemen, inspirier",
+      "skills": [
+        "Account",
+        "Account Management",
+        "Beratung",
+        "Budget",
+        "Client Relations",
+        "Communication Consulting",
+        "Kundenberatung",
+        "Senior",
+        "Kundenbetreuung",
+        "Projektmanagement",
+        "Project Management",
+        "Projektsteuerung",
+        "Projektmanager",
+        "Werbung",
+        "360° Marketing"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/scholz-friends/senior-account-manager-all-genders-hamburg-198422",
+      "posted_at": "2026-12-31T21:32:30+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Experienced",
+          "Permanent",
+          "Full time"
+        ]
+      },
+      "fetched_at": "2027-01-01T01:17:23.495568+00:00"
+    },
+    {
+      "external_id": "senior-account-manager-digital-hamburg-dbn-381401",
+      "source": "arbeitnow",
+      "title": "Senior Account Manager Digital (m/w/d)",
+      "company": "Scholz Friends",
+      "location": "Hamburg - dbn",
+      "is_remote": false,
+      "engagement_type": "part-time-contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Hey, deepblue networks AG ist eine Kommunikationsagentur für das digitale Zeitalter. Wir verbinden Markenkompetenz mit hoher digitaler Exzellenz und entwickeln ganzheitliche digitale Lösungen, Produkte und Kampagnen, die konsequent aus der Perspektive der Anwender*innen gedacht sind – und nachhaltig begeistern. Als Partner auf Augenhöhe arbeiten wir für namhafte Kund*innen wie tipico, Tailwind, Unilever, VELUX, Meyle, Netto, Samsung und Ernsting’s family sowie für verschiedene Institutionen im Public Sector. Seit 2001 stehen wir für die Verbindung von Ideas.Love.Technology – und bieten digitalen Talenten ein kreatives, interdisziplinäres Umfeld. Was du bei uns machst: Du bist Dreh- und Angelpunkt : Als zentrale Schnittstelle und Hauptansprechperson führst du Kund*innen und interdisziplinäre Projektteams partnerschaftlich durch den gesamten Projektzyklus – vom initialen Briefing über Konzeption und Umsetzung bis hin zum Rollout und der kontinuierlichen Weiterentwicklung. Du berätst mit Haltung und Tiefgang : Du bist weit mehr als Projektmanagerin – du denkst unternehmerisch, verstehst die Geschäfts- und Markenstrategien deiner Kundinnen und forderst Briefings bei Bedarf konstruktiv heraus. Du denkst über den Tellerrand hinaus, bringst innovative Impulse ein und entwickelst gemeinsam mit Kreation, UX und Tech maßgeschneiderte Lösungen. Du übersetzt und filterst : Mit deiner Digital- und Strategiekompetenz bewertest du Kundenanforderungen vorab, übersetzt sie in klare Roadmaps und strukturierst komplexe Aufgaben so vor, dass das Team fokussiert arbeiten kann. Du übernimmst kaufmännische Verantwortung : Budget, Timing, Ressourcen und Scope hältst du souverän im Griff. Regelmäßiges Controlling, proaktives Risikomanagement bei Abweichungen sowie ein sauberes monatliches Reporting und Abrechnen gehören für dich selbstverständlich dazu. Du erkennst Potenziale : Du denkst in langfristigen Partnerschaften, erkennst Up- und Cross-Selling-Möglichkeiten frühzeitig und überzeugst",
+      "skills": [
+        "Senior Account Management",
+        "Digital Account Management",
+        "Kundenberatung",
+        "Digitalagentur",
+        "Digitales Projektmanagement",
+        "Strategische Kundenberatung",
+        "Key Account Management",
+        "Stakeholder Management",
+        "Digitalstrategie",
+        "E-Commerce",
+        "Plattformprojekte",
+        "Budgetverantwortung",
+        "Agile Projektmanagementmethoden",
+        "Business Development",
+        "Künstliche Intelligenz (KI)"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/scholz-friends/senior-account-manager-digital-hamburg-dbn-381401",
+      "posted_at": "2026-12-31T21:32:30+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Experienced",
+          "Permanent",
+          "Full or part time"
+        ]
+      },
+      "fetched_at": "2027-01-01T01:17:23.492055+00:00"
+    },
+    {
+      "external_id": "data-ai-enablement-managerin-berlin-32329",
+      "source": "arbeitnow",
+      "title": "Data & AI Enablement Manager:in (f/m/d)",
+      "company": "Smartbroker",
+      "location": "Berlin",
+      "is_remote": false,
+      "engagement_type": "freelance",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Deine Mission Für unsere stark wachsende Abteilung Data, AI & MarketingTech suchen wir eine:n Data & AI Enablement Manager:in. In dieser Rolle ist es deine Mission, Daten und KI für alle Mitarbeitenden bei Smartbroker zugänglich, verständlich und nutzbar zu machen – unabhängig von ihrem technischen Hintergrund. Durch praxisnahe Trainings, interaktive Workshops und individuelle Begleitung hilfst du den Teams dabei, die notwendigen Fähigkeiten und die Eigenverantwortung aufzubauen, um Daten- und KI-Tools eigenständig zu nutzen, ihre täglichen Arbeitsabläufe zu verbessern und fundiertere Entscheidungen zu treffen. Indem du eine Kultur des kontinuierlichen Lernens und der Weiterentwicklung förderst, spielst du als Data & AI Enablement Manager:in eine zentrale Rolle auf der Daten- und KI-Reise von Smartbroker. Du arbeitest an der Schnittstelle von Business, Daten und KI-Technologie, treibst Innovation sowie die Daten- und KI-Adaption in der gesamten Organisation voran, unterstützt die Generierung von signifikantem Geschäftswert durch Daten und ermöglichst daten- und KI-gestützte Entscheidungen in allen Bereichen – unter gleichzeitiger Einhaltung der Datenschutz- und IT-Sicherheitsvorschriften. Daten- und KI-gestütztes Arbeiten und Entscheiden in allen Bereichen der Organisation fördern Geschäftsprozesse analysieren, im Zeitalter von KI neu denken und gemeinsam mit den Fachbereichen KI-gestützte Verbesserungen und Alternativen definieren Fachteams dabei unterstützen, zu verstehen, wie bestehende KI-Tools wie Langdock, ChatGPT und weitere Anwendungen ihre täglichen Arbeitsabläufe verbessern können, und gemeinsam mit den Data & AI Product Ownern Potenziale für die Entwicklung umfassenderer KI-Initiativen identifizieren Praxisnahe Trainings und interaktive Workshops für nicht-technische Teams konzipieren und durchführen, damit Mitarbeitende Daten- und KI-Tools eigenständig im Arbeitsalltag nutzen können Schulungsmaterialien zur Datenanalyse und KI-Nutzung erstellen, Workshop",
+      "skills": [],
+      "url": "https://www.arbeitnow.com/jobs/companies/smartbroker/data-ai-enablement-managerin-berlin-32329",
+      "posted_at": "2026-12-31T21:32:32+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Experienced",
+          "Permanent",
+          "Full time"
+        ]
+      },
+      "fetched_at": "2027-01-01T01:17:23.488438+00:00"
+    },
+    {
+      "external_id": "werkstudent-grafik-art-direction-hamburg-office-346269",
+      "source": "arbeitnow",
+      "title": "Werkstudent (m/w/d) Grafik / Art Direction",
+      "company": "Calumet",
+      "location": "Hamburg - Office",
+      "is_remote": false,
+      "engagement_type": "part-time-contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Deine Aufgaben Du studierst Design, willst neben dem Studium an echten Kampagnen arbeiten und dein Portfolio mit Projekten füllen, die wirklich live gehen? Dann komm zu uns ins Grafik- und Marketingteam von Calumet Photo Video. Gestaltung Online-Werbemittel wie Webbanner, Newslettergrafiken und Social-Media-Assets Bildrecherche sowie Unterstützung bei der Konzeption und Gestaltung von Printmaterialien Erstellung von Reinzeichnungen für Flyer, Plakate, Produktverpackungen und weitere Werbemittel Entwicklung und Einbringung eigener Ideen zur visuellen Gestaltung und Bildsprache unserer Kampagnen Unterstützung des Grafik- und Marketingteams im Tagesgeschäft sowie bei der Umsetzung verschiedener Kampagnen und Marketingmaßnahmen Dein Profil Laufendes Studium im Bereich Grafikdesign, Kommunikationsdesign oder in einem vergleichbaren Studiengang Sehr gute Kenntnisse der Adobe Creative Cloud, insbesondere Photoshop, InDesign und Illustrator Ausgeprägtes Gespür für Gestaltung, Typografie und visuelle Kommunikation Strukturierte, sorgfältige und zuverlässige Arbeitsweise sowie die Fähigkeit, mehrere Projekte gleichzeitig im Blick zu behalten Teamorientierte Arbeitsweise und Freude an der Zusammenarbeit mit unterschiedlichen Schnittstellen Ein Plus, kein Muss : Interesse an Fotografie, Video und Technik Warum wir? Flexible Arbeitszeiten: Wir planen deine Stunden passend zu deinem Studium, auch in der Prüfungsphase. Echte Projekte statt Ablage: Deine Arbeiten gehen online, in den Druck und in unsere 13 Stores, und am Ende hast du starke Referenzen für dein Portfolio. Faire Vergütung , die deine Leistung anerkennt. Mitarbeiterrabatte, kostenlose Workshops und Rent-Ausrüstung: Ausprobieren ist ausdrücklich erwünscht. Corporate Benefits mit exklusiven Rabatten bei Top-Marken. Unser Headquarter in der Marzipanfabrik: moderne, helle Büros mit Dachterrasse, in denen sich gut kreativ arbeiten lässt. Perfekte ÖPNV-Anbindung. Find Jobs in Germany on Arbeitnow",
+      "skills": [
+        "Werkstudent",
+        "Grafik",
+        "Art Direction",
+        "Kreativität",
+        "Grafikdesign",
+        "Marketing",
+        "Printdesign",
+        "Webbanner",
+        "Printmaterial"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/calumet/werkstudent-grafik-art-direction-hamburg-office-346269",
+      "posted_at": "2026-12-31T21:32:32+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Entry",
+          "Intern",
+          "Part time"
+        ]
+      },
+      "fetched_at": "2027-01-01T01:17:23.485242+00:00"
+    },
+    {
+      "external_id": "senior-it-consultant-it-operations-it-sicherheit-und-infrastruktur-dusseldorf-235147",
+      "source": "arbeitnow",
+      "title": "Senior IT-Consultant (m/w/d) – IT-Operations, IT-Sicherheit und Infrastruktur",
+      "company": "Crowe Bpg",
+      "location": "Düsseldorf",
+      "is_remote": false,
+      "engagement_type": "freelance",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Willkommen im Team der Crowe BPG Wir gehören zu Crowe Global, einem der Top-10-Netzwerke unabhängiger Prüfungs- und Beratungsunternehmen weltweit. Bei uns kommen das Know-how und die Motivation unserer rund 110 Mitarbeiter:innen – darunter Wirtschaftsprüfer:innen, Steuerberater:innen, Unternehmens- und IT-Berater:innen – zusammen. So können wir seit über 45 Jahren Unternehmen aller Branchen, öffentlichen Institutionen und Privatpersonen maßgeschneiderte Lösungen anbieten. Egal, ob am Standort in Düsseldorf oder Berlin: Unsere Kunden wissen, dass sie sich stets auf uns verlassen können. Zuverlässigkeit, Vertrauen und Respekt kennzeichnen auch unser Teamwork. Offene Türen, gegenseitige Unterstützung und der geteilte Wunsch, immer noch besser zu werden, verbinden uns. Und dazu haben wir Spaß bei der interdisziplinären Zusammenarbeit. Was da jetzt noch fehlt, bist du! Hier bringst du dich ein IT-Operations & Support : Als erfahrene*r IT-Spezialist*in bist du ein zentraler Bestandteil unseres Teams IT-Operations. Du stellst einen professionellen und zuverlässigen IT-Support für unsere internen Anwender*innen sowie unsere Mandant*innen sicher – sowohl remote als auch vor Ort. Dabei übernimmst du Verantwortung für die Analyse und nachhaltige Behebung komplexer Störungen und unterstützt das Team als fachliche Ansprechperson. IT-Sicherheit : Du verantwortest gemeinsam mit unserem IT-Team den sicheren und zuverlässigen Betrieb unserer internen und externen IT-Landschaft inklusive des zentralen Rechenzentrums. Du identifizierst Sicherheitsrisiken, entwickelst geeignete Maßnahmen und wirkst aktiv an der kontinuierlichen Verbesserung unserer IT-Sicherheitsstandards mit. Infrastruktur & Architektur : Du gestaltest die Weiterentwicklung unserer gesamten IT-Infrastruktur und IT-Services aktiv mit. Dabei bringst du deine Erfahrung und dein technisches Know-how ein, bewertest neue Technologien und entwickelst skalierbare, sichere und zukunftsfähige Lösungen. Projektmanagement : Du üb",
+      "skills": [
+        "IT",
+        "Systemadmin",
+        "Admin",
+        "Administrator",
+        "Systemadministrator",
+        "Office365",
+        "Sophos",
+        "Microsoft 365",
+        "Hyper-V",
+        "IT-Support",
+        "Netzwerkmanagement"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/crowe-bpg/senior-it-consultant-it-operations-it-sicherheit-und-infrastruktur-dusseldorf-235147",
+      "posted_at": "2026-12-31T21:32:34+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Experienced",
+          "Permanent",
+          "Full time"
+        ]
+      },
+      "fetched_at": "2027-01-01T01:17:23.481906+00:00"
+    },
+    {
+      "external_id": "senior-operations-controller-karlsruhe-39076",
+      "source": "arbeitnow",
+      "title": "Senior Operations Controller (f/m/d)",
+      "company": "Chrono24",
+      "location": "Karlsruhe",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "About Chrono24 is the world’s leading marketplace for luxury watches. Every day, we bring together watch enthusiasts, collectors, dealers, and buyers from all over the world. What you can expect You are the sparring partner for Operations: you sit at the table when decisions are made and back them up with solid numbers. You take ownership of metrics and cost transparency in Operations: you analyze contact volume, waiting times, and first contact resolution, and create clarity on what a contact, a transaction, and a complaint cost. You develop the Controlling concept for Operations from the ground up: key performance indicators (KPIs), cost models, and steering logic, from unit cost calculation to cost center structure. You help decide how we steer costs and performance in the future. You are the first point of contact for our external service providers on all reporting, question their metrics, and expand the data foundation. You question numbers, assumptions, and processes constructively and identify potential for optimization, including through data at team and agent level. You design dashboards and data queries and implement them together with our Data team. You assess how automation and AI change costs and processes in customer service, including the interplay between human and automated channels. You support budgeting and forecasting for Operations with plan versus actual comparisons and scenarios, in close coordination with the Controlling team. What sets you apart Several years of experience in Controlling, ideally in an operational environment such as industry, retail, e-commerce, or services. Solid cost accounting skills: you derive unit costs, allocate costs to cost centers, and know the key cost drivers. Experience working with external suppliers or service providers and their pricing models, for example hourly or volume-based rates. A structured, independent way of working and the enjoyment of building a topic from scratch. Confident presence: you ask que",
+      "skills": [],
+      "url": "https://www.arbeitnow.com/jobs/companies/chrono24/senior-operations-controller-karlsruhe-39076",
+      "posted_at": "2026-12-31T21:32:34+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Experienced",
+          "Permanent",
+          "Full time"
+        ]
+      },
+      "fetched_at": "2027-01-01T01:17:23.478385+00:00"
+    },
+    {
+      "external_id": "freelance-senior-ran-expert-planning-and-optimisation-dusseldorf-353784",
+      "source": "arbeitnow",
+      "title": "Freelance Senior RAN Expert, Planning and Optimisation (m/f/d)",
+      "company": "Nc Group",
+      "location": "Düsseldorf",
+      "is_remote": false,
+      "engagement_type": "freelance",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "About us NET CHECK GmbH was founded in 1999 with the aim of improving the quality of communication networks. Since then, NET CHECK has developed into the leading partner of network operators and infrastructure providers of mobile and fixed networks of all technologies. Its core competencies include international network benchmarking (comparative measurements) as well as network planning and fault analysis. NET CHECK has one of Germany's largest crowdsourcing platforms, which generates over 144 million data points every day. Our commitment to quality and security has earned us the trust of scientific and government institutions. NET CHECK is headquartered in Berlin and is part of the NC GROUP, an owner-managed group of companies with a total of over 180 employees at five locations in Germany and one in Belgrade, Serbia. Job Summa ry: We are looking for an experienced Freelance Senior RAN Expert to support the development of an AI-assisted platform for mobile network planning and optimisation, designed for multi-vendor networks, including Open RAN. Location: Düsseldorf, hybrid; regular on-site work and customer visits in Düsseldorf Workload: 3 to 5 days per week Duration: 3 to 6 months, extension possible Project start: 4 January 2027 at the latest Responsibilities Diagnose worst-performing cells and coverage problem areas from PM, CM, drive-test and crowdsourced data, and name the likely root cause Propose and sign off tilt, power and mobility changes, including risks for neighbouring cells, and recommend no change where the evidence is weak Check coverage and interference predictions (RSRP, SINR) against drive tests with the propagation engineer Agree KPI guardrails with the operator's engineers Run technical review sessions with the operator Your profile Proven senior experience in 4G/5G radio network planning and optimisation at a mobile operator or a network equipment vendor Hands-on cell parameter optimisation: tilt, power, reselection, handover, neighbours Stro",
+      "skills": [],
+      "url": "https://www.arbeitnow.com/jobs/companies/nc-group/freelance-senior-ran-expert-planning-and-optimisation-dusseldorf-353784",
+      "posted_at": "2026-12-31T21:32:35+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Experienced",
+          "Freelance",
+          "Full or part time"
+        ]
+      },
+      "fetched_at": "2027-01-01T01:17:23.472765+00:00"
+    },
+    {
+      "external_id": "senior-it-sales-manager-mit-fokus-auf-sap-integration-hamburg-219317",
+      "source": "arbeitnow",
+      "title": "Senior IT Sales Manager mit Fokus auf SAP-Integration (m/w/d)",
+      "company": "Quibiq",
+      "location": "Hamburg",
+      "is_remote": false,
+      "engagement_type": "part-time-contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Was dich bei uns erwartet Für unsere Standorte Hamburg und Bremen suchen wir zum nächstmöglichen Zeitpunkt einen erfahrenen Senior IT Sales Manager mit Fokus auf SAP-Integration(m/w/d). Du verantwortest Umsatz und Beziehung zu unseren qualifizierten Neukunden und unterstützt die Account Manager in der Bestandskundenbetreuung: vom Erstgespräch über Angebot und Verhandlung bis zum Vertragsabschluss und zur Übergabe an das Projektteam. Dabei bist du die zentrale Verbindung zwischen Kunde, Consulting, Marketing und Delivery. Im Detail Wer wir sind Wir, die QUIBIQ-Gruppe, mit Sitz in Hamburg, Bremen , Berlin, Waren, Rottweil und Stuttgart, zählen zu den führenden Dienstleistern für Integrationslösungen in Deutschland , als Partner von Microsoft, SAP und Workato. Als spezialisiertes Consulting- und Entwicklungsunternehmen designen wir optimale Lösungen für die Anforderungen unserer Kunden und enablen sie auf dem Weg zu einem „Connected Enterprise“. Dabei helfen wir Unternehmen, systemübergreifende Geschäftsprozesse zu modellieren und auf innovative Weise zu realisieren. Data & AI werden dabei als Themen immer wichtiger. Dein Profil Deine Aufgaben Voller Einsatz im Sales-Team, in Hamburg/Bremen und gruppenweit. Dialog mit Neukunden und Leads inkl. erster Anforderungsanalyse. Entwicklung der Leads zu Verkaufschancen und Lösungsansätze, inklusive PoCs, gemeinsam mit unseren Consultants und Architekten. Coaching der Projektleiter zur bestmöglichen Bestandskundenbetreuung Netzwerken und Kontaktpflege, zu SAP und SAP-Partnern. Bearbeitung von RFPs und Erarbeiten von qualifizierten Angeboten, auch in komplexen Ausschreibungsprozessen. Durchführen von Kampagnen gemeinsam mit dem Marketing-Team. Du verantwortest Angebotsstrategie, Inhalt und Preis, auch bei RFPs und komplexen Ausschreibungen, und führst Preis- und Vertragsverhandlungen mit eigenem Entscheidungsspielraum. Du übergibst gewonnene Aufträge vollständig an die Projektleitung, stellst im Kick-off Auftrag und Kundenkontex",
+      "skills": [
+        "Sales",
+        "IT Sales",
+        "Senior Sales Manager",
+        "SAP Integration"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/quibiq/senior-it-sales-manager-mit-fokus-auf-sap-integration-hamburg-219317",
+      "posted_at": "2026-12-31T21:32:35+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Experienced",
+          "Permanent",
+          "Full or part time"
+        ]
+      },
+      "fetched_at": "2027-01-01T01:17:23.469588+00:00"
+    },
+    {
+      "external_id": "senior-supply-chain-planner-all-genders-hamburg-office-53366",
+      "source": "arbeitnow",
+      "title": "Senior Supply Chain Planner (All Genders)",
+      "company": "Ahead Gmbh",
+      "location": "Hamburg Office",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "YOU & AHEAD At ahead, we're on a mission to clean up the world's candy drawers. We create the snacks people genuinely crave, from chocolate bars and wafers to cookies, gummies, and protein bars, with up to 90% less sugar and no compromise on taste. Every one of our channels, from our D2C webshop and Amazon to retail and B2B, draws on the same products and the same stock. Out-of-stocks cost us revenue and retail listings. Overbuying ties up cash and ends in best-before-date write-offs. Planning is what keeps the two in balance. As our Senior Supply Chain Planner, you'll own end-to-end supply and inventory planning. You'll consolidate demand from all channels into one plan, turn it into supply plans and inventory targets, and build the planning foundation (process, tools and KPIs) as we scale. You'll also shape how we plan inside our upcoming ERP implementation. If you combine analytical rigour with a hands-on, build-it-yourself mindset, and you enjoy turning complexity into one plan the whole company can trust, we'd love to hear from you! YOUR TASKS Demand Consolidation: You bring together demand from the D2C webshop, Amazon, retail, B2B and new markets into one plan that Sales, Marketing, Procurement, Finance and Product all work from. Supply Planning: You create and own supply plans and production orders with our co-manufacturers and suppliers, planning around long lead times and MOQs. Inventory and Stock Reach: You manage inventory levels, safety stocks and stock reach per SKU at our 3PL, keeping availability high without tying up working capital. Shelf-Life Risk (BBD/MHD): You manage best-before risk through shelf-life thresholds, FEFO consumption, and early alerts on overstock and write-off risk, before they become a problem. Planning Tools and Automation: You build planning tools, reports and dashboards we need, such as reach, supply plan and inventory projection. You automate routine work first, using AI, Apps Script, SQL and BI tools, so your time goes to dec",
+      "skills": [
+        "Supply Chain",
+        "Demand Planning"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/ahead-gmbh/senior-supply-chain-planner-all-genders-hamburg-office-53366",
+      "posted_at": "2026-12-31T21:32:35+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Experienced",
+          "Permanent",
+          "Full time"
+        ]
+      },
+      "fetched_at": "2027-01-01T01:17:23.466413+00:00"
+    },
+    {
+      "external_id": "data-engineer-everyone-is-welcome-berlin-sgs-311340",
+      "source": "arbeitnow",
+      "title": "Data Engineer (everyone is welcome)",
+      "company": "Sirius Facilities GmbH",
+      "location": "Berlin SGS",
+      "is_remote": false,
+      "engagement_type": "freelance",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Deine Aufgaben Verantwortung für die produktive Datenversorgung von Business Analytics und weiteren Fachbereichen Sicherstellung eines stabilen Betriebs der Datenpipelines aus SAP und Salesforce, sowohl während der Übergabe von MIS an Business Analytics als auch danach im laufenden Betrieb Integration von Daten aus SAP und Salesforce, einschließlich inkrementeller Ladeprozesse und Prüfung der Datenqualität Überwachung der produktiven Datenpipelines, Analyse von Störungen und Sicherstellung des Wiederanlaufs Abstimmung der technischen Übergabe mit MIS sowie Dokumentation von Betriebsabläufen, Abhängigkeiten und Zuständigkeiten Dein Profil Fundierte Erfahrung mit SQL und Python, insbesondere in der Entwicklung robuster ETL/ELT-Transformationen mit Datenvalidierung, Logging und Fehlerbehandlung Erfahrung mit Azure bzw. Microsoft Fabric oder einer vergleichbaren Datenplattform, von der Orchestrierung über die Speicherung bis zum Berechtigungsmanagement Praxis in der Anbindung von SAP und Salesforce, einschließlich Kenntnis der jeweiligen Datenmodelle sowie Erfahrung mit REST, OData, Pagination und inkrementellen Ladevorgängen Sicherer Umgang mit Datenmodellierung (Star Schema, Historisierung), Data Contracts, Datenkatalogen und Lineage Erfahrung mit modernen Engineering-Praktiken wie Git, CI/CD, Unit- und Integrationstests, Monitoring und Incident Response sowie Kostenoptimierung Gutes Verständnis von Datensicherheit und Datenschutz: Least Privilege, Secrets Management und DSGVO-konforme Verarbeitung personenbezogener Daten Was wir Dir bieten Ein attraktives Gehalt sowie flexible Arbeitszeiten und teilweise Homeoffice Überdurchschnittlicher Zuschuss zur betrieblichen Altersversorgung Betriebliche Krankenzusatzversicherung Mitarbeiterrabatte Du-Kultur auf allen Ebenen Hoher Gestaltungsspielraum, ein wertschätzendes Arbeitsklima und eine offene Unternehmenskultur Attraktive Entwicklungsmöglichkeit in einem modernen, zukunftsorientierten Unternehmen Interne Weiterbildungsm",
+      "skills": [],
+      "url": "https://www.arbeitnow.com/jobs/companies/sirius-facilities-gmbh/data-engineer-everyone-is-welcome-berlin-sgs-311340",
+      "posted_at": "2026-12-31T21:32:36+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Experienced",
+          "Permanent",
+          "Full time"
+        ]
+      },
+      "fetched_at": "2027-01-01T01:17:23.463106+00:00"
+    },
+    {
+      "external_id": "senior-strategic-account-executive-isv-germering-germany-445270",
+      "source": "arbeitnow",
+      "title": "Senior/Strategic Account Executive – ISV (m/f/d)",
+      "company": "DocuWare",
+      "location": "Germering / Germany",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Why should you join? DocuWare stands for globally distributed, international teams, flat hierarchies and an open corporate culture that invites you to help shape it. Mobile work and flexible working hours are part of our everyday life. Would you like to be part of an innovative company whose solutions are digitizing everyday work across a wide range of industries? Then become part of our team! Your Responsibilities As a Senior/Strategic Account Executive in the Independent Software Vendor (ISV) business, you will acquire and develop strategic partnerships with software vendors across the DACH region. Your focus will be on providers of ERP, CRM, HR and industry-specific software solutions that integrate DocuWare's document management, workflow automation and Intelligent Document Processing (IDP) capabilities into their portfolios and jointly bring them to market. In this role, you will combine your passion for new business acquisition with strategic partner management and direct sales. You understand how software vendors operate, identify mutual growth opportunities and build sustainable, successful partnerships. Your success will be measured by new ISV partner acquisition, time to first revenue, sustainable revenue growth and the strategic and technological integration of DocuWare within each partner organization. Your responsibilities will include: Partner Acquisition & Development You will identify and acquire new ISV partners across the DACH region, managing the entire acquisition process from initial outreach and discovery to business case development and contract signing. Together with our partners, you will develop tailored go-to-market strategies for direct and indirect sales models. You will strategically develop existing partnerships, identify additional revenue opportunities and unlock new use cases in workflow automation, IDP and AI. Direct Sales & Co-Selling Together with our partners' sales teams, you will acquire new customers and manage the entire sal",
+      "skills": [],
+      "url": "https://www.arbeitnow.com/jobs/companies/docuware/senior-strategic-account-executive-isv-germering-germany-445270",
+      "posted_at": "2026-12-31T21:32:39+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Experienced",
+          "Permanent",
+          "Full time"
+        ]
+      },
+      "fetched_at": "2027-01-01T01:17:23.459468+00:00"
+    },
+    {
+      "external_id": "senior-planungsingenieur-kib-all-genders-dusseldorf-284890",
+      "source": "arbeitnow",
+      "title": "Senior Planungsingenieur KIB (all genders)",
+      "company": "Gfk Ingenieure Gmbh",
+      "location": "Düsseldorf",
+      "is_remote": false,
+      "engagement_type": "freelance",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Aufgaben Eigenverantwortliches planen, leiten und steuern von Objekt- und Tragwerksplanung von Infrastrukturprojekten in den Leistungsphasen 1-7 gemäß HOAI (z.B … ) Planen von Bauzuständen, Bauabläufen und notwendigen Sicherungsmaßnahmen Qualitätsprüfung der erstellten Fachplanungen und Sicherstellen der Einhaltung aller relevanten Normen, Richtlinien und gesetzlichen Vorgaben Erstellen von Ausschreibungsunterlagen, Terminplanungen und Kostenermittlungen in enger Abstimmung mit dem Projektteam Abstimmung und Koordination mit Aufraggebern, Kunden, Fachplanern und sonstigen Projektbeteiligten Profil Du hast ein abgeschlossenes Studium des Bauingenieurwesens mit Vertiefung im konstruktiven Ingenieurbau und bringst mehrjährige Berufserfahrung in der Objekt- und Tragwerksplanung von Ingenieurbauwerken mit. Im Umgang mit den einschlägigen Baugesetzen , Vorschriften und DB-Richtlinien - wie VOB Teil B/C , HOAI , BGB - bist du sicher und bewegst dich routiniert im Projektalltag. Auch mit gängigen Planungstools wie RSTAB , GGU , InfoGraph , Sofisti k, AutoCAD oder Revit bist du bestens vertraut und gehst sicher mit den MS Office-Tools um. Du verfügst über sehr gute Deutschkenntnisse in Wort und Schrift und überzeugst durch Durchsetzungsvermögen , hohe Belastbarkeit sowie eine strukturierte und selbstständige Arbeitsweise . Gleichzeitig bringst du Teamgeist mit und arbeitest gerne gemeinsam an anspruchsvollen Projekten. Benefits Familiäres und teamorientiertes Unternehmensumfeld Regelmäßige Teamevents mit viel Spaß (Firmenläufe, Benefizturniere, Weihnachtsfeiern, spontane Grill-Sessions) New Work – Einzelbüro, Großraumfläche oder auf den gemütlichen Büromöbeln Moderne und ergonomische Arbeitsplätze (höhenverstellbare Tische, hochwertige Stühle, Telefonkabinen, NoiseCancelling Kopfhörer) Flexible Arbeitszeiten und Arbeitsorte – Teilzeit, Vollzeit (40h/Woche) Zu deinem Geburtstag schenken wir dir einen freien Tag, ebenso wenn Du ein Ehrenamt ausübst Überdurchschnittliches und f",
+      "skills": [
+        "Planung",
+        "KIB"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/gfk-ingenieure-gmbh/senior-planungsingenieur-kib-all-genders-dusseldorf-284890",
+      "posted_at": "2026-12-31T21:32:40+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Experienced",
+          "Permanent",
+          "Full time"
+        ]
+      },
+      "fetched_at": "2027-01-01T01:17:23.455908+00:00"
+    },
+    {
+      "external_id": "senior-planungsingenieur-oberleitungsanlagen-all-genders-hannover-311944",
+      "source": "arbeitnow",
+      "title": "Senior Planungsingenieur Oberleitungsanlagen (all genders)",
+      "company": "Gfk Ingenieure Gmbh",
+      "location": "Hannover",
+      "is_remote": false,
+      "engagement_type": "part-time-contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Aufgaben Übernehmen von interessanten und reizvollen Projekten im Bereich der Planung von Oberleitungsanlagen in den Leistungsphasen 1 bis 9 der HOAI Planen von Oberleitungsanlagen nach u. a. gültigem Regelwerk der DB AG Abstimmung mit weiteren Stakeholdern im Projekt Technisches Verantworten der Projektbearbeitung Eigenverantwortliche und selbstständige Arbeit im Team und unterstützen als Mentor Wissenstransfer an unsere Planungs- und Projektingenieure sowie Bauüberwacher Ständige Weiterbildung der Fähigkeiten durch externe und interne Schulungen und Coachings Profil Du hast ein abgeschlossenes Studium der Fachrichtung Elektrotechnik oder eines gleichwertigen Studienganges und verfügst über l angjährige Berufserfahrung als Fachplaner für Oberleitungsanlagen der DB AG . Der Umgang mit der CAD-Software ist dir vertraut - idealerweise hast du bereits mit AutoCAD oder Microstation V8i bzw. 2023 mit dem Aufsatz OLDesigner gearbeitet. Du hast Interesse daran, Projekte eigenverantwortlich und gleichzeitig im Team voranzubringen. Loyalität , eine schnelle Auffassungsgabe und hohe Motivation zeichnen dich aus. Einen Führerschein der Klasse B und fließende Deutschkenntnisse in Wort und Schrif t bringst du ebenfalls mit. Benefits Familiäres und teamorientiertes Unternehmensumfeld Regelmäßige Teamevents mit viel Spaß (Firmenläufe, Benefizturniere, Weihnachtsfeiern, spontane Grill-Sessions) New Work – Einzelbüro, Großraumfläche oder auf den gemütlichen Büromöbeln Moderne und ergonomische Arbeitsplätze (höhenverstellbare Tische, hochwertige Stühle, Telefonkabinen, NoiseCancelling Kopfhörer) Flexible Arbeitszeiten und Arbeitsorte – Teilzeit, Vollzeit (40h/Woche) Zu deinem Geburtstag schenken wir dir einen freien Tag, ebenso wenn Du ein Ehrenamt ausübst Überdurchschnittliches und faires Gehaltsgefüge JobRad kostengünstig über den Arbeitgeber leasen Hansefit – wir unterstützen deine sportlichen Aktivitäten Salfy: 50€ monatlich als Mitarbeiterbenefit für Nahverkehrticket, Mittagesse",
+      "skills": [
+        "LST",
+        "Planungsingenieur",
+        "Hannover",
+        "Recklinghausen",
+        "Kassel",
+        "Hamburg",
+        "München",
+        "Karlsruhe",
+        "Berlin",
+        "Düsseldorf"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/gfk-ingenieure-gmbh/senior-planungsingenieur-oberleitungsanlagen-all-genders-hannover-311944",
+      "posted_at": "2026-12-31T21:32:40+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Experienced",
+          "Permanent",
+          "Full or part time"
+        ]
+      },
+      "fetched_at": "2027-01-01T01:17:23.452521+00:00"
+    },
+    {
+      "external_id": "werkstudent-dpa-custom-content-hamburg-342649",
+      "source": "arbeitnow",
+      "title": "Werkstudent (m/w/d) dpa-Custom Content",
+      "company": "dpa Deutsche Presse-Agentur GmbH",
+      "location": "Hamburg",
+      "is_remote": false,
+      "engagement_type": "part-time-contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Unternehmensbeschreibung Die dpa Deutsche Presse-Agentur GmbH ist ein international tätiger Dienstleister für multimediale, mehrsprachige Inhalte. In der Redaktion dpa-Custom Content produzieren wir maßgeschneiderte Formate nach den Wünschen unserer Kunden aus den Bereichen Business, Governance und Medien. Die Themen sind genauso vielfältig wie unsere Produkte: Neben Newslettern und Briefings erstellen wir Kunden- und Mitarbeitermagazine, covern Veranstaltungen und betreuen Websites. Dabei sind wir stets auf der Suche nach der richtigen Lösung für unsere Kunden. Zur Unterstützung unseres Teams bei der Prüfung von Informationen und Dateneingaben suchen wir ab Frühjahr 2027 Werkstudierende (m/w/d) für bis zu 20 Std./Woche, zunächst befristet bis zum 31. Dezember 2027. Du bist zuverlässig, arbeitest sorgfältig, denkst selbständig mit und bist gewissenhaft bei der Sache? Dann passt Du zu uns. Idealerweise bringst Du erste Erfahrungen in der Datenpflege, Recherche oder Qualitätssicherung mit. Wir freuen uns, Dich kennenzulernen! Der Job + Die Verantwortung Du überprüfst in einem eigens für das Projekt entwickelten Tool Informationen und Dateneingaben auf Logik und Konsistenz. Du recherchierst bei Bedarf eigenständig im Netz, zum Beispiel zum Abgleich von Adressdaten, und prüfst so die Richtigkeit der Eingaben. Du kontaktierst die jeweiligen Quellen direkt, wenn eingegebene Daten nicht plausibel erscheinen. Du + Deine Stärken Du bist eingeschriebener Vollzeitstudent (m/w/d) und mindestens noch ein Jahr immatrikuliert. Idealerweise hast Du bereits erste praktische Erfahrung im Bereich Datenpflege, Recherche oder Qualitätssicherung gesammelt. Du bist kommunikationsstark und drückst Dich im direkten Kontakt klar und freundlich aus. Du besitzt sehr gute Deutschkenntnisse. Dein Herz schlägt für Genauigkeit in Daten, und Du hast Spaß daran, Neues zu lernen. Sorgfalt, selbstständiges Denken und Gewissenhaftigkeit sind für Dich selbstverständlich. Zuverlässigkeit und Flexibilität",
+      "skills": [
+        "extern"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/dpa-deutsche-presse-agentur-gmbh/werkstudent-dpa-custom-content-hamburg-342649",
+      "posted_at": "2026-12-31T21:32:40+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Student",
+          "Working student",
+          "Part time"
+        ]
+      },
+      "fetched_at": "2027-01-01T01:17:23.447498+00:00"
+    },
+    {
+      "external_id": "fullstack-oder-backend-entwicklerin-koln-106263",
+      "source": "arbeitnow",
+      "title": "Fullstack Oder Backend Entwickler:in (M/W/D)",
+      "company": "Rausgegangen GmbH",
+      "location": "Köln",
+      "is_remote": false,
+      "engagement_type": "freelance",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Wir suchen dich! Wir bauen die großartigste unabhängige Eventplattform der Welt. Und wir glauben, dass (R)ausgehen uns zu besseren Menschen macht. Unser Ziel ist es, dass jede:r Nutzer:in in seiner/ihrer Stadt täglich spannende Veranstaltungen findet, die inspirieren und zeigen, wie viele besondere Erlebnisse da draußen warten. Und dass Veranstaltende eine Plattform haben, auf der sie die richtigen Menschen erreichen und eine eigene Community aufbauen können. Wir suchen ab sofort eine:n (Senior) Fullstack oder Backend Entwickler:in, der/die Lust hat uns bei dieser Vision zu unterstützen und gemeinsam mit uns die besten Events der Stadt zu entdecken. Ob vor Ort in Köln oder remote - bei uns ist jedes Modell denkbar. Deine Aufgaben Als integraler Bestandteil unseres Tech-Teams bist du entscheidend an der technischen Weiterentwicklung und Innovation unserer Produkte beteiligt mit Fokus auf unser Ticketing-System. Du bringst dich aktiv mit neuen Feature-Ideen in unser Team ein Du stehst für Code-Qualität und sorgst für eine saubere, zuverlässige und effiziente Codebasis Du nutzt KI-Tools wie Claude Code oder Codex Du förderst und unterstützt unsere Junior-Entwickler:innen durch direkte Zusammenarbeit und Wissenstransfer Teilnahme an regelmäßigen Code Reviews, um das gemeinsame Lernen und die Qualitätssicherung im gesamten Team zu fördern Übernahme von Projektmanagement-Aufgaben innerhalb der \"Revenue Crew\" Aktiver Einsatz und Integration von KI-Coding Tools wie Claude Code und Codex in Entwicklungs- und Arbeitsprozessen, ohne diesen LLMs blind zu vertrauen Unser Tech-Stack: Django / Python React / React Native HTML / Tailwind CSS Git Hub PostgreSQL Dein Profil Du verfügst über mehrjährige Entwicklungs-Erfahrung mit Django/Python. Zusätzliche Erfahrung mit React/React Native ist von Vorteil Git beherrschst du im Schlaf Bei uns stehen deine Leidenschaft und dein Engagement im Vordergrund, nicht die Seiten deiner Zeugnisse Du verfügst über eine analytische Denkweise und di",
+      "skills": [
+        "Fullstack",
+        "Backend",
+        "Entwickler",
+        "Git",
+        "Django",
+        "Python",
+        "Tech"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/rausgegangen-gmbh/fullstack-oder-backend-entwicklerin-koln-106263",
+      "posted_at": "2026-12-31T21:32:40+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Experienced",
+          "Permanent",
+          "Full time"
+        ]
+      },
+      "fetched_at": "2027-01-01T01:17:23.442299+00:00"
+    },
+    {
+      "external_id": "tracking-analytics-engineer-koln-278441",
+      "source": "arbeitnow",
+      "title": "TRACKING & ANALYTICS ENGINEER (m/w/d)",
+      "company": "Rausgegangen GmbH",
+      "location": "Köln",
+      "is_remote": false,
+      "engagement_type": "freelance",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Wir suchen dich! Wir bauen die großartigste unabhängige Eventplattform der Welt. Und wir glauben, dass (R)ausgehen uns zu besseren Menschen macht. Unser Ziel ist es, Menschen vom Sofa in die Venues dieser Welt zu bringen und besondere, große und kleine Momente zu schaffen. Für unser Tech-Team suchen wir ab sofort eine:n Tracking & Analytics Engineer (m/w/d) für unser Data-Team in Vollzeit. Damit wir Menschen zu den Events bringen, die sie lieben, müssen wir verstehen, wie sie Rausgegangen nutzen. Und damit Veranstalter:innen ihre Events erfolgreich bewerben können, brauchen sie verlässliche Daten zu ihren Ticketverkäufen. Du hilfst uns, die technische Grundlage dafür zu schaffen . Du sorgst dafür, dass Daten aus Web und App zuverlässig erfasst werden und dort ankommen, wo sie gebraucht werden. So hilfst du uns, unser Produkt gezielt zu verbessern und Veranstalter:innen dabei zu unterstützen, ihre Kampagnen besser zu verstehen. Deine Aufgaben Du machst Nutzerverhalten sichtbar: Gemeinsam mit Product und Development entwickelst du unser Event-Tracking für Web und App weiter: von der Definition der Events und ihrer Eigenschaften über die technische Umsetzung bis zum Test. So können wir besser verstehen, welche Funktionen Menschen nutzen und wo sie Schwierigkeiten haben. Du bringst Antworten aus unseren Daten ans Licht: Du schreibst und überprüfst SQL-Queries und unterstützt bei Analysen, zum Beispiel zu Lotterien, Ticketing, Funnels oder Retention. So kann das Product-Team erkennen, wo Verbesserungen den größten Unterschied machen könnten. Du baust eine Datengrundlage, die das ganze Team nutzen kann: Gemeinsam mit dem Data-Team entwickelst du nachvollziehbare Datenmodelle, klare Metrikdefinitionen und Prüfungen. Du hinterfragst auch Analysen und Queries aus KI-Tools, damit aus schnell verfügbaren Antworten keine falschen Gewissheiten werden. Du arbeitest nah am Produkt: Du besprichst mit Product und Development, welche Fragen beantwortet werden sollen und welche Daten ",
+      "skills": [
+        "tracking",
+        "analytics",
+        "engineer",
+        "tech",
+        "data scientist",
+        "product"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/rausgegangen-gmbh/tracking-analytics-engineer-koln-278441",
+      "posted_at": "2026-12-31T21:32:40+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Experienced",
+          "Permanent",
+          "Full time"
+        ]
+      },
+      "fetched_at": "2027-01-01T01:17:23.437706+00:00"
+    },
+    {
+      "external_id": "werkstudentin-content-creation-rausgegangen-events-koln-187757",
+      "source": "arbeitnow",
+      "title": "Werkstudent:in Content Creation Rausgegangen Events (M/W/D)",
+      "company": "Rausgegangen GmbH",
+      "location": "Köln",
+      "is_remote": false,
+      "engagement_type": "freelance",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Wir suchen dich! Wir bauen die großartigste unabhängige Eventplattform der Welt. Und wir glauben, dass (R)ausgehen uns zu besseren Menschen macht. Unser Ziel ist es, dass jede:r Nutzer:in in seiner/ihrer Stadt täglich spannende Veranstaltungen findet, die inspirieren und zeigen, wie viele besondere Erlebnisse da draußen warten. Und dass Veranstaltende eine Plattform haben, auf der sie die richtigen Menschen erreichen und eine eigene Community aufbauen können. Rausgegangen braucht deine Unterstützung im Bereich SOCIAL MEDIA für den Standort Köln oder Berlin. Ausgeschrieben ist eine Werkstudent:innenstelle ab dem 01.02.27 in einem der denkbar schönsten Arbeitsfelder und mit Ausgehgarantie. Deine Aufgaben Du studierst aktiv im Bereich Kultur, Medien oder vergleichbaren Studiengängen Du bringst bereits Erfahrung in der Konzeption und Umsetzung von Social-Media-Inhalten mit Du begeisterst dich für Kultur, Events und Inhalte und gehst gerne aus Du kennst den nächsten Tiktok Trend schon bevor er auf Instagram viral geht Sicherer Umgang mit Content-Erstellung inklusive Video (Dreh & Schnitt) sowohl paid als auch organic Gespür für Ton, Timing und Community Du bist offen, flexibel, begeisterungsfähig kannst gut priorisieren & organisieren Du bist sicher vor der Kamera Idealerweise bringst du Erfahrung im Social Marketing mit Dein Profil Du vermarktest unsere eigenen Eventformate und sorgst für die Steigerung des Ticketverkaufs Du erstellst Content inklusive Video – vom Konzept bis zum Dreh und Schnitt Du baust gemeinsam mit unserem Team eine Community auf Social Media auf Du betreust unsere Social Media Kanäle @datesandfriends & @geheimkonzerte und sorgst für Content auf unseren Rausgegangen Städte Kanälen Du behältst Trends, Plattform-Updates und die Konkurrenz im Blick und bringst neue Ideen aktiv ins Team ein Du produzierst Storys & Reels vor Ort und besucht Veranstaltungen Das bieten wir Du arbeitest auf Augenhöhe mit den Teamleitungen und der Geschäftsführung Du bekomms",
+      "skills": [
+        "werkstudentin",
+        "werkstudent",
+        "werkstudium",
+        "events",
+        "conten creation",
+        "redaktion",
+        "social media",
+        "rausgegangen",
+        "köln",
+        "berlin"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/rausgegangen-gmbh/werkstudentin-content-creation-rausgegangen-events-koln-187757",
+      "posted_at": "2026-12-31T21:32:40+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Entry",
+          "Working student",
+          "Part time"
+        ]
+      },
+      "fetched_at": "2027-01-01T01:17:23.432927+00:00"
+    },
+    {
+      "external_id": "senior-accountant-finanzbuchhaltung-und-abschluss-munchen-6987",
+      "source": "arbeitnow",
+      "title": "Senior Accountant (m/w/d) - Finanzbuchhaltung und Abschluss",
+      "company": "Edurino GmbH",
+      "location": "München",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Über Edurino Wir suchen eine:n erfahrene:n Senior Accountant, die:der unsere Buchhaltung eigenverantwortlich führt - vom täglichen Buchen bis zum fertigen Monatsabschluss. Du arbeitest in einem schlanken Finance-Team direkt mit dem Head of Finance zusammen. Hier wird deine Arbeit sofort sichtbar: Auf deinen Zahlen bauen Reporting, Budget und die Gespräche mit Investoren und Banken auf. EDURINO verbindet digitale Lernwelten mit haptischen Spielfiguren und bereitet Kinder von 3–8 Jahren auf die Zukunft vor. Wir erzielen bereits einen zweistelligen Millionenumsatz, sind in DACH und UK aktiv und haben eine 17-Mio.-€ Series-B abgeschlossen. Unser nächster Meilenstein: nachhaltiges Wachstum. Wir sind rund 50 Leute mit hohem Anspruch – Ownership, Tempo und KI im Arbeitsalltag sind bei uns Standard. Deine Mission Bei uns ist noch nicht alles fertig. Neue Märkte, Vertriebskanäle und Tools kommen oft schneller dazu, als ein Prozess dokumentiert ist. Genau das reizt dich - du schaffst Struktur, wo noch keine ist, und findest pragmatische Lösungen, ohne bei der Sorgfalt Abstriche zu machen. Finanzbuchhaltung verantworten: Du führst die Finanzbuchhaltung nach HGB in DATEV – Kreditoren, Debitoren, Sachkonten, Anlagen – und bist Owner von Kontenplan, Kostenstellen und Buchungsregeln. Monatsabschluss liefern: Du erstellst den Monatsabschluss eigenständig – Abgrenzungen, Rückstellungen, Warenbestand, Ware in Transit, Intercompany. Steuermeldungen fristgerecht abgeben: Du verantwortest UStVA, OSS und ZM bis zur Abgabe und bereitest die Jahressteuererklärungen mit unserer Steuerkanzlei vor. Zahlungsströme abstimmen: Du stimmst Shopify, Amazon, PayPal, Klarna und B2B-Rechnungen ab, bereitest die wöchentlichen Zahlläufe vor und steuerst Mahnwesen, Zahlungsziele und Skonti mit. Jahresabschluss koordinieren: Du bereitest Abstimmungen und Aufstellungen für Jahresabschluss und Prüfung vor und bist erste:r Ansprechpartner:in für Kanzlei, Prüfer und unsere UK-Tochter bei Intercompany-Themen. ",
+      "skills": [],
+      "url": "https://www.arbeitnow.com/jobs/companies/edurino-gmbh/senior-accountant-finanzbuchhaltung-und-abschluss-munchen-6987",
+      "posted_at": "2026-12-31T21:32:41+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Experienced",
+          "Permanent",
+          "Full time"
+        ]
+      },
+      "fetched_at": "2027-01-01T01:17:23.428293+00:00"
+    },
+    {
+      "external_id": "junior-retail-operations-analytics-manager-all-genders-munich-office-439591",
+      "source": "arbeitnow",
+      "title": "Junior Retail Operations & Analytics Manager (all genders)",
+      "company": "Westwing Group SE",
+      "location": "Munich Office",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "JOIN OUR TEAM As a Junior Retail Operations & Analytics Manager , you will drive operational excellence across our e-commerce and physical retail channels. Working closely with Senior Management and cross-functional retail stakeholders, you will own data-driven performance steering, optimise retail systems, and ensure a seamless digital infrastructure. By translating operational data into actionable insights, you will build scalable processes that directly fuel our European retail expansion. This role is built for a highly structured, analytical problem-solver who thrives on taking end-to-end ownership and elevating digital solutions within physical retail. This position is limited to 6 months and based in Munich . WHAT YOU'LL DO Own comprehensive store performance reporting and KPI tracking to enable data-driven decisions for our retail growth Build interactive dashboards and leverage AI-driven analytics to evaluate footfall, conversion rates, and loss prevention Lead the end-to-end management of our retail tools and systems, ensuring a robust digital setup and infrastructure for new stores Shape and optimise standard operating procedures (SOPs) and operational guidelines to guarantee smooth daily store operations Drive efficient store processes and automated, data-focused omnichannel initiatives in close collaboration with internal stakeholders YOU COME WITH 1+ years of professional experience in retail, operations, consulting, business development, or analytics Strong analytical skills and a high affinity for numbers, enabling you to build impactful dashboards and drive data-backed decisions Solid knowledge of BI, reporting, or dashboard tools, combined with a keen interest in retail systems and AI-supported workflows High level of initiative, ownership, and a structured, solution-oriented approach to work Fluency in German and English to communicate effectively with diverse teams and stakeholders WHY WESTWING If you are looking for a place where ambition meets c",
+      "skills": [
+        "Retail Operations",
+        "Operational Excellence",
+        "Analytics"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/westwing-group-se/junior-retail-operations-analytics-manager-all-genders-munich-office-439591",
+      "posted_at": "2026-12-31T21:32:41+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Entry",
+          "Permanent",
+          "Full time"
+        ]
+      },
+      "fetched_at": "2027-01-01T01:17:23.423353+00:00"
+    },
+    {
+      "external_id": "173953",
+      "source": "jobicy",
+      "title": "Director of Customer Success",
+      "company": "Afresh",
+      "location": "USA",
+      "is_remote": true,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Afresh , the AI platform for grocery, began by tackling the most complex problem in the industry: fresh, and has evolved into the core AI platform for grocers. By leveraging proprietary AI designed for high-volatility environments, we empower partners like Albertsons, Meijer, and Wakefern to drive smarter decisions across their entire enterprise. Following record-breaking 70% revenue growth in 2025, we have scaled to 6 enterprise-grade solutions, with solutions live in over 10% of the U.S. grocery market. Our platform now orchestrates billions of decisions from the store floor to the distribution center and prevented over 200 million pounds of food waste last year alone. If you're looking for a role where your work directly translates into massive scale and social good, and you want to be part of the team that defines how the world eats, there is no better time to join us. The role As Director of Customer Success, you’ll lead Customer Success for Afresh’s Enterprise Solutions business. You’ll own gross revenue retention, renewals, and customer advocacy across a portfolio of large, complex grocery accounts. You’ll work directly with grocery executives and their teams to define what success looks like, show where Afresh is delivering value, and act early should results fall short. You’ll lead the existing Customer Success team and grow it to support Afresh’s expanding customer base. You’ll set a clear standard for how the team manages accounts, coach people against that standard, and stay directly involved in major renewals, executive conversations, and escalations. What you’ll do Lead and grow the team. Give each Customer Success Manager clear accountability for their customer relationships and account plans. Coach the team through regular feedback and account reviews, hire as the team grows, and set a consistent standard for monitoring account health and handling escalations. Own retention and renewals. Forecast renewals, start planning well ahead of contract deadli",
+      "skills": [
+        "Customer Support & Success"
+      ],
+      "url": "https://jobicy.com/jobs/173953-director-of-customer-success",
+      "posted_at": "2026-12-31T18:06:55+00:00",
+      "raw_metadata": {
+        "jobType": [
+          "Full-Time"
+        ],
+        "jobLevel": "Director"
+      },
+      "fetched_at": "2027-01-01T01:17:23.418304+00:00"
+    },
+    {
+      "external_id": "senior-general-ledger-accountant-dusseldorf-398056",
+      "source": "arbeitnow",
+      "title": "Senior General Ledger Accountant (m/f/d)",
+      "company": "Ecovacs Europe Gmbh",
+      "location": "Düsseldorf",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Your Responsibilities Key Responsibilities General Ledger Accounting Lead monthly, quarterly and annual closing activities, maintaining a clear closing calendar, responsibilities, deliverables and review procedures. Prepare and review journal entries within the assigned scope, including accruals, prepayments, fixed assets, depreciation, payroll postings, foreign exchange and intercompany transactions. Reconcile balance sheet accounts and ensure consistency between the general ledger and receivables, payables, inventory, fixed asset and bank records. Investigate unusual balances, aged open items and reconciliation differences, and drive timely resolution. Prepare group reporting packages and explain significant account movements, accounting adjustments and period-end timing differences. German GAAP and Statutory Reporting Maintain accounting records and closing procedures in accordance with German GAAP under the German Commercial Code (HGB). Prepare or support annual statutory financial statements and related disclosures, working with external advisers as appropriate. Document material accounting judgements and differences between local statutory accounting and group reporting requirements. Coordinate year-end deliverables, audit schedules and supporting documentation with external tax advisers, auditors and headquarters. Support applicable statutory filing and disclosure requirements within the agreed allocation of responsibilities. Accurals Provisions and Channeö Settlements Maintain detailed schedules for rebates, promotional support, price protection, advertising, logistics, warehousing, after-sales services, warranties and other material accruals or provisions. Work with Sales, Marketing, Supply Chain and After-sales to validate contracts, activity records, assumptions and the appropriate accounting period. Apply the appropriate accounting treatment to accrued liabilities, provisions, prepayments and deferred items, supported by documented assessments. Reconcile",
+      "skills": [],
+      "url": "https://www.arbeitnow.com/jobs/companies/ecovacs-europe-gmbh/senior-general-ledger-accountant-dusseldorf-398056",
+      "posted_at": "2026-12-31T21:32:42+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Experienced",
+          "Permanent",
+          "Full time"
+        ]
+      },
+      "fetched_at": "2027-01-01T01:17:23.416417+00:00"
+    },
+    {
+      "external_id": "https://weworkremotely.com/remote-jobs/pos-customer-implementation-analyst",
+      "source": "weworkremotely",
+      "title": "Customer Implementation Analyst",
+      "company": "POS+",
+      "location": "Anywhere in the World",
+      "is_remote": true,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Headquarters: Remote / USA URL: https://www.posplus.org/ Location: Remote (US Time Zones) Employment Type: Independent Contractor Schedule: 8-hour shift w/ breaks (rotating coverage, 7:00 AM – 7:00 PM CT window) Compensation: $15 / hour Reports To: Head of Operations Company: POS+ (posplus.org) About POS+ POS+ separates business software from payments so merchants never get locked into a single payment processor. Our platform sits as an intelligent layer between a merchant’s existing software (with 100+ software integrations, including ERPs, dental/vet, legal, wellness, and field service platforms) and their preferred payment processor - handling card-present, keyed, ACH, text-to-pay links, and recurring payments while writing every payment straight back to the invoice in the software their team already uses. We connect to merchant software in five ways: Browser Extension, Desktop Automation (Windows), API, Database Access, and Hybrid deployments. New integrations are turned around in days, and our implementation team is the bridge that makes every rollout smooth, accurate, and painless for the customer. The Role As a Customer Implementation Analyst, you will report directly to the Head of Operations, become a deep product expert on POS+, and own the hands-on launch experience for new merchant accounts. You will configure integrations, run end-to-end QA and troubleshooting before go-live, train merchant staff on their first payments, field ongoing support questions, and serve as a direct voice of the customer to our product and engineering teams. This is a high-impact, customer-facing technical role—ideal for someone who loves solving puzzles, testing systems until they are bulletproof, and translating technical concepts into plain English. What You’ll Do Lead Customer Implementations & Rollouts: Guide new merchants (and their IT/software contacts) from intake to go-live across browser extensions, Windows desktop automation, APIs, database connections, and hybrid se",
+      "skills": [
+        "Customer Support"
+      ],
+      "url": "https://weworkremotely.com/remote-jobs/pos-customer-implementation-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "posted_at": "Thu, 31 Dec 2026 22:23:37 +0000",
+      "raw_metadata": {
+        "type": "Contract",
+        "category": "Customer Support"
+      },
+      "fetched_at": "2027-01-01T01:17:23.413102+00:00"
+    },
+    {
+      "external_id": "173962",
+      "source": "jobicy",
+      "title": "Demand Generation Manager",
+      "company": "Double",
+      "location": "USA",
+      "is_remote": true,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": "USD",
+      "description": "About Double Double makes AI that automates all bookkeeping and accounting work. We're trusted by thousands of accounting firms across the country, including 20+ of the top 100. Our product connects directly to QuickBooks, Xero, Sage, or NetSuite and automates all bookkeeping: transaction categorization, journal entries, accruals, reconciliation, review, and reporting. As a result, teams on Double close their books up to 10 days faster and free their staff to focus on client service. Double has raised $12M in funding, backed by leading tech investors like Y Combinator and founders at top startups like Lattice, Front, Superhuman, Plaid, and more. What You'll Do Own the number of qualified demos marketing generates each month. Run paid channels: LinkedIn, Google, and retargeting. Manage sponsorships with accounting creators, podcasts, and newsletters. Plan our presence at accounting conferences and run webinars. Build email nurture for leads who aren’t ready for a demo. Track which channels produce pipeline and move budget toward them. Work with sales on lead routing and follow-up. Requirements You’ve run demand generation at a B2B company with a sales-led motion and can show the pipeline you generated. You’ve managed a paid budget and can explain how you decided where to spend it. You have experience working with HubSpot and Salesforce. You write clearly enough to produce your own ad copy and emails. (Nice to have) You’ve marketed to accountants or small businesses. (Nice to have) You’ve worked with creators or podcast sponsorships. Benefits Competitive pay and equity Unlimited PTO 100% sponsored Health, dental, and vision insurance Monthly health and fitness stipend WFH office stipend Double provides equal employment opportunities (EEO) to all employees and applicants for employment without regard to race, color, religion, sex, national origin, age, disability, genetics, sexual orientation, gender identity, or gender expression. We are committed to a diverse and inc",
+      "skills": [
+        "Marketing & Sales"
+      ],
+      "url": "https://jobicy.com/jobs/173962-demand-generation-manager-4",
+      "posted_at": "2026-12-31T19:53:14+00:00",
+      "raw_metadata": {
+        "jobType": [
+          "Full-Time"
+        ],
+        "jobLevel": "Senior"
+      },
+      "fetched_at": "2027-01-01T01:17:23.410845+00:00"
+    },
+    {
+      "external_id": "senior-communications-event-manager-international-partnerships-munchen-kreativquartier-474078",
+      "source": "arbeitnow",
+      "title": "Senior Communications & Event Manager (m/w/d) – International Partnerships",
+      "company": "UnternehmerTUM gGmbH",
+      "location": "München Kreativquartier",
+      "is_remote": false,
+      "engagement_type": "part-time-contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Über uns UnternehmerTUM ist Europas führendes Zentrum für Innovation und Gründung. Wir sind ein stark wachsendes Innovationsökosystem und der Knotenpunkt zwischen Politik, Wissenschaft, Startups und Kapital. Unser Ziel: Europa zum besten Standort für die Gründung und Skalierung neuer Unternehmen machen. Mit Rise Europe steuern wir ein Netzwerk von 20 Partnern in ganz Europa und bauen eine europäische Skalierungsplattform für Deep-Tech-Startups auf. Darüber hinaus vertiefen wir Partnerschaften mit führenden Institutionen weltweit, zum Beispiel in den USA, China, Singapur und Japan. Im Team International Partnerships bündeln wir diese Arbeit. Mit dir bauen wir Kommunikation und Events strategisch aus. Du machst UnternehmerTUM und unsere internationalen Partnerschaften bei Politik, Partnerorganisationen, Förderinstitutionen und Investorinnen und Investoren sichtbar. Du entscheidest mit, welche Botschaften wir setzen und auf welchen Bühnen. Wir suchen Verstärkung in Teilzeit (20 Stunden pro Woche). Deine Aufgaben Wie spricht Europa über Gründung und Skalierung, in Brüssel, Davos und München? Das gestaltest du mit. Du baust die Kommunikation für Rise Europe und unsere internationalen Partnerschaften neu auf, mit viel Gestaltungsspielraum und in enger Abstimmung mit der Leitung von International Partnerships. Kommunikationsstrategie und Kampagnen (30 %) Für Rise Europe und unsere globalen Partnerschaften entwickelst du die Kommunikationsstrategie. Gemeinsam mit der Leitung legst du fest, welche Botschaften wir setzen, auf welchen Bühnen wir auftreten und wie wir uns bei Politik, Förderinstitutionen und Investierenden positionieren. Events mit Wirkung (30 %) Die Kommunikation des Rise Europe Summit liegt bei dir. Dort kommen jedes Jahr 20 Partner aus ganz Europa zusammen. Auch unsere Auftritte beim Scaleup Day in Brüssel, beim Weltwirtschaftsforum (WEF) und bei der Münchner Sicherheitskonferenz (MSC) prägst du mit, inklusive Content vor Ort und Speaker-Management. Mit den ",
+      "skills": [],
+      "url": "https://www.arbeitnow.com/jobs/companies/unternehmertum-ggmbh/senior-communications-event-manager-international-partnerships-munchen-kreativquartier-474078",
+      "posted_at": "2026-12-31T21:32:42+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Experienced",
+          "Permanent",
+          "Part time"
+        ]
+      },
+      "fetched_at": "2027-01-01T01:17:23.408850+00:00"
+    },
+    {
+      "external_id": "173963",
+      "source": "jobicy",
+      "title": "Sales Development Representative",
+      "company": "Energage",
+      "location": "USA",
+      "is_remote": true,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": "USD",
+      "description": "Sales Development Representative Your mission as a Sales Development Representative is to find Top Workplaces program participants by researching, navigating, and qualifying companies. You will source new participants by researching leads and developing plans to target them with strategic communications, understand their business challenges and map back how the Top Workplaces program can have a positive impact on their organization. You will use your communication and negotiation skills to cultivate and develop strong relationships with customers, from the first contact through discovery and qualification up through their completed participation in the program. Throughout the process you will collaborate with Account Executives. Energage is a remote workplace with employees in various US locations. While our employees enjoy the flexibility of daily remote work, they are also given the occasional opportunity for in person interaction. Whether in our office in Exton Pa, or in a coworking space/out in their local area. Currently we are looking for Sales Development Representatives in the Eastern time zone. Accountability & Impact of Role: In this role you'll... Effectively research accounts and create targeted, strategic plans to Qualify them from both outbound efforts and marketing campaigns. Use tools such as power dialers to perform high velocity sales prospecting Research targeted prospects online and tailoring specific quantitative value propositions to anticipate and meet prospects’ needs. Comprehend and develop presentations of our products and services uniquely tailored to potential customers based on your research of them. Develop communication strategies to connect (prospective) customers and Account Executives Engage frequently and comfortably with a myriad of executives in dynamic discussions about our products and services. What You Bring to the Role: 1+ years of B2B experience, software or tech sales preferred A track record of achieving objectives A pass",
+      "skills": [
+        "Sales"
+      ],
+      "url": "https://jobicy.com/jobs/173963-sales-development-representative-3",
+      "posted_at": "2026-12-31T19:53:16+00:00",
+      "raw_metadata": {
+        "jobType": [
+          "Full-Time"
+        ],
+        "jobLevel": "Senior"
+      },
+      "fetched_at": "2027-01-01T01:17:23.403725+00:00"
+    },
+    {
+      "external_id": "senior-ai-partner-success-manager-hannover-372478",
+      "source": "arbeitnow",
+      "title": "Senior AI Partner Success Manager",
+      "company": "Vier",
+      "location": "Hannover",
+      "is_remote": false,
+      "engagement_type": "part-time-contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Your mission As Partner Success Manager , you develop our existing partnerships with solution providers, resellers and service providers. Together with our partners, you open up new AI business opportunities and drive the successful use of AI agents to automate customer communication and business processes. Your responsibilities include: Developing and expanding partner relationships. You manage an existing partner portfolio, maintain relationships with business and technical contacts and identify concrete growth opportunities based on their goals. You agree on target customers, use cases, revenue potential and actions with clear owners and deadlines, and review progress in regular business reviews. You identify new projects and expansion opportunities, build the joint pipeline and support sales conversations, working closely with Sales, AI Consulting and Solution Engineering. With solution providers and resellers, you create marketable offerings and repeatable implementation approaches. With service providers, you develop profitable service offerings in which people and AI agents work together. You analyse and prioritise partners' training and development needs and hand them over to the responsible enablement lead. You track the productive use and customer value of our solutions, identify obstacles and derive further use cases and expansion opportunities. You coordinate open issues and escalations, bring partner feedback to the relevant teams and document pipeline, partner development and actions in the CRM. Your skills Several years of experience in partner management, channel sales, strategic account management or customer success, with responsibility for business growth. Experience with conversational AI, contact center solutions or service automation is a strong plus. A proven track record in developing partner or customer portfolios and achieving commercial targets. An understanding of the business models of solution providers, resellers and service providers,",
+      "skills": [
+        "partner success manager",
+        "ai"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/vier/senior-ai-partner-success-manager-hannover-372478",
+      "posted_at": "2026-12-31T21:32:42+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Experienced",
+          "Permanent",
+          "Full or part time"
+        ]
+      },
+      "fetched_at": "2027-01-01T01:17:23.401544+00:00"
+    },
+    {
+      "external_id": "173965",
+      "source": "jobicy",
+      "title": "Video Content Producer",
+      "company": "Double",
+      "location": "USA",
+      "is_remote": true,
+      "engagement_type": "freelance",
+      "budget_or_salary": null,
+      "currency": "USD",
+      "description": "About Double Double makes AI that automates all bookkeeping and accounting work. We're trusted by thousands of accounting firms across the country, including 20+ of the top 100. Our product connects directly to QuickBooks, Xero, Sage, or NetSuite and automates all bookkeeping: transaction categorization, journal entries, accruals, reconciliation, review, and reporting. As a result, teams on Double close their books up to 10 days faster and free their staff to focus on client service. Double has raised $12M in funding, backed by leading tech investors like Y Combinator and founders at top startups like Lattice, Front, Superhuman, Plaid, and more. What You'll Do You will produce video content that explains Double's vision, promotes our product, and shares customer stories. Make a launch video for each major release, working with the product team before it ships. Produce video case studies with customer firms, from the interview through a written version. Cut long videos into short clips for LinkedIn, YouTube, and email. Write the scripts, case studies, and launch announcements that go with your videos. Manage freelancers when a project needs them. Requirements You have produced videos end to end, from script through shoot and edit, and can show us a portfolio of them. You can make a software product look good on screen: screen recordings, UI animation, motion graphics. You can interview customers on camera. You’ll write the scripts, the written version of each case study, and launch copy, so you need to write well enough to publish without heavy edits. (Nice to have) You’ve explained a technical or financial product before, or you know accounting. (Nice to have) You’re comfortable being on camera. Benefits Competitive pay and equity Unlimited PTO 100% sponsored Health, dental, and vision insurance Monthly health and fitness stipend WFH office stipend Double provides equal employment opportunities (EEO) to all employees and applicants for employment without regard to r",
+      "skills": [
+        "Creative & Design"
+      ],
+      "url": "https://jobicy.com/jobs/173965-video-content-producer",
+      "posted_at": "2026-12-31T19:53:18+00:00",
+      "raw_metadata": {
+        "jobType": [
+          "Full-Time"
+        ],
+        "jobLevel": "Senior"
+      },
+      "fetched_at": "2027-01-01T01:17:23.395914+00:00"
+    },
+    {
+      "external_id": "senior-ai-sales-manager-gn-hannover-200872",
+      "source": "arbeitnow",
+      "title": "Senior AI Sales Manager (*gn)",
+      "company": "Vier",
+      "location": "Hannover",
+      "is_remote": false,
+      "engagement_type": "part-time-contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Your mission As Senior AI Sales Manager , you win new customers for VIER's AI solutions and turn business challenges into successful customer projects. The focus is on AI agents, the automation of customer communication and business processes, and the platform and implementation services they require. Your responsibilities include: Building new business. You identify attractive target customers and develop a qualified pipeline through your own outreach, your network and collaboration with Marketing and Business Development. You understand your customers' challenges, identify relevant use cases and clarify budget, decision-making processes and the prerequisites for successfully deploying our solutions. You translate the capabilities of our AI solutions into compelling business cases, for example through higher service quality, better availability, shorter handling times or lower process costs. You own the entire journey from the first conversation through qualification and proposal to negotiation and contract signing, coordinating the decision-makers involved from business units, IT and procurement. Together with AI Consulting and Solution Engineering, you design workshops, demos and pilot projects with clear success criteria and a concrete path to production. You own your revenue and deal targets, prioritise sales opportunities and maintain a transparent pipeline and reliable forecasts in the CRM. You align scope and commitments internally and hand over won projects to delivery and account management in a structured way. Your skills Several years of experience in consultative B2B software or solution sales. Experience with conversational AI, contact center solutions, enterprise SaaS or process automation is a strong plus. A proven track record in winning new customers and meeting your own revenue and deal targets. Experience with complex sales cycles, multiple decision-makers and negotiations at C-level or division head level. The ability to understand customer proc",
+      "skills": [
+        "sales",
+        "ai",
+        "senior sales manager"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/vier/senior-ai-sales-manager-gn-hannover-200872",
+      "posted_at": "2026-12-31T21:32:42+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Experienced",
+          "Permanent",
+          "Full or part time"
+        ]
+      },
+      "fetched_at": "2027-01-01T01:17:23.394087+00:00"
+    },
+    {
+      "external_id": "173966",
+      "source": "jobicy",
+      "title": "Senior Mission Systems Engineer",
+      "company": "Scout Space",
+      "location": "USA",
+      "is_remote": true,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": "USD",
+      "description": "Scout Space is building a new way to see and operate in space: with a new paradigm of data empowering every satellite to make space safer. We are a rapidly-growing team; we are deploying real solutions to orbit over the next 2 years; and our work will transform the face of spaceflight. We are looking for people that bring excitement and energy to our organization, are curious and eager to learn, and want to help drive our programs forward. As a Senior Mission Systems Engineer , you will play a crucial role in the CONOPs definition, design, development, manufacturing, assembly, integration, test, and operations of our advanced electro-optical payloads for space missions. Your expertise will be essential in ensuring the successful integration and performance of system-level components within our space payloads. Responsibilities: Work with customers and bus manufacturers to define CONOPs and mission requirements for spaceborne optical payloads Support optical payload design concepts from whiteboard to launch, including development, manufacturing, assembly, integration, test, and operations Lead and design environmental test campaigns Develop and manage program schedules, budgets, and documentation Manage subcontractors and suppliers for optical payload systems Perform hands-on lab assembly, integration, and testing as needed Regularly contribute to proposal efforts Required Qualifications: Bachelor’s degree in Aerospace Engineering, Systems Engineering, Mechanical Engineering, Electrical Engineering, or a related technical discipline. Minimum of 5+ years of experience in mission systems engineering, satellite development, space domain awareness (SDA), or related aerospace fields. Proven experience leading end-to-end mission development, including system design, integration, and test. Deep understanding of space environment constraints, satellite operations, and mission planning. Familiarity with commercial off-the-shelf (COTS) space components, spaceflight hardware dev",
+      "skills": [
+        "Software Engineering"
+      ],
+      "url": "https://jobicy.com/jobs/173966-senior-mission-systems-engineer",
+      "posted_at": "2026-12-31T19:53:20+00:00",
+      "raw_metadata": {
+        "jobType": [
+          "Full-Time"
+        ],
+        "jobLevel": "Senior"
+      },
+      "fetched_at": "2027-01-01T01:17:23.389706+00:00"
+    },
+    {
+      "external_id": "werkstudent-vermietung-hannover-319923",
+      "source": "arbeitnow",
+      "title": "Werkstudent Vermietung (m/w/d) - Hannover",
+      "company": "reos",
+      "location": "Hannover",
+      "is_remote": false,
+      "engagement_type": "part-time-contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Dein täglicher Verantwortungsbereich: Du bist zentrale Ansprechperson vor Ort bei der Betreuung und Verwaltung unserer Objekte. Durch Dich werden Ein- und Auszüge der Mietenden sowie Wohnungsbesichtigungen professionell koordiniert und durchgeführt. Als verantwortliche Kontaktperson begleitest Du Mietinteressenten vom Erstkontakt bis hin zum Vertragsabschluss. Du übernimmst die Prüfung der Vermarktung von freistehenden Mieteinheiten und Neubauprojekten auf relevanten Portalen. Du bist verantwortlich für die Prüfung und Qualitätssicherung aussagekräftiger Exposés Deine Kompetenzen: Du bist eingeschriebener Student, vorzugsweise im Immobilienbereich. Deine hohe Kunden- und Serviceorientierung ermöglichen Dir zu jeder Zeit - auch in anspruchsvollen Situationen - ein zuvorkommendes und besonnenes Auftreten. Dich begeistern Themengebiete wie: Digitalisierung, Immobilienwirtschaft & Nachhaltigkeit. Deine sehr gute Kommunikations- und Ausdrucksfähigkeit in Deutsch und gute Englischkenntnisse runden Dein Profil ab. Unsere Werte, dein Mindset: Team First: Ein Team, ein Ziel- Gemeinsam sind wir stark. Wir wachsen durch gegenseitige Unterstützung. Customer Success Is Our DNA: Identifiziere, hinterfrage und verfolge die Ziele Deines Kunden. Feiert gemeinsam den Erfolg. Never Stop Reinventing: Sei offen für Neues und gehe Veränderungen mutig an. Hinterfrage Prozesse, liefere Lösungsvorschläge und neue Ideen. Be Yourself And Make Goals Work : Sei Du selbst. Erreiche Großes! Deine Benefits bei uns: Remote Wo rk: Flexibles Arbeitsmodell - arbeite bis zu 100 % remote innerhalb Deutschlands oder nutze unser modernes Office in Hamburg. Urlau b: Erholung kommt nicht zu kurz - bei uns erhältst du 30 Urlaubstage pro Jahr. Gesundh eit: Deine Gesundheit liegt uns am Herzen - mit unserer betrieblichen Krankenversicherung erhältst du ein jährliches Gesundheitsbudget für zahlreiche Gesundheitsleistungen. Dein Wahlben efit : Du entscheidest, was am besten zu deinem Alltag passt - wähle zwische",
+      "skills": [
+        "Digitalisierung",
+        "Serviceorientierung",
+        "Immobilien",
+        "Strategisch",
+        "Qualitätssicherung",
+        "Vermietung",
+        "Immobilienmakler",
+        "Wohnungsübergabe"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/reos/werkstudent-vermietung-hannover-319923",
+      "posted_at": "2026-12-31T21:32:44+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Student",
+          "Intern",
+          "Part time"
+        ]
+      },
+      "fetched_at": "2027-01-01T01:17:23.387933+00:00"
+    },
+    {
+      "external_id": "173971",
+      "source": "jobicy",
+      "title": "Technical Program Manager",
+      "company": "Scout Space",
+      "location": "USA",
+      "is_remote": true,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": "USD",
+      "description": "Scout Space is building a new way to see and operate in space: with a new paradigm of data empowering every satellite to make space safer. We are a rapidly-growing team; we are deploying real solutions to orbit over the next 2 years; and our work will transform the face of spaceflight. We are looking for people that bring excitement and energy to our organization, are curious and eager to learn, and want to help drive our programs forward. Scout Space is seeking a mission-driven Technical Program Manager (TPM) with deep expertise in space systems development, payload integration, and execution of government-funded aerospace programs. The TPM is responsible for driving the successful execution of complex payload programs, working closely with engineering, product, operations, and government stakeholders to ensure delivery that is timely, compliant, and impactful. Operating at the intersection of technical execution and program leadership, the TPM manages schedules, mitigates risks, and aligns cross-functional teams around shared objectives, while defining and guiding functional requirements and roadmaps, monitoring and communicating progress, and measuring program performance. In addition, the TPM will support the Chief Product Officer and Director of Programs in establishing standardized processes and best practices across the program portfolio, while helping to scale and mentor the growing program management office. Responsibilities: Lead the end-to-end planning, execution, and delivery of products for commercial and government customers from contract award through design, integration, test, launch, and on-orbit operations Serve as the primary point of contact with internal teams and external shareholders, ensuring clear communication, alignment to program objectives, and adherence to scope, schedule, and contractual requirements Manage program scope, schedule, milestones, budget, and deliverables, including ownership of integrated master schedules (IMS) and resour",
+      "skills": [
+        "Project & Program Management"
+      ],
+      "url": "https://jobicy.com/jobs/173971-technical-program-manager",
+      "posted_at": "2026-12-31T19:55:31+00:00",
+      "raw_metadata": {
+        "jobType": [
+          "Full-Time"
+        ],
+        "jobLevel": "Director"
+      },
+      "fetched_at": "2027-01-01T01:17:23.383574+00:00"
+    },
+    {
+      "external_id": "werkstudent-vermietung-koln-dusseldorf-334882",
+      "source": "arbeitnow",
+      "title": "Werkstudent Vermietung (m/w/d) - Köln / Düsseldorf",
+      "company": "reos",
+      "location": "Köln",
+      "is_remote": false,
+      "engagement_type": "part-time-contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Dein täglicher Verantwortungsbereich: Du bist zentrale Ansprechperson vor Ort bei der Betreuung und Verwaltung unserer Objekte. Durch Dich werden Ein- und Auszüge der Mietenden sowie Wohnungsbesichtigungen professionell koordiniert und durchgeführt. Als verantwortliche Kontaktperson begleitest Du Mietinteressenten vom Erstkontakt bis hin zum Vertragsabschluss. Du übernimmst die Prüfung der Vermarktung von freistehenden Mieteinheiten und Neubauprojekten auf relevanten Portalen. Du bist verantwortlich für die Prüfung und Qualitätssicherung aussagekräftiger Exposés Deine Kompetenzen: Du bist eingeschriebener Student, vorzugsweise im Immobilienbereich. Deine hohe Kunden- und Serviceorientierung ermöglichen Dir zu jeder Zeit - auch in anspruchsvollen Situationen - ein zuvorkommendes und besonnenes Auftreten. Dich begeistern Themengebiete wie: Digitalisierung, Immobilienwirtschaft & Nachhaltigkeit. Deine sehr gute Kommunikations- und Ausdrucksfähigkeit in Deutsch und gute Englischkenntnisse runden Dein Profil ab. Unsere Werte, dein Mindset: Team First: Ein Team, ein Ziel- Gemeinsam sind wir stark. Wir wachsen durch gegenseitige Unterstützung. Customer Success Is Our DNA: Identifiziere, hinterfrage und verfolge die Ziele Deines Kunden. Feiert gemeinsam den Erfolg. Never Stop Reinventing: Sei offen für Neues und gehe Veränderungen mutig an. Hinterfrage Prozesse, liefere Lösungsvorschläge und neue Ideen. Be Yourself And Make Goals Work : Sei Du selbst. Erreiche Großes! Deine Benefits bei uns: Remote Wo rk: Flexibles Arbeitsmodell - arbeite bis zu 100 % remote innerhalb Deutschlands oder nutze unser modernes Office in Hamburg. Urlau b: Erholung kommt nicht zu kurz - bei uns erhältst du 30 Urlaubstage pro Jahr. Gesundh eit: Deine Gesundheit liegt uns am Herzen - mit unserer betrieblichen Krankenversicherung erhältst du ein jährliches Gesundheitsbudget für zahlreiche Gesundheitsleistungen. Dein Wahlben efit : Du entscheidest, was am besten zu deinem Alltag passt - wähle zwische",
+      "skills": [
+        "Digitalisierung",
+        "Serviceorientierung",
+        "Immobilien",
+        "Strategisch",
+        "Qualitätssicherung",
+        "Vermietung",
+        "Immobilienmakler",
+        "Wohnungsübergabe"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/reos/werkstudent-vermietung-koln-dusseldorf-334882",
+      "posted_at": "2026-12-31T21:32:44+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Student",
+          "Intern",
+          "Part time"
+        ]
+      },
+      "fetched_at": "2027-01-01T01:17:23.381251+00:00"
+    },
+    {
+      "external_id": "174004",
+      "source": "jobicy",
+      "title": "Tax Manager",
+      "company": "CookUnity",
+      "location": "USA",
+      "is_remote": true,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": "USD",
+      "description": "About CookUnity : Food has lost its soul to modern convenience. And with it, it has lost the power to nourish, inspire, and connect us. So in 2018, CookUnity was founded as the first-of-its-kind platform that connects the world with the source of truly great food: chefs. Today, CookUnity delivers 50 million meals a year from the industry’s best chefs to homes all over the country. Fresh. Ready-to-eat. And crafted with the passion that nourishes body and soul. Unwilling to stop there, CookUnity is expanding beyond delivery to become an ever-innovating marketplace focused on our singular mission: empower Chefs to nourish the world. If that mission has you hungry in more ways than one, you’ve found the right job posting. The role: We’re looking for a sharp, roll-up-your-sleeves tax leader who wants real ownership. You’ll run indirect tax compliance, support direct tax, and play a big part in helping CookUnity, a chef-driven prepared meal marketplace, scale responsibly (without slowing us down). This is not a maintenance role. It’s a build-and-evolve role for a self-starter who knows how things should work, gets them done, and can spot the tax impact of new products early. Responsibilities: Indirect tax compliance Manage U.S. sales and use tax and Canadian indirect tax (GST/HST, PST, QST), including filings, payments, and reconciliations. Reconcile tax liability accounts monthly and support the month-end and quarter-end close. Lead indirect tax audits, notices and exposure reviews, and monitor nexus and rule changes. Manage tax registrations, voluntary disclosures, and exemption and resale certificates. Maintain the taxability matrix for products, delivery fees, discounts, credits and gift cards. Own tax determination in Avalara and its integration with NetSuite and B2B billing systems. Direct tax Support and own federal, state and Canadian income tax returns, estimated payments and extensions with external advisors. Support the quarterly and annual income tax provision",
+      "skills": [
+        "Finance & Accounting"
+      ],
+      "url": "https://jobicy.com/jobs/174004-tax-manager-3",
+      "posted_at": "2026-12-31T20:03:12+00:00",
+      "raw_metadata": {
+        "jobType": [
+          "Full-Time"
+        ],
+        "jobLevel": "Senior"
+      },
+      "fetched_at": "2027-01-01T01:17:23.375137+00:00"
+    },
+    {
+      "external_id": "business-operations-assistant-all-genders-ai-management-support-stuttgart-hybrid-391709",
+      "source": "arbeitnow",
+      "title": "Business Operations Assistant (all genders) – AI & Management Support",
+      "company": "Invensity Group",
+      "location": "Stuttgart (Hybrid)",
+      "is_remote": false,
+      "engagement_type": "part-time-contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Welcome Do you enjoy keeping track of things, bringing structure to complex processes, and ensuring that tasks are consistently moved forward? Then INVENSITY is the perfect place for you! As an Executive Business Assistant, you’ll support the leadership of our Business Development Department and actively help shape the operational workflows of a dynamic business unit. In this role, you’ll combine organizational skills with digital expertise and use modern AI technologies to make processes more efficient. This is a part-time position that offers you a high degree of autonomy as well as direct insight into business decisions. What can you expect? Business Operations & Project Coordination : Keep track of internal and client projects; coordinate pending tasks and deadlines in close collaboration with project owners Key Metrics & Reporting : Review time sheets, budget, and forecast data for plausibility; identify anomalies; and assist in preparing key metrics, analyses, and management reports Management & Scheduling : Coordinate appointments, business trips, and trade show visits; assist with prioritizing incoming inquiries; and prepare for and follow up on employee reviews and client meetings Administrative Support & Quality Assurance : Assist with presentations and management documents; ensure that data and project responsibilities are accurately maintained in our systems AI-Supported Processes & Automation : Utilize AI agents in various areas of operation, identify opportunities for optimization, and supplement automated processes where human judgment, discretion, and tact are required Your profile Initial experience in a comparable position , such as an executive assistant, in project support, project management, or a consulting environment. Career changers with relevant professional experience are also welcome A highly structured and reliable approach to managing multiple deadlines and concurrent tasks Proficiency with Microsoft 365 , particularly Teams, Outlook, a",
+      "skills": [
+        "Executive Assistant",
+        "Assistenz der Geschäftsführung",
+        "Management Assistant",
+        "Business Operations",
+        "Projektassistenz",
+        "Management Support"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/invensity-group/business-operations-assistant-all-genders-ai-management-support-stuttgart-hybrid-391709",
+      "posted_at": "2026-12-31T21:32:44+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Entry",
+          "Permanent",
+          "Part time"
+        ]
+      },
+      "fetched_at": "2027-01-01T01:17:23.372752+00:00"
+    },
+    {
+      "external_id": "174011",
+      "source": "jobicy",
+      "title": "Brand Partnerships Manager",
+      "company": "iSpot",
+      "location": "USA",
+      "is_remote": true,
+      "engagement_type": "part-time-contract",
+      "budget_or_salary": null,
+      "currency": "USD",
+      "description": "Immigration / Work Authorization Notice: Applicants must be currently authorized to work in the United States. iSpot is not able to sponsor or take over sponsorship of an employment visa for this position at this time. iSpot competes for the best talent. Our compensation packages consist of salary and equity in one of Seattle’s hottest start-ups, as well as other standard benefits. Most importantly, we provide a really interesting working experience, and the chance to contribute to the success of something great. What You’ll Be Part Of: iSpot helps advertisers measure and optimize the brand and business impact of TV and streaming advertising, from concept to airing to conversion. Fast, accurate and actionable measurement and attribution solutions enable advertisers to assess creative effectiveness, enhance media plans and attribute advertising results for cross-platform campaigns, all while benchmarking against competitors and historical norms. With always-on performance insights unified across linear and streaming TV, advertisers can take quick and confident action to consistently drive business results. Our 15+ years of data is further amplified by AI agents enabling customers access to even faster insights. We’re looking for a Brand Partnership Manager to help support our growing customer base. We are seeking a talent who will share our obsession for data storytelling and wants to ensure our clients are successful; someone with an insatiable appetite for learning new things and accomplishing challenging goals in a fast-paced environment. We are looking for someone that is highly motivated, curious, and knows how to get things done quickly and efficiently. You are a people-person with 5+ years of experience in working in a client-facing role with mid to senior level personnel. You are comfortable collaborating with various stakeholders (customers and internal cross-functional teams) to service and retain client accounts. Responsibilities: As a key member of the cu",
+      "skills": [
+        "Customer Support & Success"
+      ],
+      "url": "https://jobicy.com/jobs/174011-brand-partnerships-manager",
+      "posted_at": "2026-12-31T20:11:22+00:00",
+      "raw_metadata": {
+        "jobType": [
+          "Part-Time"
+        ],
+        "jobLevel": "Director"
+      },
+      "fetched_at": "2027-01-01T01:17:23.363178+00:00"
+    },
+    {
+      "external_id": "werkstudentin-vertrieb-sales-lead-management-m-w-munich-447307",
+      "source": "arbeitnow",
+      "title": "Werkstudent:in Vertrieb / Sales – Lead Management (m/w/*)",
+      "company": "Capmo",
+      "location": "Munich",
+      "is_remote": false,
+      "engagement_type": "part-time-contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Deine Rolle Capmo ist ein SaaS-Start-up aus dem Tech-Umfeld, das die Baubranche digitalisiert. Du sorgst dafür, dass unsere Business Development Representatives (BDRs) die richtigen Unternehmen und Ansprechpersonen kontaktieren. Gute Leads bedeuten gute Gespräche und eine starke Pipeline, und genau dort setzt du an. Die Pipeline ist die Liste aller möglichen Kund:innen auf dem Weg zum Abschluss. Du bist ihr Qualitätsfilter: Was bei den BDRs landet, ist aktuell, vollständig und relevant. Das machst du bei uns: Leads recherchieren : Du findest Bauunternehmen und Planungsbüros, die zu Capmo passen, samt richtiger Ansprechperson. Leads prüfen : Stimmen Kontaktdaten, Rolle und Unternehmensprofil? Gibt es Dubletten oder veraltete Einträge? Leads priorisieren : Anhand klarer Kriterien bewertest du, wer zuerst kontaktiert werden sollte. BDRs zuarbeiten : Du übergibst geprüfte Leads mit den wichtigsten Infos für den Gesprächseinstieg. CRM pflegen : Du hältst unsere Vertriebsdaten sauber und nachvollziehbar. Aus Ergebnissen lernen : Mit den BDRs schaust du, welche Leads zu Gesprächen führen, und verbesserst Suche und Kriterien. Mit KI arbeiten : Du nutzt KI-Tools für Lead Generation, Recherche und Datenanreicherung und prüfst die Ergebnisse kritisch. Das lernst du: Wie ein SaaS-Vertrieb vom ersten Kontakt bis zum Abschluss aufgebaut ist Woran man einen guten Lead erkennt Wie BDRs arbeiten, ein möglicher nächster Schritt für dich Wie du KI-Tools im Arbeitsalltag sinnvoll einsetzt Das bringst du mit Du bist immatrikuliert, gern in den ersten Semestern, z. B. in BWL, Wirtschaftsingenieurwesen, Baumanagement oder einem vergleichbaren Studiengang Du wohnst in München oder Umgebung und bist regelmäßig bei uns im Büro Du hast mindestens 16 Stunden pro Woche Zeit Du arbeitest sorgfältig und strukturiert, Details fallen dir auf Du bist neugierig auf Vertrieb, SaaS und AI-Tools Du kommunizierst sicher auf Deutsch und Englisch Du kannst ohne Vorerfahrung im Vertrieb einsteigen. Erste Ei",
+      "skills": [
+        "Sales",
+        "Vertrieb",
+        "B2B",
+        "KI",
+        "SaaS",
+        "Start-up",
+        "Business Development"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/capmo/werkstudentin-vertrieb-sales-lead-management-m-w-munich-447307",
+      "posted_at": "2026-12-31T21:32:44+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Student",
+          "Working student",
+          "Part time"
+        ]
+      },
+      "fetched_at": "2027-01-01T01:17:23.360889+00:00"
+    },
+    {
+      "external_id": "174015",
+      "source": "jobicy",
+      "title": "Technical Support Specialist II (12 month FTC)",
+      "company": "Smartsheet",
+      "location": "Australia",
+      "is_remote": true,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI agents. By orchestrating the work agents do best, automating manual tasks and uncovering insights at scale, we create the space for people to focus on what truly matters: judgment, creativity, and big thinking. That is magic at work, and it’s what we show up for every day. Energised by solving problems and providing outstanding support? There's never been a better time to join Smartsheet! As a Technical Support Specialist, you will report to one of our Support Team Managers and work with team members across the globe. Your responsibilities will include delivering support to our customers, maintaining high service standards, and contributing to team projects. At Smartsheet Support we empathise and empower others with expert engagements and are the first line of response for our customers to fix issues, share best practices, and advocate for users. Our teams of experts are aligned to various domains of knowledge, promoting the most effective and expedient customer resolution. This position is a 12 month fixed term contract and will report to the Team Manager, Technical Support who is located in the US. You Will: Troubleshoot customer issues using internal & external documentation, various tools, and other resources such as escalation resources to resolve customer issues and deliver great customer experiences Become Smartsheet Product Certified and work with customers through a variety of channels including email, phone, and chat Partner with leaders to meet or exceed performance goals in areas like customer satisfaction, quality assurance, and attendance Become an expert in a specific product area Contribute to team projects Give and receive thoughtful feedback on team processes and leadership Manage other responsibilities as assigned You Have: Excellent written, verbal and interpersonal com",
+      "skills": [
+        "Technical Support"
+      ],
+      "url": "https://jobicy.com/jobs/174015-technical-support-specialist-ii-12-month-ftc",
+      "posted_at": "2026-12-31T20:11:28+00:00",
+      "raw_metadata": {
+        "jobType": [
+          "Contract"
+        ],
+        "jobLevel": "Any"
+      },
+      "fetched_at": "2027-01-01T01:17:23.354405+00:00"
+    },
+    {
+      "external_id": "associate-director-media-consulting-mensch-finance-frankfurt-449863",
+      "source": "arbeitnow",
+      "title": "Associate Director Media Consulting (Mensch) Finance",
+      "company": "wppmedia",
+      "location": "Frankfurt",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "About WPP Media WPP is the trusted growth partner for the world’s leading brands. With exceptional talent, trusted data and intelligence, and world-class partnerships – all united by our pioneering agentic marketing platform, WPP Open – we help clients navigate change, capture opportunity, and deliver transformational growth. WPP Media is WPP's AI-driven media operating unit, bringing together media, data, and partnerships to deliver creative personalisation at scale. Connected through WPP Open and powered by Open Intelligence, clients see exactly where, how, and why their media investment is working. For more information, visit wppmedia.com . Die Brand Mindshare steht für Good Growth. Als Wachstumsarchitekten fördern wir ein nachhaltiges Wachstum, das Menschen, Planeten und Geschäft gleichermaßen stärkt. Durch gezielten und bewussten Medieneinsatz schaffen wir tiefere Verbindungen zu Verbraucher:innen, bauen Vertrauen auf und erzielen bessere Ergebnisse für alle Stakeholder. &nbsp; Das bieten wir dir: Work-Life-Balance : Dank flexibler Arbeitszeiten und hybridem Arbeiten mit Fokus auf dem persönlichen Austausch passt sich dein Job deinem Leben an. Überstunden kannst du flexibel ausgleichen. Vacation mode on : Du erhältst 30 Urlaubstage plus einen flexiblen Tag – zusätzlich sind der 24. und 31.12. frei. Wellbeing first:&nbsp; Gesundheitsleistungen, attraktive Altersvorsorge sowie Mental Health Awareness Days stellen deine Gesundheit in den Mittelpunkt. Practice makes perfect : Entfalte dich mit unseren vielfältigen Weiterbildungen und nutze unsere internen Karriereprogramme für deine Entwicklung im WPP-Netzwerk. More than just a job : Dich erwarten unvergessliche Events, Mitarbeitendenrabatte und weitere Highlights wie das Job Ticket, Wellhub oder das Job Bike. Be yourself : Bei uns ist jede:r herzlich willkommen - Vielfalt und Chancengleichheit liegen uns am Herzen. &nbsp; Das bewegst du: Als Associate Director Media Consulting (Mensch) bei Mindshare spielst du ein",
+      "skills": [
+        "Client Teams"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/wppmedia/associate-director-media-consulting-mensch-finance-frankfurt-449863",
+      "posted_at": "2026-12-31T21:55:26+00:00",
+      "raw_metadata": {
+        "job_types": []
+      },
+      "fetched_at": "2027-01-01T01:17:23.352165+00:00"
+    },
+    {
+      "external_id": "174016",
+      "source": "jobicy",
+      "title": "Client Operations Specialist",
+      "company": "iSpot",
+      "location": "USA",
+      "is_remote": true,
+      "engagement_type": "part-time-contract",
+      "budget_or_salary": null,
+      "currency": "USD",
+      "description": "Immigration / Work Authorization Notice: Applicants must be currently authorized to work in the United States. iSpot is not able to sponsor or take over sponsorship of an employment visa for this position at this time. iSpot competes for the best talent. Our compensation packages consist of salary and equity in one of Seattle’s hottest start-ups, as well as other standard benefits. Most importantly, we provide a really interesting working experience, and the chance to contribute to the success of something great. What You’ll Be Part Of: What does the team do? What are we building? How does this impact the business? How will this revolutionize future business? We are looking for a highly efficient, process-driven, and passionate Client Operations Specialist to serve as the centralized operational engine for our team. Reporting directly to the VP, Media Partnerships, this modernized role departs from traditional pod-specific silos to drive impact across the entire department. You will be the crucial bridge between ad tech, client delivery, and cross-functional teams. From serving as the primary \"quarterback\" for large contract deliverables to troubleshooting complex impression pixels, you will unlock team bandwidth, ensure strict SLAs are met, and elevate our overall publisher and client experience. Responsibilities: Delivery & SLA Quarterback: Act as the central CDS Coordinator for large contracts. You will ensure data is successfully brought in-house, reports are properly queued, and strict SLAs are hit by all cross-functional teams. AdTech & Pixel Troubleshooting: Serve as our resident Pixel Specialist. You will pull and interpret pixel reports for QA and troubleshooting, manage basic partner integration maintenance, and resolve tracking issues. (Deep understanding of ad servers and macros is required). Reporting & AI Insights: Act as the central distributor of UM and TVC Benchmarks. You will leverage AI tools to generate actionable, high-quality insights from raw ",
+      "skills": [
+        "Product & Operations"
+      ],
+      "url": "https://jobicy.com/jobs/174016-client-operations-specialist-2",
+      "posted_at": "2026-12-31T20:11:54+00:00",
+      "raw_metadata": {
+        "jobType": [
+          "Part-Time"
+        ],
+        "jobLevel": "Director"
+      },
+      "fetched_at": "2027-01-01T01:17:23.343675+00:00"
+    },
+    {
+      "external_id": "director-media-consulting-mensch-finance-frankfurt-496467",
+      "source": "arbeitnow",
+      "title": "Director Media Consulting (Mensch) Finance",
+      "company": "wppmedia",
+      "location": "Frankfurt",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "About WPP Media WPP is the trusted growth partner for the world’s leading brands. With exceptional talent, trusted data and intelligence, and world-class partnerships – all united by our pioneering agentic marketing platform, WPP Open – we help clients navigate change, capture opportunity, and deliver transformational growth. WPP Media is WPP's AI-driven media operating unit, bringing together media, data, and partnerships to deliver creative personalisation at scale. Connected through WPP Open and powered by Open Intelligence, clients see exactly where, how, and why their media investment is working. For more information, visit wppmedia.com . Die Brand Mindshare steht für Good Growth. Als Wachstumsarchitekten fördern wir ein nachhaltiges Wachstum, das Menschen, Planeten und Geschäft gleichermaßen stärkt. Durch gezielten und bewussten Medieneinsatz schaffen wir tiefere Verbindungen zu Verbraucher:innen, bauen Vertrauen auf und erzielen bessere Ergebnisse für alle Stakeholder. &nbsp; Das bieten wir dir: Work-Life-Balance : Dank flexibler Arbeitszeiten und hybridem Arbeiten mit Fokus auf dem persönlichen Austausch passt sich dein Job deinem Leben an. Überstunden kannst du flexibel ausgleichen. Vacation mode on : Du erhältst 30 Urlaubstage plus einen flexiblen Tag – zusätzlich sind der 24. und 31.12. frei. Wellbeing first:&nbsp; Gesundheitsleistungen, attraktive Altersvorsorge sowie Mental Health Awareness Days stellen deine Gesundheit in den Mittelpunkt. Practice makes perfect : Entfalte dich mit unseren vielfältigen Weiterbildungen und nutze unsere internen Karriereprogramme für deine Entwicklung im WPP-Netzwerk. More than just a job : Dich erwarten unvergessliche Events, Mitarbeitendenrabatte und weitere Highlights wie das Job Ticket, Wellhub oder das Job Bike. Be yourself : Bei uns ist jede:r herzlich willkommen - Vielfalt und Chancengleichheit liegen uns am Herzen. &nbsp; Das bewegst du: Als Director Media Consulting (Mensch) bei Mindshare trägst du die Gesamtvera",
+      "skills": [
+        "Client Teams"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/wppmedia/director-media-consulting-mensch-finance-frankfurt-496467",
+      "posted_at": "2026-12-31T21:55:26+00:00",
+      "raw_metadata": {
+        "job_types": []
+      },
+      "fetched_at": "2027-01-01T01:17:23.341585+00:00"
+    },
+    {
+      "external_id": "174033",
+      "source": "jobicy",
+      "title": "Scaled Client Engagement & Success Manager",
+      "company": "Wellhub",
+      "location": "USA",
+      "is_remote": true,
+      "engagement_type": "part-time-contract",
+      "budget_or_salary": null,
+      "currency": "USD",
+      "description": "Your wellbeing, our mission. Join a company shaping a healthier world. GET TO KNOW US At Wellhub we're revolutionizing workplace wellness. Our platform connects employees worldwide to the best partners for fitness, mindfulness, therapy, nutrition, and sleep—all in one simple subscription. Headquartered in NYC with team members in Europe, North America and South America, we’re on a mission to make every company a wellness company. We believe work should be fulfilling, inspiring, and balanced. Here, you’ll find a team that values wellbeing, collaboration, and different perspectives, where passion and creativity push boundaries to create real impact. Your contributions will help shape a healthier, more balanced world for you and millions of people globally. Join us in redefining the future of wellbeing! THE OPPORTUNITY We are hiring a Scaled Client Engagement & Success Manager to our Wellbeing Engagement Regional team in the US (Remote) ! You will play a central role in growing subscription across our SMB segment, our main metric, by owning Client Engagement across a wide portfolio of clients from end to end. Reporting to the Client Engagement Director, you will connect the teams and channels that drive subscribers into one coordinated plan. Client Engagement reaches these clients primarily through one-to-many scaled programs and communication channels, while balancing direct outreach where it makes a difference. You will use client data to find where engagement can have the greatest impact, then deliver timely, relevant experiences through scaled programs and selective personalized outreach. Engagement is the lens. Our main focus is getting clients to engage their employees with the resources Wellhub offers. We support Client Success Managers who have a specific portfolio of clients and need help, and otherwise we own our channel and work with other teams to drive paid subscriptions. The successful candidate is a program owner who thrives in ambiguity: someone who can",
+      "skills": [
+        "Customer Support & Success"
+      ],
+      "url": "https://jobicy.com/jobs/174033-scaled-client-engagement-success-manager-2",
+      "posted_at": "2026-12-31T21:56:52+00:00",
+      "raw_metadata": {
+        "jobType": [
+          "Part-Time"
+        ],
+        "jobLevel": "Director"
+      },
+      "fetched_at": "2027-01-01T01:17:23.333041+00:00"
+    },
+    {
+      "external_id": "senior-media-consultant-mensch-finance-frankfurt-287372",
+      "source": "arbeitnow",
+      "title": "Senior Media Consultant (Mensch) Finance",
+      "company": "wppmedia",
+      "location": "Frankfurt",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "About WPP Media WPP is the trusted growth partner for the world’s leading brands. With exceptional talent, trusted data and intelligence, and world-class partnerships – all united by our pioneering agentic marketing platform, WPP Open – we help clients navigate change, capture opportunity, and deliver transformational growth. WPP Media is WPP's AI-driven media operating unit, bringing together media, data, and partnerships to deliver creative personalisation at scale. Connected through WPP Open and powered by Open Intelligence, clients see exactly where, how, and why their media investment is working. For more information, visit wppmedia.com . Die Brand Mindshare steht für Good Growth. Als Wachstumsarchitekten fördern wir ein nachhaltiges Wachstum, das Menschen, Planeten und Geschäft gleichermaßen stärkt. Durch gezielten und bewussten Medieneinsatz schaffen wir tiefere Verbindungen zu Verbraucher:innen, bauen Vertrauen auf und erzielen bessere Ergebnisse für alle Stakeholder. &nbsp; Das bieten wir dir: Work-Life-Balance : Dank flexibler Arbeitszeiten und hybridem Arbeiten mit Fokus auf dem persönlichen Austausch passt sich dein Job deinem Leben an. Überstunden kannst du flexibel ausgleichen. Vacation mode on : Du erhältst 30 Urlaubstage plus einen flexiblen Tag – zusätzlich sind der 24. und 31.12. frei. Wellbeing first:&nbsp; Gesundheitsleistungen, attraktive Altersvorsorge sowie Mental Health Awareness Days stellen deine Gesundheit in den Mittelpunkt. Practice makes perfect : Entfalte dich mit unseren vielfältigen Weiterbildungen und nutze unsere internen Karriereprogramme für deine Entwicklung im WPP-Netzwerk. More than just a job : Dich erwarten unvergessliche Events, Mitarbeitendenrabatte und weitere Highlights wie das Job Ticket, Wellhub oder das Job Bike. Be yourself : Bei uns ist jede:r herzlich willkommen - Vielfalt und Chancengleichheit liegen uns am Herzen. &nbsp; Das bewegst du: Als Senior Media Consultant (Mensch) Finance berätst du einen langjährigen Gr",
+      "skills": [
+        "Client Teams"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/wppmedia/senior-media-consultant-mensch-finance-frankfurt-287372",
+      "posted_at": "2026-12-31T21:55:26+00:00",
+      "raw_metadata": {
+        "job_types": []
+      },
+      "fetched_at": "2027-01-01T01:17:23.330775+00:00"
+    },
+    {
+      "external_id": "1139609",
+      "source": "remoteok",
+      "title": "Registered Dietitian",
+      "company": "Nabi",
+      "location": "Shreveport",
+      "is_remote": true,
+      "engagement_type": "part-time-contract",
+      "budget_or_salary": "65000 - 90000",
+      "currency": "USD",
+      "description": "Location: Remote, United States Hours: Full-time (30â35 hours/week). Looking for part-time? Compensation: $62,400â$88,400* Â About Nabi At Nabi , weâre making weight-inclusive, trauma-informed nutrition care accessible to all. We support patients with a wide range of nutrition needs. Join an exceptional clinical team that shares your HAES-aligned, anti-diet philosophy and believes in helping patients build a healthier relationship with food and their bodies. Â What Youâll Do Provide virtual, 1:1 nutrition counseling and evidence-based Medical Nutrition Therapy to adolescents and/or adults with eating disorders and other nutrition-related concerns Collaborate with therapists, physicians, and other clinicians to provide integrated, patient-led care Document care in our secure platform and take part in clinical consults and team meetings Â What Weâre Looking For Registered Dietitian Nutritionist (RDN) Alignment with Health at Every SizeÂ® (HAES), anti-diet, body liberation, and trauma-informed, equitable care Compassionate counseling, respect for patient autonomy, and clear communication US work authorization without visa sponsorship and a private, secure remote workspace with reliable internet Â Bonus 1+ year of outpatient nutrition counseling experience 4+ years of eating disorder experience, including 2+ years in outpatient care Licensure in WA, OR, TX, or NY Spanish or other language fluency, adolescent or pediatric care, or virtual counseling experience CDCES, CSSD, CSDH, or CSP credentials, or training in Intuitive Eating, Body TrustÂ®, motivational interviewing, or somatic modalities. Â Why Join Nabi Practice in alignment with your values. Work alongside clinicians who share your approach to care Make your schedule your own. Flexible hours and caseload management within your weekly availability requirements Grow as a clinician. Weekly consult groups and individual mentorship, including CEDS supervision Benefits that support you. Health, dental, and vis",
+      "skills": [
+        "education",
+        "consulting",
+        "customer support",
+        "exec",
+        "medical",
+        "full time",
+        "part time"
+      ],
+      "url": "https://remoteOK.com/remote-jobs/remote-registered-dietitian-nabi-1139609",
+      "posted_at": "2026-12-31T00:00:14+00:00",
+      "raw_metadata": {
+        "slug": "remote-registered-dietitian-nabi-1139609"
+      },
+      "fetched_at": "2027-01-01T01:17:23.327210+00:00"
+    },
+    {
+      "external_id": "174042",
+      "source": "jobicy",
+      "title": "Senior UX Designer (Contractor)",
+      "company": "Findem",
+      "location": "USA",
+      "is_remote": true,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": "USD",
+      "description": "What is Findem : Findem is the AI platform for talent outcomes. Its Labeling Engine transforms billions of unstructured people data points into verified Success Signals — context about what drives success — and Relationship Signals — insight into how people are connected and where influence flows. Together, these give customers a competitive edge in hiring, executive search, mobility, learning, development and workforce planning. That’s why leaders rely on Findem to improve pipeline quality, reduce costs, and deliver faster, more consistent talent impact. Named one of America’s Most Innovative Companies, Findem is redefining how organizations turn people data into business advantage. Why We Need You: Findem is looking for a Senior UX Designer for a 6-month contract to help shape the experience of our AI-powered recruiting products. You’ll focus on the craft that makes software feel intuitive and complete: refining workflows, sharpening interactions, and bringing a cohesive, polished feel to products that customers use every day and that we put in front of prospects in demos. As we scale our agent platform, you’ll design and ship new agentic patterns, defining how users direct, review, and collaborate with AI agents inside their daily workflows. You’ll also help define how our team uses AI tools in its own work, building an AI-native process that brings design and engineering closer together and shortens the path from idea to shipped experience. As part of the Executive Search team, you’ll work daily with Product and Engineering and get in front of customers early. You’ll prototype with them, help win deals, and see your work through to production, so you can point to the deals and shipped features your designs made possible. What You'll Do: Leading-edge design for agentic and UX experiences across RRA, RaaS, and Exec Search. Agent artifact design and experience — how multi-agent interactions and agent outputs are shaped, presented, and interacted with. Early custome",
+      "skills": [
+        "Web, UI & UX Design"
+      ],
+      "url": "https://jobicy.com/jobs/174042-senior-ux-designer-contractor-2",
+      "posted_at": "2026-12-31T22:11:30+00:00",
+      "raw_metadata": {
+        "jobType": [
+          "Contract"
+        ],
+        "jobLevel": "Director"
+      },
+      "fetched_at": "2027-01-01T01:17:23.321825+00:00"
+    },
+    {
+      "external_id": "senior-business-development-manager-public-sector-berlin-freiburg-238707",
+      "source": "arbeitnow",
+      "title": "Senior Business Development Manager – Public Sector",
+      "company": "Constellrgmbh",
+      "location": "Berlin; Freiburg",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "&nbsp; SENIOR BUSINESS DEVELOPMENT MANAGER – PUBLIC SECTOR Our Mission At constellr, we’re harnessing the power of space to solve one of Earth’s greatest challenges: climate resilience and security in a changing world. Our thermal satellite constellation delivers the most accurate land surface temperature data on the market, equipping commercial players, governments, defence agencies and global institutions with the thermal intelligence they need to make strategic decisions, from national security and infrastructure to agriculture and climate resilience. As a fast-scaling company with offices in Brussels, Freiburg, Munich, Washington and Toulouse, our multidisciplinary team of engineers, scientists and strategists is building the future of space-based Earth observation. Your Role The Senior Business Development Manager – Public Sector builds and grows constellr’s business with government and institutional customers. You find the need, shape the opportunity and take it through to a signed contract: from first pilots and data purchases to multi-year framework agreements and reserved capacity. This is a senior, hands-on role with a personal revenue target. Public-sector cycles are long and procurement-driven, so you combine patience in shaping opportunities early with the discipline to close. You work across civil and security customers, where thermal data answers questions on critical infrastructure, energy, environment, civil protection and situational awareness, at night and through smoke. You work closely with our Strategy and Government Affairs colleagues, who open political access and lead sovereign mission programmes, with Bid &amp; Proposals, Product and Operations, and with our partners and primes. Key Responsibilities Pipeline and revenue Own a personal revenue target for data, analytics and intelligence sales to public-sector customers, measured on signed contract value. Build and qualify a pipeline of public-sector opportunities in Germany and priority Euro",
+      "skills": [
+        "Commercial"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/constellrgmbh/senior-business-development-manager-public-sector-berlin-freiburg-238707",
+      "posted_at": "2026-12-31T21:55:29+00:00",
+      "raw_metadata": {
+        "job_types": []
+      },
+      "fetched_at": "2027-01-01T01:17:23.319441+00:00"
+    },
+    {
+      "external_id": "1139610",
+      "source": "remoteok",
+      "title": "Senior Advertising Account Executive",
+      "company": "6sense",
+      "location": "US Only",
+      "is_remote": true,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Our Mission: 6sense's mission is to multiply what matters: growth, retention, and efficiency.Â We envision a future where companies, teams and people reach their full potential. Our People: People are the heart and soul of 6sense. We serve with passion and purpose. We live by our Being 6sense values of Win as One Team, Stay Curious, Do The Right Thing, Own the Outcome, and Create Belonging. Â Every 6sensor plays a part in deï¬ning the future of our industry-leading technology.Â 6sense is a place where difference-makers roll up their sleeves, take risks, act with integrity, and measure success by the value we create for our customers.Â We want 6sense to be the best chapter of your career.Â About the RoleÂ At 6sense, we're building one of the fastest-growing advertising businesses in B2B technology and looking for exceptional enterprise sellers to help fuel the next phase of growth.Â This is a unique opportunity to join a rapidly expanding team within one of the industry's leading go-to-market platforms and play a direct role in shaping the future of B2B advertising. As a Senior Enterprise Advertising Account Executive, you'll partner with some of the world's largest enterprise organizations, helping them leverage programmatic advertising, predictive intelligence, AI-driven insights, intent data, and audience activation to identify in-market buyers, accelerate pipeline, and drive measurable revenue growth.Â This is an overlay seller role that partners closely with SaaS Account Executives to grow revenue across strategic enterprise accounts, help customers unlock greater value from 6sense, and drive measurable pipeline and business outcomes.Â We're looking for ambitious, driven sellers who want more than just another sales role. This is an opportunity to make a meaningful impact on a high-growth business, work alongside industry-leading GTM experts, and become a core contributor to one of the companyâs growing revenue streams. Â The ideal candidate thrives in fast-p",
+      "skills": [
+        "sales"
+      ],
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-advertising-account-executive-6sense-1139610",
+      "posted_at": "2026-12-31T00:15:02+00:00",
+      "raw_metadata": {
+        "slug": "remote-senior-advertising-account-executive-6sense-1139610"
+      },
+      "fetched_at": "2027-01-01T01:17:23.315314+00:00"
+    },
     {
       "external_id": "senior-ecommerce-manager-london-86873",
       "source": "arbeitnow",
