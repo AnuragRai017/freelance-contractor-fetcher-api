@@ -1,7 +1,913 @@
 {
-  "updated_at": "2027-01-01T01:17:23.515896+00:00",
-  "total_roles": 569,
+  "updated_at": "2027-01-01T16:28:56.045801+00:00",
+  "total_roles": 608,
   "roles": [
+    {
+      "external_id": "account-executive-french-speaking-paris-180598",
+      "source": "arbeitnow",
+      "title": "Account Executive (French Speaking)",
+      "company": "Source",
+      "location": "Paris",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Oxylabs is an enterprise-grade web data infrastructure, purpose-built for organizations operating at global scale. It helped define what public web data access could look like and still sets the standard others build against. That same ambition runs through the culture: engineers take ownership of problems no one else has solved and push each other to raise the bar. The team waiting for you: The sales team owns new business revenue across Oxylabs’ proxy and web data products, working across High Velocity, Enterprise and Inbound teams; As an AE for French-speaking markets, you will own the full sales cycle with prospects in France and beyond, working closely with the SDRs who book meetings for you and reporting to the Head of Sales; France is a growing market for us, and we need a French speaker who can build trust with local clients and win larger deals; The challenge: turn a growing flow of French-speaking leads into revenue and make Oxylabs the go-to web data partner in the region. In this role, you will: Lead the full sales process with French-speaking prospects, from discovery and demos to negotiation and contract; Generate your own pipeline through outbound, networking and events, alongside meetings booked by SDRs; Work closely with SDRs: agree on target accounts, ICP, messaging and what counts as a qualified meeting, and give regular feedback on the meetings they book; Negotiate commercial terms and contracts with clients ranging from tech startups to large enterprises; Attend conferences and client meetings in France and other French-speaking markets (Belgium, Switzerland, Canada etc.); Contribute to team projects to refine our sales process, and share client feedback with Product and Engineering. Your skills & experience: Native or fluent French and fluent English; 2+ years of full-cycle B2B sales experience in SaaS / tech, from discovery to closing; Ability to manage the full sales cycle with diverse buyer groups; Advanced negotiation and presentation skill",
+      "skills": [
+        "Oxylabs"
+      ],
+      "url": "https://www.arbeitnow.fr/jobs/companies/source/account-executive-french-speaking-paris-180598",
+      "posted_at": "2027-01-01T00:09:38+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Full Time / Remote"
+        ]
+      },
+      "fetched_at": "2027-01-01T16:28:56.040404+00:00"
+    },
+    {
+      "external_id": "senior-product-designer-parisfrance-321472",
+      "source": "arbeitnow",
+      "title": "Senior Product Designer",
+      "company": "Didomi",
+      "location": "Paris,France",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Senior Product Designer Didomi is looking for a Senior Product Designer to take end-to-end ownership of design across multiple products within our Privacy and Consent Management Platform. This is a senior IC role reporting directly to the Design Director, acting as design peer-lead within the Product team, supporting our Product Managers and their engineering teams. Design is currently the one shared resource across the entire product org, and this role is central to how we scale it. You'll help shape the future of our product, creating experiences that are intuitive, efficient, and user-centric, while collaborating closely with cross-functional partners. You'll get involved early, shaping problems alongside Product and Engineering rather than just executing against requirements handed to you, and take ownership of your workstreams once scope is assigned based on where the business needs it most. What you'll do Own the process end-to-end. Lead discovery through delivery for your assigned product areas, handing off finalized UX/functional design to our creative team for UI polish. Shape decisions upstream. Get involved before requirements are locked, and bring evidence and clear rationale to engineering-first decisions rather than reacting after the fact. Take ownership across ambiguity. Hold multiple complex workstreams and adapt as scope shifts with business priorities. Build the research muscle. Help establish research and usability practices that don't fully exist today, and translate findings into decisions Product and Engineering can act on. Reduce design debt. Flag and help prevent downstream friction from features shipping without a design pass. Prototype fast with AI. Use tools like Figma Make or Claude to turn concepts into high-level, testable prototypes quickly, helping the team validate direction and unblock decisions without waiting on full design cycles for every idea. Foster a strong design culture. Share knowledge, mentor peers, and help improve team",
+      "skills": [
+        "Product"
+      ],
+      "url": "https://www.arbeitnow.fr/jobs/companies/didomi/senior-product-designer-parisfrance-321472",
+      "posted_at": "2027-01-01T03:07:57+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Permanent Contract"
+        ]
+      },
+      "fetched_at": "2027-01-01T16:28:56.038949+00:00"
+    },
+    {
+      "external_id": "software-frontend-engineer-payment-lifecycle-paris-or-full-remote-france-116480",
+      "source": "arbeitnow",
+      "title": "Software Frontend Engineer - Payment Lifecycle (Paris or Full Remote France)",
+      "company": "Alma",
+      "location": "Paris",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "🧡 About Alma At Alma, we believe sustainable commerce depends on fair, well‑balanced trade. Because finance plays a pivotal role in business, our mission is to put it back in its rightful place - serving merchants and consumers. Our installment and deferred payment solutions help merchants boost sales by 20% or more, increase customer loyalty, and deliver a seamless shopping experience - without encouraging bad debt. As the buy now pay later leader in France and active in 10 European countries, we've empowered over +25,000 merchants and 10 million consumers. With 400+ Almakers and €100M+ ARR, Alma is scaling rapidly across Europe as a member of the Next40, and we're just getting started! 👐 About the team The Payment Lifecycle team owns the frontend experience of payment methods across Alma’s checkout and merchant portal. By bringing this ownership closer to the team, we aim to make the implementation and maintenance of payment methods smoother, more predictable and less dependent on other teams. You will report to Timur Girgin , and work closely with a Product Manager, backend engineers and several partner teams, including CXP and CAPP. As the team’s frontend owner, you will also help improve the shared codebase and internal tools beyond the immediate payment method roadmap. This position is a permanent contract (CDI based in Paris and open to full remote from Metropolitan France). 💼 About the job Own the implementation and maintenance of payment methods in the checkout and merchant portal, ensuring reliable and consistent experiences for consumers and merchants. Work closely with CXP and CAPP to make the integration of new payment methods simpler, clearer and more predictable across teams. Proactively identify and deliver improvements to the frontend codebase, development practices and tooling, using experimentation and feedback to raise quality over time. Contribute to the evolution of Alma’s back-office, working with designers to improve the usability and overall",
+      "skills": [
+        "Engineering"
+      ],
+      "url": "https://www.arbeitnow.fr/jobs/companies/alma/software-frontend-engineer-payment-lifecycle-paris-or-full-remote-france-116480",
+      "posted_at": "2027-01-01T03:40:16+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Full Time"
+        ]
+      },
+      "fetched_at": "2027-01-01T16:28:56.037440+00:00"
+    },
+    {
+      "external_id": "remote-strategic-customer-success-partner-coach-france-275247",
+      "source": "arbeitnow",
+      "title": "Strategic Customer Success Partner Coach - France",
+      "company": "360Learning",
+      "location": "Paris, Remote",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Introduction to the Team & Role As a Client Success Partner Coach (or CSP Coach), you will own the most critical customers in France and support, mentor and guide the CSPs that manage them. The Client Success Partners are guiding the learning and development strategies of our customers through the 360Learning platform. They develop a strong relationship with each client and make sure our customers are satisfied, our contracts are renewed and our customers expand. As a Coach, your role is fundamental for the team: you are responsible for the development of every team member and the achievement of renewal and expansion of clients, for the largest accounts in the French market. Within 1 month, you will: Have started the new coach onboarding program Have defined your routine with each team member Pass the product pitch, competitor analysis and case study onboarding Establish yourself as the point of escalation on your team’s accounts Have familiarized yourself with the product, industry, and the internal tools designed for customer management at 360 Within 3 months, you will: Define a reliable forecast Define initiatives to fill any identified gaps in your team and with customers Report on risk, detailed product needs, retention, expansion and customer performance metrics as well as support on customer warning meetings Deliver the first quarterly performance review for your direct reports Have defined the OKRs for the next quarter Have defined a routine for working with the AMs / the product / the alliances / CS Ops Be autonomous on the account reviews Within 6 months you will: Make sure your team's CSPs will reach their targets Talk regularly with Decision Makers / HRs or L&D Directors Identify expansion with the AE on your team’s book of business Lead customer experience meetings to showcase how your customers are leveraging collaborative learning Identify and nurture customer advocates to produce influenced sales Have defined a vision/roadmap for your book of busines",
+      "skills": [
+        "Customer Success"
+      ],
+      "url": "https://www.arbeitnow.fr/jobs/companies/360learning/remote-strategic-customer-success-partner-coach-france-275247",
+      "posted_at": "2027-01-01T06:07:29+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Full Time"
+        ]
+      },
+      "fetched_at": "2027-01-01T16:28:56.035927+00:00"
+    },
+    {
+      "external_id": "growth-strategy-ad-monetization-manager-paris-410779",
+      "source": "arbeitnow",
+      "title": "Growth Strategy & Ad Monetization Manager",
+      "company": "Voodoo",
+      "location": "Paris",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "About Voodoo Founded in 2013, Voodoo is a tech company that creates mobile games and apps with a mission to entertain the world. Gathering 800 employees, 7 billion downloads, and over 200 million active users, Voodoo is the #3 mobile publisher worldwide in terms of downloads after Google and Meta. Our portfolio includes chart-topping games like Mob Control and Block Jam, alongside popular apps such as BeReal and Wizz. Team Our Growth team is a transversal entity aiming to maximize and deliver the potential of any mobile product. It combines user acquisition, creative content production, monetization, and the tech capabilities required to turn applications into global hits. With over 150 experts, we operate at the forefront of mobile marketing and ad tech across various types of games and consumer apps. Role We are looking for a Growth Strategy & Monetization Manager to join the Ad Monetization team. You will work directly on revenue-critical topics, combining strategic thinking, data-driven analysis, and operational execution to improve performance across millions of daily users. This role is ideal for someone with a consulting or analytical background who wants to move from advising to owning a € multi-hundred-million revenue engine. Drive revenue Performance Own ad monetization performance across a portfolio of games and apps Analyze revenue drivers such as ARPDAU, fill rate, eCPM, LTV, and ad engagement Identify structural improvement levers across waterfall configuration, in-app bidding, pricing strategy, and demand diversification Translate analysis into concrete action plans with measurable revenue impact Optimize the ad tech stack Work closely with engineering to improve mediation setup, experimentation frameworks, and auction dynamics Structure and lead A/B tests to maximize yield and long-term LTV Evaluate and integrate new ad networks, bidding partners, and ad monetization formats Anticipate ecosystem shifts in privacy, platform policies, and auction mecha",
+      "skills": [
+        "Growth"
+      ],
+      "url": "https://www.arbeitnow.fr/jobs/companies/voodoo/growth-strategy-ad-monetization-manager-paris-410779",
+      "posted_at": "2027-01-01T06:40:10+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Full Time"
+        ]
+      },
+      "fetched_at": "2027-01-01T16:28:56.034174+00:00"
+    },
+    {
+      "external_id": "talent-people-ops-paris-298155",
+      "source": "arbeitnow",
+      "title": "Talent & People Ops",
+      "company": "Parallel",
+      "location": "Paris",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "At Parallel, we build AI agents that run hospitals' hardest workflows We build a platform of AI agents that take on the complex, repetitive workflows clogging hospitals, so doctors and staff can get back to patients. Our agents work directly on the systems hospitals already run, without heavy integration projects. That's our edge, and it's a hard technical problem. Our first agent automates medical coding. We're in hypergrowth : seed and a $20M Series A led by Index Ventures closed in under a year, 800+ customers, a team of 40+ and an international expansion underway. And it's still day one! The architecture, the agent platform and the engineering culture are yours to shape. The role Context Every year, hospitals lose millions because of administrative tasks that are miscoded or mishandled. Parallel builds AI agents that automate this work, starting with medical coding. More than 800 hospitals already trust us, and we are growing from 40 to 120 people by the end of 2027, across Paris, Munich and New York. Hiring the right people, fast, is our number one priority. And every new hire needs to start in the right conditions: contract ready, equipment set up, access granted. We are looking for the person who will take ownership of both, alongside Léa, Talent Lead. Missions You spend about 60% of your time on recruiting and 40% on People operations. Recruiting End-to-end processes : you run part of our open roles, from sourcing to offer, with hiring managers from the Ops, Sales, Tech and Medical teams. Screening : you hold the first conversations with candidates and give hiring managers clear, reasoned feedback. Candidate experience : you schedule interviews, track every candidate in Ashby and make sure no one is left waiting for an answer. Inbound applications : you handle inbound and the relationship with Welcome to the Jungle. People operations Arrivals and departures : you handle the admin, from contracts to the personnel register, and you prepare each arrival as soon",
+      "skills": [
+        "G&A"
+      ],
+      "url": "https://www.arbeitnow.fr/jobs/companies/parallel/talent-people-ops-paris-298155",
+      "posted_at": "2027-01-01T06:40:11+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Full Time"
+        ]
+      },
+      "fetched_at": "2027-01-01T16:28:56.032430+00:00"
+    },
+    {
+      "external_id": "sales-administraion-manager-adv-senior-paris-460989",
+      "source": "arbeitnow",
+      "title": "Sales Administraion Manager / ADV Sénior",
+      "company": "Lifen",
+      "location": "Paris",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Chez Lifen, nous pensons que les données médicales ont le potentiel de transformer le système de santé. Mais seulement si elles sont accessibles. Plus de données accessibles → moins de charge administrative, une meilleure coordination des soins et des découvertes scientifiques plus rapides. Depuis 2015, notre mission est de libérer ce potentiel. Nos solutions basées sur l'IA permettent aux professionnels de santé de partager les informations médicales sans effort et aux chercheurs d'accélérer les découvertes cliniques : avec un impact sur des millions de patients en France chaque jour. Alors que nous nous préparons à nous développer en Europe, 2 choses déterminent notre succès : nos équipes et notre mission. Aujourd'hui, plus de 150 personnes travaillent depuis nos bureaux et à distance pour libérer le potentiel des données de santé. Nous avons connecté 800 hôpitaux et 150 000 professionnels de santé, et nous ne faisons que commencer. Nous recherchons des personnes qui embrassent la complexité, veulent résoudre des problèmes difficiles et sont prêtes à construire le futur de la collaboration en santé. ⚡ Notre équipe Finance L’équipe Finance contribue directement au pilotage et à la croissance de Lifen. Elle fournit une information fiable pour éclairer les décisions et veille au bon déroulement des opérations financières, de la contractualisation au suivi des encaissements. Nous recherchons aujourd’hui un·e Sales Administraion Manager / ADV Sénior pour structurer et piloter les activités ADV. La contractualisation avec des établissements publics de santé implique de gérer des processus complexes, des cycles de décision longs, de nombreux interlocuteurs et des exigences élevées en matière de fiabilité et de suivi. Tu seras responsable de garantir la bonne exécution des processus ADV, depuis la signature des contrats jusqu’à la facturation et au suivi des encaissements. Tu travailleras avec les équipes Business, Revops et Finance. Tu veilleras à la qualité des données,",
+      "skills": [
+        "Finance & Legal"
+      ],
+      "url": "https://www.arbeitnow.fr/jobs/companies/lifen/sales-administraion-manager-adv-senior-paris-460989",
+      "posted_at": "2027-01-01T06:40:13+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Full Time"
+        ]
+      },
+      "fetched_at": "2027-01-01T16:28:56.030752+00:00"
+    },
+    {
+      "external_id": "spa-praticien-estheticien-saison-hiver-2026-2027-h-f-val-cenis-206995",
+      "source": "arbeitnow",
+      "title": "SPA Praticien / Esthéticien - Saison Hiver 2026/2027 H/F",
+      "company": "Groupe TPI",
+      "location": "Val-Cenis",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "#Entreprise Entreprise familiale, le groupe Les Balcons construit et exploite des Résidences de Tourisme, Hôtels et Spas en Savoie depuis 1993. Dans une démarche continue d'innovation le Groupe conçoit des hébergements et des services répondant aux attentes et aux envies d'aujourd'hui et toujours dans le respect du territoire savoyard. Les Balcons, ce sont aujourd'hui 8 résidences de tourisme, 1 hôtel et 4 spas dans 4 stations des Alpes, 65 collaborateurs permanents et jusqu'à 250 salariés en saison hivernale. (les-balcons.com) Située au cœur de la station à Lanslevillard, au plus près de la nature la Résidence 5* LES BALCONS PLATINIUM VAL CENIS composée de 25 appartements offre un cadre idéal alliant détente et plaisirs de la montagne. #Poste La résidence 5* LES BALCONS PLATINIUM VAL CENIS est à la recherche un(e) SPA Praticien(ne) / Esthéticien(ne) pour la saison hivernale 2026/2027. Sous la supervision de la Directrice d'établissement et de la SPA Manager, vous serez en charge de fournir des soins de grande qualité à nos clients, en veillant à leur bien-être et à leur satisfaction. Vos missions : Accueillir chaleureusement les clients et les conseiller jusqu'à leur prise en charge, Pratiquer les soins du visage, du corps, les massages, les soins esthétiques selon les protocoles fixés par la marque THALGO, Assurer le suivi des rendez-vous en fonction des impératifs de nos clients, leur présenter les produits et services appropriés à leurs besoins, Etre proactif(ve) quant aux ventes additionnelles de produits de la gamme THALGO et de prestations complémentaires, Procéder à la facturation et l'encaissement, participer aux inventaires mensuels, Assurer la propreté et l'hygiène de l'espace de soins et des équipements, Apporter son aider à l'accueil et à l’entretien de l'espace bien-être, Avantages - infos du poste : Poste logé sur place Prime de logement si vous vous logez par vos propres moyens Possibilité d’accéder à la salle de sport et au SPA sur vos jours de cong",
+      "skills": [
+        "Beauty",
+        "Wellness"
+      ],
+      "url": "https://www.arbeitnow.fr/jobs/companies/groupe-tpi/spa-praticien-estheticien-saison-hiver-2026-2027-h-f-val-cenis-206995",
+      "posted_at": "2027-01-01T12:00:56+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Cdd (contrat à durée déterminée)",
+          "contract",
+          "débutant"
+        ]
+      },
+      "fetched_at": "2027-01-01T16:28:56.029047+00:00"
+    },
+    {
+      "external_id": "business-development-manager-data-center-and-ai-infrastructure-paris-227307",
+      "source": "arbeitnow",
+      "title": "Business Development Manager – Data Center and AI Infrastructure",
+      "company": "Ant-Tech",
+      "location": "Paris",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Location: Paris, France Work Arrangement: Hybrid Employment Type: Full-time (CDI) Compensation: €84,000+ base salary + performance bonus (1–3 months' salary) Experience: 5–8+ years Language: Professional French and fluent English About the Role A global provider of advanced computing infrastructure is looking for an experienced Business Development Manager to accelerate its growth in the French market. The company operates across 24 European countries, working with more than 700 partners and 1,300 customers. Its portfolio includes enterprise rack servers, AI/GPU servers, liquid-cooled computing solutions, and HPC/HCI infrastructure. Based in Paris, you will be responsible for acquiring new enterprise customers, developing strategic partnerships, and building a strong sales pipeline across France. Key Responsibilities Identify, develop, and win new enterprise customers across France, including public sector, research/HPC, cloud, and hosting providers. Build and strengthen relationships with French system integrators and resellers to drive partner-led sales. Manage the full sales cycle, from prospecting and qualification to proposals, negotiations, and closing. Position the company's solutions competitively against established infrastructure providers. Collaborate with pre-sales teams and headquarters on technical solutions, pricing, and commercial tenders. Develop and manage sales pipelines, forecasts, and opportunities through CRM. Represent the company at industry events and partner meetings across France. Requirements 5–8+ years of experience in B2B sales or business development within the server, IT infrastructure, or data center industry. Experience working with enterprise technology solutions or vendors in the server and infrastructure ecosystem. Proven hunter mentality, with a strong track record of acquiring new customers and winning new business. Established network of enterprise customers and system integrators in France. Good understanding of server and da",
+      "skills": [
+        "Business Development"
+      ],
+      "url": "https://www.arbeitnow.fr/jobs/companies/ant-tech/business-development-manager-data-center-and-ai-infrastructure-paris-227307",
+      "posted_at": "2027-01-01T13:30:47+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Permanent contract (cdi - contrat à durée indéterminée)",
+          "manager"
+        ]
+      },
+      "fetched_at": "2027-01-01T16:28:56.026265+00:00"
+    },
+    {
+      "external_id": "senior-software-engineer-exchange-london-172467",
+      "source": "arbeitnow",
+      "title": "Senior Software Engineer - Exchange",
+      "company": "Fanaticsfbg",
+      "location": "London",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "About Us Fanatics is a leading global sports platform redefining how fans connect with the teams, players and moments they love. Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting &amp; Gaming, Fanatics Events, Fanatics Advertising, Fanatics Markets and Fanatics Studios — maximize the presence and reach for hundreds of partners globally and create a one-stop experience that allows fans to buy, bet, collect, and earn, while engaging with sports in deeper, more immersive ways. This includes licensed fan gear and lifestyle products, sportsbook and iGaming, physical and digital trading cards, live events, premium sports entertainment content, credit card offerings and more. Together, they form a powerful, integrated ecosystem — connected by the Fanatics ONE loyalty program and FanCash, the currency of sport — delivering personalized experiences to over 100 million fans worldwide. Fanatics holds partnerships with over 900 sports properties, from professional leagues and players’ associations to teams, colleges and retail partners; over 7,000 athletes and celebrities; and over 2,000 retail locations, including all Lids stores. Backed by a team of more than 22,000 employees, Fanatics is committed to relentlessly enhancing the fan experience. &nbsp; About Fanatics Markets: Fanatics Markets is the real-money prediction and trading app where you can invest in moments you care about. Built on a secure platform, we let users predict real-world outcomes and trade on events they actually follow - from sports and entertainment to political elections and beyond. Our mission is to redefine how fans engage with the moments and markets that matter most. We're looking for the right people to help us build the future of prediction markets. Overview: Fanatics recently acquired a CFTC-registered Designated Contract Market and Derivatives Clearing Organisation, giving Fanatics Markets its own fully regulated exchange and clearinghouse infrastructure. We are now bui",
+      "skills": [
+        "Gaming - Markets (FMX)"
+      ],
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/fanaticsfbg/senior-software-engineer-exchange-london-172467",
+      "posted_at": "2027-01-01T06:55:21+00:00",
+      "raw_metadata": {
+        "job_types": []
+      },
+      "fetched_at": "2027-01-01T16:28:56.023413+00:00"
+    },
+    {
+      "external_id": "senior-national-account-manager-london-345767",
+      "source": "arbeitnow",
+      "title": "Senior National Account Manager",
+      "company": "Deliveroo ",
+      "location": "London, England, United Kingdom",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Our Global Structure Deliveroo is now part of DoorDash, bringing together teams with even greater reach, scale, and ambition. Depending on your role, you may collaborate with teammates, systems, and leaders across DoorDash and Wolt. Together, we're unlocking new possibilities as one global team. Join us in our mission to transform the way people shop and eat, where impact, innovation, and growth drives everything we do. Our Commercial team sits at the centre of Deliveroo's marketplace—shaping how we serve restaurants, grocers, and new verticals worldwide. From negotiating key partnerships to unlocking new revenue streams and crafting data-led growth strategies, we take on big challenges that move the business forward. If you thrive in fast-paced, commercial environments and want to influence the future of a global brand—this is the team for you. We're looking for a Senior National Account Manager to join our UKI team. In this role, you'll manage the daily relationship with a portfolio of our largest restaurant partners, using data-driven insights to grow their sales and help them achieve operational excellence. Get to know our Commercial team — what drives us, how we work, and what you can expect. What You'll Be Doing You'll be joining the National Accounts team. Working with partners of this scale means you will often tackle challenges that Deliveroo is facing for the first time, directly shaping the future of how we collaborate with the world's largest food brands. Here's what your day-to-day might look like: Strategic Relationship Management: Act as the primary consultant for a portfolio of major restaurant partners, managing weekly operational meetings and high-level performance reviews. Data-Driven Insight: Monitor and analyse partner-specific goals, creating compelling narratives from complex data to show partners where and how they can improve. Consultative Growth: Increase revenue and health metrics by advising partners on best practices for selection, prici",
+      "skills": [],
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/deliveroo/senior-national-account-manager-london-345767",
+      "posted_at": "2027-01-01T08:45:23+00:00",
+      "raw_metadata": {
+        "job_types": []
+      },
+      "fetched_at": "2027-01-01T16:28:56.020559+00:00"
+    },
+    {
+      "external_id": "fraud-risk-payment-analyst-united-kingdom-86540",
+      "source": "arbeitnow",
+      "title": "Fraud, Risk & Payment Analyst",
+      "company": "Midnite",
+      "location": "United Kingdom",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "🚀 Why Midnite? Midnite is a next-generation sports betting and gaming platform built for a new wave of players. We combine sharp product thinking, bold brand, and fast execution to create experiences that feel modern, intuitive, and built for how people actually play today. Over 400,000 players have already made the move, and we’re only just getting started. We’re a high-performance team operating at pace. High ownership. Constant iteration. No hiding behind processes. We move quickly, test relentlessly, and turn ambitious ideas into real impact. If you’re driven, creative, and thrive in fast-moving environments where you can shape meaningful outcomes - keep reading. Built Different. 👀 The Role Title: Fraud, Risk and Payments Analyst Team: Compliance Location: Remote, UK-based Contract: 6 months, full-time, Monday to Friday Salary: £30,000 to £35,000 per year We’re setting up a dedicated Fraud, Risk and Payments team at Midnite, and we’re looking for an analyst to join at the start. You’ll take on hands-on fraud work that currently sits across other parts of Compliance: investigating accounts, reviewing held withdrawals, handling chargebacks and answering payment queries from around the business. We’d love someone who can start right away and pick things up fast. You’ll make decisions on your own cases, know when to escalate, and help protect Midnite while keeping things smooth for genuine customers. You will: Investigate customer accounts for signs of fraud, including account takeover, payment and card fraud, and bonus abuse. Review withdrawal requests for any fraud concerns, and action or escalate appropriately. Manage chargeback cases, from gathering evidence through to recording the outcome. Answer payment and fraud queries from teams across the business. Use customer, payment and account data to spot unusual patterns and make risk-based decisions. Escalate complex or high-risk cases with a clear summary of what you found and what you recommend. Work with Anti-F",
+      "skills": [
+        "Compliance"
+      ],
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/midnite/fraud-risk-payment-analyst-united-kingdom-86540",
+      "posted_at": "2027-01-01T09:40:09+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Contract"
+        ]
+      },
+      "fetched_at": "2027-01-01T16:28:56.017721+00:00"
+    },
+    {
+      "external_id": "commercial-director-mobile-gaming-london-91071",
+      "source": "arbeitnow",
+      "title": "Commercial Director, Mobile Gaming",
+      "company": "Quantum",
+      "location": "London",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Our Company At Quantum, we connect brands with the right people at the right moment, wherever the decision happens. We do it by understanding intent better than anyone else and building audiences that come back to us direct. Our growth is driven by data-driven affiliate marketing built for performance from day one. Every campaign is measurable, optimised in real time and designed to scale. With in-house tech, full-stack analytics and a compliance-first mindset, we give our partners an edge in regulated and high-growth sectors. We’ve helped ambitious brands grow faster, smarter and globally. The Role Our Commercial team is growing! We’re looking for a Commercial Director, Mobile Gaming to join our team in London (hybrid, Tuesday to Thursday in the office). In this role you will own the mobile gaming P&L across our rewards business, growing our partner base, advertiser spend and profitability. This is a hands-on leadership role covering both strategy and delivery, in an area where the playbook is still developing. Key Responsibilities Grow the mobile gaming partner base Develop and execute a partner acquisition strategy targeting mobile gaming studios, publishers and relevant intermediaries Use existing relationships and build new ones to accelerate access to decision-makers and advertiser budgets Own the commercial process from prospecting and pitching through negotiation, contracting and launch Secure direct advertiser relationships alongside selected offerwall and network partnerships Build a diverse partner portfolio, reducing dependence on individual advertisers, games or intermediaries Own and grow the mobile gaming P&L Own revenue, contribution and profitability targets, supported by clear forecasts and growth plans Work with Finance to establish accurate reporting across advertiser revenue, user rewards, acquisition costs, reversals and other attributable costs Manage commercial terms, pricing and partner mix to improve margins and sustainable growth Work with",
+      "skills": [
+        "Marketing"
+      ],
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/quantum/commercial-director-mobile-gaming-london-91071",
+      "posted_at": "2027-01-01T09:40:11+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Full Time"
+        ]
+      },
+      "fetched_at": "2027-01-01T16:28:56.014917+00:00"
+    },
+    {
+      "external_id": "go-to-market-consultant-london-243733",
+      "source": "arbeitnow",
+      "title": "Go-To-Market Consultant",
+      "company": "Hrtechx",
+      "location": "London",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Growth at HRtechX Are you looking to work in an exceptional entrepreneurial team with ambitious, motivated and extremely driven people? And do you want real ownership from your first week? If so, now is the time to apply for the Growth role at Private Equity Insights. The mission: build the world's largest network for private equity investors. You will work in sprints and get fast execution under your skin. AI has completely changed the game: You will learn to deploy it to outperform a marketing team of 20+ people, while also learning the fundamentals of copywriting that makes elite investors act, get it to the right investor at a meaningful frequency and deploy what works across every marketing channel. If you want an ambitious mission, real ownership and the fastest learning curve of your career: apply. Why HRtechX HRtechX is a world leading HRtech community, connecting industry executives, entrepreneurs and professionals. We are a start-up on a growth journey who help leaders evolve and create stronger businesses through people and technology. We aim to address the challenges and opportunities for HR and HR Tech. We bring together the most influential executives, investors, and entrepreneurs to share their insights on how technology will shape the future of HR, as well as forge long lasting partnerships and client relationships. HRtechX is part of United Media ( https://www.united-media.com/ ) which focuses on building large scale industry media and conferences products in sectors such as insurance, HR, private equity, retail, etc. What we offer you Master the highest bar in the world. Our audience is the world's most demanding investors. They ignore anything average. If your work can make them act, you can make anyone act. Unlimited growth potential. You will get responsibility before you feel ready. That is how you grow fast. We strongly believe in and have a track record of promoting internally. You can expect coaching and development from leaders, peers and e",
+      "skills": [
+        "Marketing"
+      ],
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/hrtechx/go-to-market-consultant-london-243733",
+      "posted_at": "2027-01-01T09:55:13+00:00",
+      "raw_metadata": {
+        "job_types": []
+      },
+      "fetched_at": "2027-01-01T16:28:56.012141+00:00"
+    },
+    {
+      "external_id": "senior-conference-events-manager-live-events-new-opening-london-375582",
+      "source": "arbeitnow",
+      "title": "Senior Conference & Events Manager- Live Events, New Opening!",
+      "company": "Convene",
+      "location": "London",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Senior Conference &amp; Events Manager | Convene Rathbone - London, UK Located in the heart of London’s iconic West End, Convene Rathbone is set to open in Spring 2027 as one of the city’s most anticipated new Meetings &amp; Events destinations. The 54,000-square-foot venue at One Rathbone Square will combine Convene’s signature hospitality with industry-leading production capabilities to create a new standard for experiential events. Purpose-built for immersive experiences, the venue will support everything from high-profile conferences and brand showcases to luxury receptions and bespoke gatherings, bringing together advanced production technology with exceptional event delivery and meaningful human connection. As a member of our opening team, you will play a key role in shaping the culture, guest experience, and long-term success of one of London’s most exciting new event venues! We are looking for the master of the \"big picture\" who also happens to have the eye for detail. As our Senior Conference &amp; Events Manager&nbsp; you'll be the go to for all things operations and events. This isn't just about ticking boxes; it’s about leading the charge in creating seamless, \"wow\" moments for our clients and their guests while keeping the engine room running like a well-oiled machine. From the high-stakes energy of live corporate events to the behind-the-scenes magic of maintenance, you’ll be the go-to leader making sure every square inch of our space shines. If you’re a pro at juggling logistics, inspiring a diverse team, and turning \"good\" feedback into \"where do i sign for next year\" status, we want to meet you! What You’ll Do: Day to day operations: Overall responsibility for the Events Operations Responsible for the Events operations team and Conference Services Team in all aspects of the operation Manage the external cleaning contract with monthly review and consistent monitoring Manage and drive forward the yearly, monthly and unplanned maintenance requirements ",
+      "skills": [
+        "Hospitality Operations"
+      ],
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/convene/senior-conference-events-manager-live-events-new-opening-london-375582",
+      "posted_at": "2027-01-01T09:55:15+00:00",
+      "raw_metadata": {
+        "job_types": []
+      },
+      "fetched_at": "2027-01-01T16:28:56.009234+00:00"
+    },
+    {
+      "external_id": "warehouse-associate-pt-brighton-159332",
+      "source": "arbeitnow",
+      "title": "Warehouse Associate (PT)",
+      "company": "Deliveroo",
+      "location": "Brighton - St Josephs Business Park (Hop)",
+      "is_remote": false,
+      "engagement_type": "part-time-contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Warehouse Associate Location: Brighton - St Joseph's Business Park (BN3) Working pattern: Onsite | Part-time | Shift-based (15 hours per week) Pay: £13.25 per hour Join us in our mission to transform the way people shop and eat, where impact, innovation, and growth drives everything we do. Our Site Operations team powers the physical side of our marketplace through HOP (our rapid grocery delivery service) and Editions (our network of delivery-only kitchens). From launching new sites to ensuring operational excellence across markets, we combine retail and hospitality expertise with operational rigour. If you thrive in hands-on environments and want to help redefine how food and groceries reach customers—come join us on the ground. We’re looking for a Warehouse Associate to join our Brighton team. Our Warehouse Associates are the beating heart of our day-to-day site operations. You’ll work closely with your management team to ensure our loyal customers get what they want when they need it, ensuring the smooth running of our Hop sites. Get to know our Site Operations team — what drives us, how we work, and what you can expect. What You’ll Be Doing Here’s what your day-to-day might look like: Execute precise order fulfillment by picking customer essentials quickly and accurately to meet delivery deadlines. Maintain product integrity by ensuring all goods received and dispatched meet our high standards for freshness and quality. Facilitate seamless logistics through clear communication with riders to ensure prompt order handovers. Drive inventory excellence by supporting the intake of daily stock deliveries and assisting with ongoing inventory management. Champion site safety and standards by maintaining a clean, organized warehouse environment for the whole team. What You’ll Need to Thrive Our ideal candidate will bring strong expertise in some of these areas and curiosity to grow in others: Adaptability in fast-paced environments , with the ability to remain focused un",
+      "skills": [
+        "All Cost Centers"
+      ],
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/deliveroo/warehouse-associate-pt-brighton-159332",
+      "posted_at": "2027-01-01T12:40:11+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Full Time"
+        ]
+      },
+      "fetched_at": "2027-01-01T16:28:56.006280+00:00"
+    },
+    {
+      "external_id": "https://weworkremotely.com/remote-jobs/resolv-global-customer-care-representative",
+      "source": "weworkremotely",
+      "title": "Customer Care Representative",
+      "company": "Resolv.Global",
+      "location": "North America Only",
+      "is_remote": true,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Headquarters: Querétaro, Querétaro, Mexico URL: https://resolv.global ﻿We are seeking customer-focused and dependable Customer Care Representatives to join our growing remote team. In this role, you will support customers across phone, email, webchat, and social channels , helping resolve inquiries related to orders, billing, product information, returns, and general account support. We’re looking for strong communicators who can deliver professional, empathetic service while thriving in a fast-paced remote environment. If you enjoy helping people, solving problems, and creating positive customer experiences, we’d love to hear from you. Key Responsibilities Provide excellent customer service through phone, email, chat, and social channels. Assist customers with order inquiries, returns, billing questions, and product information. Accurately enter customer and order information into internal systems. Resolve customer concerns professionally and escalate issues when necessary. Maintain records of customer interactions and actions taken. Identify opportunities to improve customer satisfaction and support sales initiatives. Collaborate with team members and supervisors to ensure smooth operations. ﻿Qualifications Strong English verbal and written communication skills Customer service or call center experience preferred Ability to multitask in a fast-paced environment Basic computer proficiency and ability to navigate multiple systems Typing speed of 30+ WPM preferred Flexible and team-oriented attitude ﻿Work Environment Fully remote position Must be comfortable working with your camera on during the entire shift Must be comfortable working weekends and flexible schedules as needed Independent contractor agreement Weekly payments in USD $5.50 USD per hour ﻿Equipment We will provide a laptop; however, to be considered for this role, you must have an additional monitor, a USB headset, and a stable, wired (Ethernet) internet connection. ﻿ ﻿Hiring Process To ensure fairness ",
+      "skills": [
+        "Customer Support"
+      ],
+      "url": "https://weworkremotely.com/remote-jobs/resolv-global-customer-care-representative?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "posted_at": "Fri, 01 Jan 2027 01:15:03 +0000",
+      "raw_metadata": {
+        "type": "Contract",
+        "category": "Customer Support"
+      },
+      "fetched_at": "2027-01-01T16:28:56.004683+00:00"
+    },
+    {
+      "external_id": "senior-forward-deployed-engineer-london-367187",
+      "source": "arbeitnow",
+      "title": "Senior Forward Deployed Engineer",
+      "company": "Stratos",
+      "location": "London",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "About us STRATOS builds the commercial digital twin that large industrial companies run on. We work with global B2B companies to synchronize strategy and execution and ensure commercial success is driven by potential, not gut feel or old data. STRATOS is a category-defining, rapidly growing startup, profitable and majority founder-owned with our Series A still ahead of us, funded by high-profile investors (e.g., Accel) and trusted by 15 global industrial leaders and Fortune 500 customers. Our software integrates complex datasets into a unified solution, combining deep data integration, best-in-class workflows, and cutting-edge generative AI. The role Lead the deployments that decide how some of the world's biggest industrial companies grow. As a Senior FDE, you own the technical side of a client relationship, set the architecture, ship to production and grow the engineers around you, with founders who stay close to the work. What you'll do Lead deployments end to end for one or more clients, from scoping with their leadership to running production systems Own the architecture for data pipelines, ontologies and AI workflows on Palantir Foundry and AIP Be the technical lead in the room at client senior level: you're the engineer they trust to tell them what's possible and what to build first Grow the FDEs around you through code review, pairing and setting the bar for quality and speed Shape the roadmap with Product and our founders, turning patterns you see across clients into reusable product You might be a fit if you Have 4+ years in data engineering, software engineering or forward-deployed roles, with production systems you're proud of Write expert Python, PySpark and SQL, and design data models that hold up at scale Have led client-facing technical work and can explain trade-offs to executives Make good decisions quickly with imperfect information, and back them Want a big say in how a profitable, fast-growing company builds its engineering team Nice to have Pal",
+      "skills": [
+        "Engineering (FDE)"
+      ],
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/stratos/senior-forward-deployed-engineer-london-367187",
+      "posted_at": "2027-01-01T12:40:13+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Full Time"
+        ]
+      },
+      "fetched_at": "2027-01-01T16:28:56.003009+00:00"
+    },
+    {
+      "external_id": "software-engineering-data-and-ai-engineering-it-management-consultant-2026-27-graduate-hamburg-304537",
+      "source": "arbeitnow",
+      "title": "Software Engineering /Data and AI Engineering/ IT-Management Consultant (2026/27 Graduate) (m/f/d)",
+      "company": "Netlight",
+      "location": "Hamburg",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "About us Netlight is an international digital consulting firm, helping leading companies to succeed in the digital landscape, from advice to implementation. Our service contains the collective intelligence of more than 2000 consultants offering a comprehensive range of digital services, from strategy to technology. Co-creating the future today, since 1999. Netlight has been awarded several times for profitable growth and management, as a top employer, and for our engagement in Diversity, Equity, and Inclusion. Located in Stockholm, Gothenburg, Oslo, Helsinki, Copenhagen, Munich, Hamburg, Berlin, Frankfurt, Zurich, Cologne, Amsterdam, Madrid, Toronto and London. What does it mean to be a consultant at Netlight? Join the Netlight Hamburg team as a consultant and be a part of shaping the software products and technical solutions of today and tomorrow alongside your colleagues and clients. Our focus is not just on the digital product, but also on the team and the business. You'll have the ownership to carve your own career path, choosing from a range of clients and roles based on your personal experience, strengths, interests, and market demand. Our projects encompass a wide technical spectrum, including Fullstack Development, Backend, Data Engineering, Cloud Solutions, Architecture, Web Development, DevOps, and more. Instead of predefined roles, we tailor positions to fit individuals. At Netlight, you define your career path, clients you engage with, your role (based on your strengths, interests, and experience), and your connections with mentors, coaches, EDGE networks, and social circles. The possibilities are endless. Come build the future with us at Netlight. Who you are Soon-to-be/recent Graduate (2026/2027) with a relevant Master’s Degree in Computer Science, IT, Business Informatics or similar (or Bachelor's + ≥2yrs of full-time experience) Full business-level fluency in English Some hands-on industry experience through internships, working student roles or full",
+      "skills": [
+        "Hamburg"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/netlight/software-engineering-data-and-ai-engineering-it-management-consultant-2026-27-graduate-hamburg-304537",
+      "posted_at": "2027-01-01T00:09:28+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Full time"
+        ]
+      },
+      "fetched_at": "2027-01-01T16:28:55.925550+00:00"
+    },
+    {
+      "external_id": "working-student-business-development-pre-sales-support-hamburg-364010",
+      "source": "arbeitnow",
+      "title": "Working Student Business Development / Pre-Sales Support (m/f/d)",
+      "company": "Netlight",
+      "location": "Hamburg",
+      "is_remote": false,
+      "engagement_type": "part-time-contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "About Netlight Netlight delivers premium IT consulting services across industries, standing out for our product- and technology-independent expertise. Our network of over 2000 role-models empowers aspiring digital leaders to excel in business-critical IT projects. Recognized as a top employer and for our commitment to diversity, equity, and inclusion, we continue to expand across Europe, with more than 10 international offices. Role overview We are looking for motivated, curious and creative working students to support our Hyperscaler Partnerships (AWS, GCP, Microsoft) in a Business Development / Technical Pre-Sales capacity. This role offers a unique opportunity to gain hands-on experience working with our sales and technical teams, contributing to pre-sales activities, developing sales enablement materials, and assisting in proposal development to drive our commercial success ✨ Key responsibilities Collaborate with sales and technical teams to support pre-sales activities. Support the organization of Netlight Internal Partnerships initiatives, from writing guides and administrating partner portal to helping organize internal workshops, retrospectives and creating necessary operational structures. Support development of some of our sales support tools and integrations. Partner with our sales and technical teams to develop and customize technical presentations and sales enablement materials. Conduct market research and competitor analysis to inform sales strategies to identify trends and opportunities for our Hyperscaler Partnerships. Gather and analyze client feedback to enhance our service offerings. Develop Marketing strategies for new business offerings for our Hyperscaler Partnerships. Support in organizing events together with partners Develop funding and business offerings in conjunctions with consultants Qualifications Currently enrolled in a Bachelor's or Master's program, ideally in Engineering, Business with a technical focus, or a related field. Exceptio",
+      "skills": [
+        "Working Students"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/netlight/working-student-business-development-pre-sales-support-hamburg-364010",
+      "posted_at": "2027-01-01T00:09:28+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Working Student (Part Time)"
+        ]
+      },
+      "fetched_at": "2027-01-01T16:28:55.921635+00:00"
+    },
+    {
+      "external_id": "174174",
+      "source": "jobicy",
+      "title": "Head of Procurement",
+      "company": "LaunchDarkly",
+      "location": "USA",
+      "is_remote": true,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": "USD",
+      "description": "About the Job: LaunchDarkly is looking for a Head of Procurement to join our Accounting team. As the owner of the Procurement function, you will design and drive the end-to-end procure-to-pay (“P2P”) process, partner closely with Accounting, FP&A, Legal and cross-functional stakeholders (e.g. Engineering, Product, Go-to-Market, Ops) and ensure the vendor ecosystem supports our strategic and operational goals while optimizing cost, minimizing risk, and adding value. This role is ideal for a hands-on procurement leader who is analytical, collaborative, and comfortable with ambiguity and change. You bring a growth mindset and know how to build structure in a fast-growing SaaS environment. You’ll operate with significant autonomy, exercise wide latitude in how work gets done, and act as a thought partner to senior leaders across the organization. Responsibilities: Develop and implement a robust procurement framework, including current-state mapping, target-state design, policies, governance, and controls for vendor intake, approval, contracting, renewal and off-boarding. Own the vendor lifecycle from selection through contracting, performance tracking, renewal, and risk assessment. Negotiate major vendor agreements and optimize commercial terms, such as pricing, usage, escalation, exit rights, and SLAs. Identify cost savings, vendor consolidation, alternate sourcing, and service delivery improvements. Partner with Engineering, Product, Go-to-Market, and Operations on their vendor needs, and with Finance and Legal on contract terms, risk, amortization, and vendor obligations. Implement and execute procurement tooling, including P2P workflows, vendor management, and contract management systems, and drive process adherence. Define and track key procurement metrics such as vendor count, spend by category and team, savings achieved, contract terms, renewal rate, and vendor risk, and report on key metrics to the Finance leadership and Executive team. Support the annual budget",
+      "skills": [
+        "Product & Operations"
+      ],
+      "url": "https://jobicy.com/jobs/174174-head-of-procurement",
+      "posted_at": "2027-01-01T08:22:07+00:00",
+      "raw_metadata": {
+        "jobType": [
+          "Full-Time"
+        ],
+        "jobLevel": "Director"
+      },
+      "fetched_at": "2027-01-01T16:28:55.917577+00:00"
+    },
+    {
+      "external_id": "remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-274944",
+      "source": "arbeitnow",
+      "title": "Cloud DevSecOps Engineer – Software Supply Chain Security (m/w/d)",
+      "company": "virtual7 GmbH",
+      "location": "Homeoffice",
+      "is_remote": true,
+      "engagement_type": "freelance",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktuell suchen wir für einen unserer Kunden eine:n Cloud DevSecOps Engineer – Software Supply Chain Security (m/w/d). Projektstandort: Bonn Zeitraum: 8.Februar 2027 bis 30. Juni 2027 Arbeitsmix: 82 Tage Remote/ 8 Tage vor Ort Wichtig: Remote Arbeit nur im Bundesgebiet möglich Wichtig: Erfüllung der Kriterien zur SÜ2 nach § 9 SÜG Geheim/Sabotageschutz DEINE MISSION Im Projekt geht es darum, eine sichere Software Supply Chain für eine hochsichere, physisch isolierte Multi-Cloud-Plattform (Air-gapped) im öffentlichen Sektor weiterzuentwickeln. Ziel des Projekts ist es, den automatisierten, sicheren und nachvollziehbaren Transfer von Software-Artefakten aus externen Quellen in isolierte Cloud-Umgebungen zu ermöglichen. Die Aufgaben im Detail: Konzeption und Weiterentwicklung einer flexiblen Secure Software Supply Chain für unterschiedliche Cloud-Technologie-Stacks Automatisierter Bezug von Software-Artefakten aus externen Repositories Integration skalierbarer, Kubernetes-basierter Antivirus-Scanner in Artefakt-Import-Pipelines Verarbeitung unterschiedlicher Artefaktformate (OCI Container Images, Helm Charts, ISO-Images, Archive und Binärdateien) Sicherstellung der Artefakt-Integrität durch kryptografische Prüfsummen und Signaturen (z. B. Cosign) Bündelung, Kompression und Vorbereitung von Artefakten für den Air-Gap-Transfer (z. B. OCI, TAR, OCM) Betrieb einer skalierbaren, mandantenfähigen Artefakt-Registry-Infrastruktur auf Kubernetes Entwicklung und Betrieb von Kubernetes-Operatoren in Go (Golang) und API Extensions zur automatisierten Beschaffung, Verwaltung und Prüfung von Artefakten MUST-HAVES FÜR DIESE POSITION Mindestens 3 Jahre Erfahrung mit Go (Golang), Python und der Entwicklung von Kubernetes-Operatoren Mind",
+      "skills": [
+        "Customer Cluster Defense & Public Security",
+        "Remote"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-274944",
+      "posted_at": "2027-01-01T00:31:54+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Experienced",
+          "freelance"
+        ]
+      },
+      "fetched_at": "2027-01-01T16:28:55.915875+00:00"
+    },
+    {
+      "external_id": "174175",
+      "source": "jobicy",
+      "title": "Insurance Producer - Atlanta, GA",
+      "company": "Horace Mann Educators Corporation",
+      "location": "USA",
+      "is_remote": true,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Join Horace Mann: Empower Educators, Achieve Financial Success Ready to Make a Difference? Join Horace Mann today and take the first step toward achieving your career and financial goals while making a meaningful impact on the educators you serve. Together, we can help educators secure their future while empowering you to achieve your own. As an Insurance Producer at Horace Mann, you’ll receive mentorship from an experienced agent while gaining hands-on experience in the industry. Our insurance products are tailored to meet the unique needs of educators, and we provide outstanding training, competitive rates, and flexible work options. With an unparalleled compensation structure, exciting incentives, and bonus opportunities, top performers have the chance to earn all-expenses-paid trips to amazing destinations. Why Join Us? Performance-Based Compensation [1099] with a 36-month incentive plan and enhanced commissions Monthly incentives based on sales volume for the first 36 months Quarterly production bonuses for the first 36 months No external office requirement —work from anywhere Leverage established books of business while building your own practice Access to a niche market that increases your potential for success Value-added services to connect you with ideal clients Simple, streamlined products and sales processes for quick success Networking, community, and industry events to expand your connections A comprehensive, multi-line product portfolio in a ‘One-Stop Shop’ model What You Will Do: Solve financial challenges faced by educators through tailored solutions Present with confidence —one-on-one or in large groups—to educate potential clients on products Engage in community and networking events , expanding your professional connections Stay current with industry trends and apply new knowledge to help clients Cultivate strong market relationships and build a solid client base Invest time and resources in ensuring the success and growth of your business What W",
+      "skills": [
+        "Sales"
+      ],
+      "url": "https://jobicy.com/jobs/174175-insurance-producer-atlanta-ga",
+      "posted_at": "2027-01-01T08:22:08+00:00",
+      "raw_metadata": {
+        "jobType": [
+          "Contract"
+        ],
+        "jobLevel": "Any"
+      },
+      "fetched_at": "2027-01-01T16:28:55.911848+00:00"
+    },
+    {
+      "external_id": "remote-senior-gca-infrastructure-engineer-bonn-66362",
+      "source": "arbeitnow",
+      "title": "Senior GCA Infrastructure Engineer (m/w/d)",
+      "company": "virtual7 GmbH",
+      "location": "Homeoffice",
+      "is_remote": true,
+      "engagement_type": "freelance",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktuell suchen wir für einen unserer Kunden eine:n Senior GCA Infrastructure Engineer (m/w/d). Projektstandort: deutschlandweit Zeitraum: 8. Februar 2027 bis 30. Juni 2027 Arbeitsmix: 82 Tage Remote/ 8 Tage vor Ort Wichtig: Remote Arbeit nur im Bundesgebiet möglich Wichtig: Erfüllung der Kriterien zur SÜ2 nach § 9 SÜG Geheim/Sabotageschutz DEINE MISSION Im Projekt geht es darum, eine hochsichere Cloud-Infrastruktur auf Basis von Google Distributed Cloud Air-gapped (GCA) im öffentlichen Sektor aufzubauen. Ziel des Projekts ist es, eine abgeschottete Cloud-Umgebung bereitzustellen und deren sicheren und stabilen Betrieb zu gewährleisten. Die Aufgaben im Detail: Deployment, Installation und Betrieb von GCA-Instanzen gemäß Google Operator Documentation Begleitung und Überprüfung von Hardwareanlieferungen einschließlich Transportschäden, Siegeln, Plomben und Hardware Delivery Checklists Durchführung von Rack-Inspektionen (Verkabelung, Patchpanels, Statusanzeigen, Boot Loops und redundante Stromversorgung) sowie Hardware-Resets Bearbeitung von Incident-, Service- und Change-Tickets Dokumentation technischer Aktivitäten in Jira, SharePoint und Confluence MUST-HAVES FÜR DIESE POSITION Abgeschlossenes Google GCA Infrastructure Operator Training oder vergleichbares Training Mindestens ein eigenständig durchgeführtes GCA-Deployment gemäß Google Operator Documentation Mindestens 5 Jahre Erfahrung in der Kubernetes-Administration Mindestens 5 Jahre Erfahrung in der Linux-Administration (OS- und Netzwerkmanagement, Troubleshooting, PXE Boot, systemd, journalctl, Container, Namespaces, Bash, Vim, tmux, SSH sowie Bash- oder Python-Scripting) Mindestens 5 Jahre Erfahrung im Networking (Switching, VLANs, Subnetting, Routing, IP-Adre",
+      "skills": [
+        "Customer Cluster Defense & Public Security",
+        "Remote"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-gca-infrastructure-engineer-bonn-66362",
+      "posted_at": "2027-01-01T00:31:54+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Experienced",
+          "freelance"
+        ]
+      },
+      "fetched_at": "2027-01-01T16:28:55.910347+00:00"
+    },
+    {
+      "external_id": "174179",
+      "source": "jobicy",
+      "title": "Insurance Producer - Attleboro, MA",
+      "company": "Horace Mann Educators Corporation",
+      "location": "USA",
+      "is_remote": true,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Join Horace Mann: Empower Educators, Achieve Financial Success Ready to Make a Difference? Join Horace Mann today and take the first step toward achieving your career and financial goals while making a meaningful impact on the educators you serve. Together, we can help educators secure their future while empowering you to achieve your own. As an Insurance Producer at Horace Mann, you’ll receive mentorship from an experienced agent while gaining hands-on experience in the industry. Our insurance products are tailored to meet the unique needs of educators, and we provide outstanding training, competitive rates, and flexible work options. With an unparalleled compensation structure, exciting incentives, and bonus opportunities, top performers have the chance to earn all-expenses-paid trips to amazing destinations. Why Join Us? Performance-Based Compensation [1099] with a 36-month incentive plan and enhanced commissions Monthly incentives based on sales volume for the first 36 months Quarterly production bonuses for the first 36 months No external office requirement —work from anywhere Leverage established books of business while building your own practice Access to a niche market that increases your potential for success Value-added services to connect you with ideal clients Simple, streamlined products and sales processes for quick success Networking, community, and industry events to expand your connections A comprehensive, multi-line product portfolio in a ‘One-Stop Shop’ model What You Will Do: Solve financial challenges faced by educators through tailored solutions Present with confidence —one-on-one or in large groups—to educate potential clients on products Engage in community and networking events , expanding your professional connections Stay current with industry trends and apply new knowledge to help clients Cultivate strong market relationships and build a solid client base Invest time and resources in ensuring the success and growth of your business What W",
+      "skills": [
+        "Sales"
+      ],
+      "url": "https://jobicy.com/jobs/174179-insurance-producer-attleboro-ma",
+      "posted_at": "2027-01-01T08:22:35+00:00",
+      "raw_metadata": {
+        "jobType": [
+          "Contract"
+        ],
+        "jobLevel": "Any"
+      },
+      "fetched_at": "2027-01-01T16:28:55.906308+00:00"
+    },
+    {
+      "external_id": "remote-data-analytics-engineer-bonn-237718",
+      "source": "arbeitnow",
+      "title": "Data Analytics Engineer (m/w/d)",
+      "company": "virtual7 GmbH",
+      "location": "Homeoffice",
+      "is_remote": true,
+      "engagement_type": "freelance",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktuell suchen wir für einen unserer Kunden einen Data Analytics Engineer (m/w/d). Projektstandort: Bonn Zeitraum: 08. Februar 2027 bis 30. Juni 2027 Arbeitsmix: 82 Tage Remote/ 8 Tage vor Ort Wichtig: Remote-Arbeit nur in Deutschland möglich Wichtig: Projektsprache in deutsch Wichtig: Bereitschaft zur SÜ2 nach § 9 SÜG Geheim/Sabotageschutz DEINE MISSION Bei unserem Kunden wird neben der zentralen Datenspeicherung und einer Datenanalyseplattform mit aktuellen Softwaretools zur Analyse auch eine simulationsbasierte Prognosefähigkeit zur zukunftsbezogenen Nutzungssteuerung erarbeitet. Die Aufgaben im Detail: Die Anwendung auf der grundbefähigten Cloud sicherzustellen und weiterzuentwickeln Arbeiten mit PaaS der Data Analytics und Big Data Platform Es werden im Rahmen verschiedener Domänen vorhandene Datenquellen zu zentralisiert, aggregiert, aufbereitet und zu analysiert Aufbau und Betrieb wesentlicher Anwendungskomponenten Deployment-Prozesse CI/CD, Imagebestellung und Bereitstellung, Automatisierung sicherzustellen Schnittstellen anzubinden sowie die Nutzung der Anwendung für Analytische Aufgaben MUST-HAVES FÜR DIESE POSITION Abgeschlossenes Studium im Bereich Data Analytics, Mathematik, Statistik oder vergleichbare Qualifikation mind. 5 Jahre Erfahrung mit Python, plotly/matplotlib/seaborn, Dash, Jupyter, PySpark oder Flink, Panads, Numpy, SciPy, Statsmodels mind. 5 Jahre Erfahrung mit ETL/ELT Prozessen/Workflows, MinIO, Apache Airflow, Apache Iceberg, Trino mind. 5 Jahre Erfahrung mit Deskriptiven und induktive Statistik, Explorative Datenanalyse zur Muster- und Trenderkennung in Massendaten, Statistische Absicherung von Testergebnissen mind. 3 Jahre Erfahrung im Bereich Machine Learning, Anomaly Detection, Featu",
+      "skills": [
+        "Customer Cluster Defense & Public Security",
+        "Remote"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-data-analytics-engineer-bonn-237718",
+      "posted_at": "2027-01-01T00:31:54+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Experienced",
+          "freelance"
+        ]
+      },
+      "fetched_at": "2027-01-01T16:28:55.904688+00:00"
+    },
+    {
+      "external_id": "174181",
+      "source": "jobicy",
+      "title": "Enterprise Account Executive",
+      "company": "Standard Template Labs",
+      "location": "Germany,  UK",
+      "is_remote": true,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": "USD",
+      "description": "STLabs is an AI service management platform that resolves employee requests end-to-end, grounded in a living model of the enterprise. This matters because we're able to resolve requests with full context - the people, systems, services, and policies that define how an organization actually runs. Requests that used to take days of back-and-forth resolve in minutes, right where employees already work. About the Role We're hiring Enterprise Account Executives to land and grow our earliest enterprise customers. This is a hands-on, full-cycle sales role: you'll own everything from first outreach through close, selling our AI-native service management platform to senior IT and service leaders (Heads of IT, Service Ops, CIOs) at large enterprises (10,000+ employees). As one of our founding go-to-market hires, you'll help define what enterprise selling looks like here from day one. Responsibilities Own the full new-business sales cycle: prospecting, discovery, technical evaluation, negotiation, and close. Build pipeline from scratch — open doors and generate opportunity rather than inherit a book. Run multi-threaded enterprise deals across technical evaluators, economic buyers, and executive sponsors. Sell the AI-native difference credibly, helping buyers see how STLabs transforms their service operations rather than just replacing a tool. Partner with the CEO, engineers, and product managers to shape the story, feed the roadmap, and refine our positioning. Forecast accurately and keep the CRM current. Qualifications 6–10 years in sales, including 3+ years of full-cycle closing in enterprise B2B SaaS, with a consistent track record of closing new logos. Proven new-logo hunter — you've built pipeline and closed cold, not only expanded existing accounts. Experience selling into IT, ITSM, or service management buyers (or adjacent operational/infrastructure software) strongly preferred. Strong discovery and deal-management instincts; you can navigate procurement and security re",
+      "skills": [
+        "Sales"
+      ],
+      "url": "https://jobicy.com/jobs/174181-enterprise-account-executive-10",
+      "posted_at": "2027-01-01T09:27:15+00:00",
+      "raw_metadata": {
+        "jobType": [
+          "Full-Time"
+        ],
+        "jobLevel": "Director"
+      },
+      "fetched_at": "2027-01-01T16:28:55.900500+00:00"
+    },
+    {
+      "external_id": "forward-deployed-engineer-all-genders-munich-119270",
+      "source": "arbeitnow",
+      "title": "Forward Deployed Engineer (all genders)",
+      "company": "Lio",
+      "location": "Munich Office",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Forward Deployed Engineer (all genders) Procurement touches every company, every product, every euro spent, and it’s still one of the most traditional spaces out there. We’re rebuilding it with AI. At Lio, we’re building the AI workforce for procurement. We lead the largest AI deployments in procurement , at Fortune 500 companies around the globe, and we’re growing like few companies ever do. We need exceptional engineers to build what comes next. What this job really is AI-native, from the ground up. No pre-AI SaaS legacy to work around. You build AI products and agents from scratch, from agents across the whole procurement process to voice avatars in strategic negotiations. Wired into real enterprise systems. You connect AI agents to the systems that run Fortune 500 companies: SAP, Oracle, Coupa, Databricks, Snowflake. Millions of orders, contracts and suppliers, live. You own the customer outcome. From the first workshop through integration to go-live, and the value after. Core engineering owns the platform. You own whether the agent actually works at the customer. Built for one customer, live at many. You don’t just work through tickets. You dig into a customer’s problem, design the solution, then make it part of the product everyone runs on. Spot a pain point across customers? Push for a new agent and own it. Agentic speed. We don’t spend months defining things upfront. We ship to production every week, often every day, and fix fast. High intensity, and the steepest learning curve you’ll find. No boundaries. You work with the latest frontier models, without limits. While many companies are still cautiously rolling out AI tools, you use any means to achieve your goals as fast as possible. More than an FDE. The role spans engineering, product, sales and project management: worldwide go-lives, workshops, demos to Fortune 500 companies, presenting your agent on stage, driving upsells. Where you sit on that spectrum is up to you. What you should know before you appl",
+      "skills": [
+        "Engineering"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/lio/forward-deployed-engineer-all-genders-munich-119270",
+      "posted_at": "2027-01-01T03:40:13+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Full Time"
+        ]
+      },
+      "fetched_at": "2027-01-01T16:28:55.898849+00:00"
+    },
+    {
+      "external_id": "174194",
+      "source": "jobicy",
+      "title": "Enterprise Sales Director",
+      "company": "Chili Piper",
+      "location": "USA",
+      "is_remote": true,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "About Chili Piper Chili Piper is a B2B SaaS company that helps GTM teams turn inbound leads into qualified meetings - instantly. Our Demand Conversion Platform makes it easier for buyers and sellers to connect fast, without the usual friction in the funnel. We’re a fully remote, global team that loves building solutions that truly help our customers, moving fast, and having fun while creating something meaningful. We’re growing quickly and aiming big! *** CURRENTLY ONLY HIRING IN THE US*** Enterprise is where Chili Piper lands its largest new customers. As Enterprise Sales Director, you’ll lead a small, senior pod of Enterprise AEs and Enterprise Solutions Architects, and carry your own book alongside them. Once a deal closes, our Account Management team partners with you to grow the relationship from there. Reporting directly to the co-CEO, this is a player-coach role built for a proven enterprise closer who is also a leader. What You’ll Do Own and close your own book of enterprise new business, from first meeting to signature. Coach, develop and help hire a pod of 2 Enterprise AEs and 1 Solutions Architect. Report on team and individual results each week: new ACV, win rate, cycle time and pipeline coverage. Run deal reviews and call a forecast the business can trust. Decide where the Solutions Architect’s time goes across the team’s pipeline, so technical wins come early. Build a clean handoff to Account Management and CS so every new customer has a smooth start. Partner with Marketing and the SDR team on account-based plays for target accounts. Take what you hear in the field back to Product and leadership. What We’re Looking For 5+ years closing enterprise SaaS deals: $100K+ ACV, long cycles, procurement and security reviews. Currently in a Director (can be recent) or Team Leader role. A consistent record of 100%+ quota attainment, ideally including time leading or mentoring others. Experience improving AE KPIs such as win rate, cycle time, ACV and pipeline cove",
+      "skills": [
+        "Sales"
+      ],
+      "url": "https://jobicy.com/jobs/174194-enterprise-sales-director",
+      "posted_at": "2027-01-01T10:21:56+00:00",
+      "raw_metadata": {
+        "jobType": [
+          "Full-Time"
+        ],
+        "jobLevel": "Director"
+      },
+      "fetched_at": "2027-01-01T16:28:55.894791+00:00"
+    },
+    {
+      "external_id": "selbststandiger-finanzberater-berlin-496267",
+      "source": "arbeitnow",
+      "title": "Selbstständiger Finanzberater",
+      "company": "DeinFinanzexperte24.de",
+      "location": "Berlin",
+      "is_remote": true,
+      "engagement_type": "freelance",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Wie Sie bei DeinFinanzexperte24.de arbeiten DeinFinanzexperte24.de verbindet persönliche Beratung mit digitalen Lösungen für Finanzen, Versicherungen, Vermögensaufbau, Immobilien und Finanzierung. Um komplexe Themen verständlich zu machen und langfristige Kundenbeziehungen aufzubauen, suchen wir eine engagierte Verstärkung für unser Team von 11 bis 50 Mitarbeitenden. Ihre Aufgaben im Bereich Finanzberatung Sie beraten Kunden eigenverantwortlich zu Finanzthemen, Versicherungen und Vermögensaufbau. Dabei vergleichen Sie Angebote, erstellen individuelle Finanzanalysen und begleiten Menschen auf Basis transparenter und vertrauensvoller Ansätze bei ihren finanziellen Entscheidungen. Eigenständige Kundengewinnung. Das erwartet Sie bei uns Arbeiten im Homeoffice und flexibel remote Flexible Arbeitszeiten für Ihre persönliche Planung Berufliche Bildung und Mentoring zur Weiterentwicklung Regelmäßige Teamevents und Firmenfeiern Ihre ersten Monate In Ihren ersten Wochen übernehmen Sie die eigenständige Beratung von Kundinnen und Kunden und nutzen unsere digitalen Lösungen für passgenaue Analysen. Sie stimmen sich eng mit dem Team ab und bauen Ihren eigenen Kundenstamm im Bereich der privaten Finanzberatung auf. Find Jobs in Germany on Arbeitnow",
+      "skills": [
+        "Remote",
+        "Private Banking"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/deinfinanzexperte24de/selbststandiger-finanzberater-berlin-496267",
+      "posted_at": "2027-01-01T11:00:44+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Freiberufler / selbstständiger",
+          "freelance",
+          "berufserfahren"
+        ]
+      },
+      "fetched_at": "2027-01-01T16:28:55.892999+00:00"
+    },
+    {
+      "external_id": "174200",
+      "source": "jobicy",
+      "title": "Account Executive, Acquisition",
+      "company": "Dropbox",
+      "location": "USA",
+      "is_remote": true,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": "USD",
+      "description": "Role Description As an Account Executive on the Acquisition team, you will help Dropbox expand how we bring our Product Suite and emerging AI products to new customers. In this role, you’ll focus on identifying, engaging, and developing opportunities with net new customers. You’ll work with prospects to understand their needs, learn which use cases resonate, and help create successful outcomes. You’ll be expected to execute consistently, manage your pipeline effectively, and contribute feedback that helps improve our sales motion, messaging, and approach over time. This is an opportunity to build strong sales experience across a growing portfolio of products while contributing to Dropbox’s next phase of growth. Responsibilities Own the full sales cycle from pipeline generation through close within your territory Build pipeline from scratch by prospecting into new teams, departments, and executive stakeholders Expand beyond existing motions to uncover new use cases and opportunities Consistently generate pipeline through outbound efforts, account mapping, events, and partner collaboration Forecast accurately and manage pipeline to consistently meet or exceed revenue targets Lead strong discovery to uncover customer challenges, priorities, and desired outcomes Apply structured qualification and value-selling frameworks (e.g., MEDDICC, SPICED) to advance deals Clearly articulate business impact and position Dropbox solutions around outcomes, not features Drive deal momentum by building urgency, aligning stakeholders, and establishing clear next steps Contribute to evolving GTM strategy by refining ICP, messaging, and use cases (e.g., Dash) Collaborate cross-functionally and bring insights from the field to influence Product and GTM Requirements 4+ years of B2B SaaS sales experience, ideally including time in early-stage, new product, or evolving GTM environments Proven ability to generate pipeline and close deals in ambiguous or evolving markets Strong experience with ",
+      "skills": [
+        "Sales"
+      ],
+      "url": "https://jobicy.com/jobs/174200-account-executive-acquisition",
+      "posted_at": "2027-01-01T10:22:03+00:00",
+      "raw_metadata": {
+        "jobType": [
+          "Full-Time"
+        ],
+        "jobLevel": "Director"
+      },
+      "fetched_at": "2027-01-01T16:28:55.888936+00:00"
+    },
+    {
+      "external_id": "value-consultant-munich-23178",
+      "source": "arbeitnow",
+      "title": "Value Consultant",
+      "company": "Workerbase",
+      "location": "Munich",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "You make sure the world's largest manufacturers get measurable results from Workerbase, and that one successful plant grows into a group-wide program. ⭐ The role Workerbase is the AI-native platform world-class factories from Porsche, Siemens and Bosch run on. As a Value Consultant you own the strategy and value behind the customer's growth, from pre-sales to expansion across plants worldwide, while the Account Executive owns the commercial side. You work with C-level and senior management, especially at central level. In proofs you build the MVP with AI and the business case yourself. After the contract, you stay with the customer and steer the expansion, while Solution Engineers consult and roll out in the plants. Your success is measured by growth at new and existing customers, and by retention. 🪄 What you’ll do Consult in pre-sales: understand and challenge the customer's pain, show how Workerbase can solve it and how much it is worth. Lead 4-week proofs, from discovery in the plant, MVP and business case to the readout for C-level and senior management. Understand the customer's strategic priorities in manufacturing and global operations, and own the expansion strategy based on them. Make sure every expansion delivers measurable value and pays into the strategic goals of the customer's C-level. In QBRs and EBRs, present the value realized and win C-level and senior management buy-in for the expansion plans. Shape how we work: we count on your ideas for our product, methods and playbooks, and turn the best ones into our standard together. 🤝 You’re a fit if you Have consulting experience and are confident in front of senior management. Understand how large enterprises work: how central functions, regions and plants interact, and where change has to start. Are fascinated by manufacturing. Manufacturing experience is a plus. Are analytical and a problem solver: you read between the lines and sense where the real bottlenecks are, even when nobody names them. Are tec",
+      "skills": [
+        "Customer Operations"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/workerbase/value-consultant-munich-23178",
+      "posted_at": "2027-01-01T12:40:10+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Full Time"
+        ]
+      },
+      "fetched_at": "2027-01-01T16:28:55.887147+00:00"
+    },
+    {
+      "external_id": "174216",
+      "source": "jobicy",
+      "title": "Contract and Billing Specialist - USA",
+      "company": "Samsara",
+      "location": "USA",
+      "is_remote": true,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": "USD",
+      "description": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping improve the safety, efficiency and sustainability of the physical operations that power our global economy. Representing more than 40% of global GDP, these industries are the infrastructure of our planet, including agriculture, construction, field services, transportation, and manufacturing — and we are excited to help digitally transform their operations at scale. Working at Samsara means you’ll help define the future of physical operations and be on a team that’s shaping an exciting array of product solutions, including Video-Based Safety, Vehicle Telematics, Apps and Driver Workflows, and Equipment Monitoring. As part of a recently public company, you’ll have the autonomy and support to make an impact as we build for the long term. About the role: Samsara's Customer Success team is on the front lines of business value delivery by helping customers adopt our platform, realize measurable business value, and renew and expand with confidence. Billing errors, concession requests, and cancellation or return exceptions currently land with CSMs, CS managers, and several partner teams, each holding part of the picture. As our customer base and billing complexity have grown, these cases take too long, repeat for the same reasons, and pull CSMs away from adoption and renewal work. As the Contract and Billing Resolution Specialist, you will be the single owner of complex billing and contract cases for Mid-Market and Commercial accounts. You will take a customer's report that something is wrong with their bill, work out what happened across systems and teams, choose the right path to fix it, and see it through, keeping the customer informed. It is part detective, part project manager, par",
+      "skills": [
+        "Finance & Accounting"
+      ],
+      "url": "https://jobicy.com/jobs/174216-contract-and-billing-specialist-usa-2",
+      "posted_at": "2027-01-01T12:22:36+00:00",
+      "raw_metadata": {
+        "jobType": [
+          "Full-Time"
+        ],
+        "jobLevel": "Any"
+      },
+      "fetched_at": "2027-01-01T16:28:55.881957+00:00"
+    },
+    {
+      "external_id": "solution-engineer-munich-98767",
+      "source": "arbeitnow",
+      "title": "Solution Engineer",
+      "company": "Workerbase",
+      "location": "Munich",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "You walk into a plant, challenge how the work gets done, and find a better way together with the customer. Then you build it, and the impact shows within weeks. ⭐ The role Workerbase is the AI-native platform world-class factories from Porsche, Siemens and Bosch run on. As a Solution Engineer you are a process consultant who builds: you define the target process with the customer, build it on our platform and take it to production. You work hand in hand with the Value Consultant, who owns the expansion strategy. Your success is measured by the impact of what you build: the value it creates for the business, and how deeply it is embraced on the shopfloor. 🪄 What you’ll do Analyze processes on site, on the shopfloor, with the people who do the work, and identify the bottlenecks and pain points that are not obvious. Consult the customer on their processes: challenge the status quo and define a target process that pays into their C-level's strategic priorities. Build the solution with AI on our platform and own its integration with MES, ERP, machines and hardware, from first version to production. Enable key users to build their own solutions, and drive the change on the shopfloor. Spot the next high-value use cases on the shopfloor and feed them into the expansion strategy with the Value Consultant. Shape how we work: we count on your ideas for our product, methods and playbooks, and turn the best ones into our standard together. 🤝 You’re a fit if you Have a technical background, such as engineering or computer science. Are keen to get hands-on with system integrations, interfaces and hardware. No expert knowledge needed, we get you up to speed fast. Are fascinated by manufacturing. Manufacturing experience is a plus. Are analytical and a problem solver: you read between the lines and sense where the real bottlenecks are, even when nobody names them. Are as much at ease with operators on the line as with a plant manager. Enjoy regular time on site in plants, alongside ",
+      "skills": [
+        "Customer Operations"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/workerbase/solution-engineer-munich-98767",
+      "posted_at": "2027-01-01T12:40:10+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Full Time"
+        ]
+      },
+      "fetched_at": "2027-01-01T16:28:55.880155+00:00"
+    },
+    {
+      "external_id": "174228",
+      "source": "jobicy",
+      "title": "Recruiting Operations Associate",
+      "company": "Casa",
+      "location": "USA",
+      "is_remote": true,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "About Casa Casa is building the future of autonomous home care. We make it effortless to maintain and improve your home with a deep, digital understanding of your home combined with the people to service it. Founded by some of Uber's earliest employees, we’re bringing deep technical and operational expertise to transform the homeownership experience. About the Role As Casa's Recruiting Operations Associate, you'll own how candidates move through hiring for Casa Crew, the handymen and home service professionals who show up in our members' homes. You'll keep our candidate pipeline organized and moving, and run initial screens across every market we operate in. You'll be the first person at Casa dedicated to this work. You'll start by running and tightening the process we have today. Over time you'll help shape it: improving workflows, testing new ways to find great candidates, and using what you learn to raise the bar on who we hire. What You'll Do Run initial screens. Hold screening calls with Casa Crew candidates. Evaluate candidates for communication, professionalism and relevant experience, and sell strong candidates on the opportunity so they're excited to take the next step. Keep the pipeline moving. Know where every candidate stands and what needs to happen next. Follow up quickly, clear backlogs before they build, and make sure no candidate goes quiet because of us. Partner with market managers. Work closely with each market's manager to understand hiring targets and needs. Learn what makes a great member of the Casa Crew. Get to know the people who succeed in the role and why. Use that to sharpen how we screen, what we look for in applications, and where we look for candidates. Improve how we hire. Find the friction in our process and fix it. That could mean tightening a handoff, cutting no-shows, or simplifying a step that slows candidates down. Track which sourcing channels bring in strong candidates and help shape where we spend. About You You're an excell",
+      "skills": [
+        "HR & Recruiting"
+      ],
+      "url": "https://jobicy.com/jobs/174228-recruiting-operations-associate",
+      "posted_at": "2027-01-01T12:31:12+00:00",
+      "raw_metadata": {
+        "jobType": [
+          "Contract"
+        ],
+        "jobLevel": "Any"
+      },
+      "fetched_at": "2027-01-01T16:28:55.874053+00:00"
+    },
+    {
+      "external_id": "web-designer-at-aios-remote-100k-200k-yr-including-equity-berlin-169068",
+      "source": "arbeitnow",
+      "title": "Web Designer at AIOS — Remote, $100k-$200k/yr (including equity)",
+      "company": "AIOS (YC W20/S21)",
+      "location": "Remote (EU)",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "About AIOS AIOS is building the world’s first full-stack AI doctor. We’re at $450M ARR, growing from $7M/yr in April 2025. We’re faithfully serving >200k/mo patients via Bolt Pharmacy, our main UK brand. We’ve just launched Bolt Med, our international brand. We’re profitable. Our strategy exists at the intersection of two strong theses: The AI doctor that wins will get to escape velocity using GLP-1s, the fastest growing consumer product in history. The $2T European healthcare market is overlooked by the most talented builders. Our master plan: Step 0 → $100M/yr by end of 2025 : We went from $10M to $100M in 6 months serving the UK GLP-1 market. Step 1 → $1B ARR by end of 2026 : Since April 2025 we've grown from 3k to 200k UK active GLP-1 patients. We’ll continue this growth curve to hit $1B ARR. Step 2 → $10B ARR by end of 2028 : Blitzscale Europe. We’ll be Europe’s largest GLP-1 provider. Step 3 → $100B/yr by end of 2030 : Get regulatory approval across Europe for our Full Autonomous Prescribing (FAP) system. Win contracts at scale with European payers to mass replace human labor. We’ll be the dominant full-stack AI doctor in Europe. Step 4 → $1T/yr by end of 2035 : With one line of code and zero human time, you can use AIOS to treat any patient globally with any medication. In so doing, we’ll become the world’s first trillion-dollar healthcare company. We’re a young, founder-led company. This is still Day 1 and all our work is ahead of us. You can read more about working with us here: Working at AIOS Being a Web Designer at AIOS We’re building a world-class team. As Web Designer at AIOS, you’ll own how our brands look and perform on the web, and you’ll own the outcome, not just the pixels. We expect you to do much more than design the website. You’ll find the insight, shape the offer, design the page, build it, ship it and learn from the results. Flashy design isn’t the job. Getting people to act is. Every page you make should help a real person take the next ste",
+      "skills": [
+        "Growth"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/aios-yc-w20s21/web-designer-at-aios-remote-100k-200k-yr-including-equity-berlin-169068",
+      "posted_at": "2027-01-01T12:40:11+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Full Time"
+        ]
+      },
+      "fetched_at": "2027-01-01T16:28:55.872475+00:00"
+    },
+    {
+      "external_id": "174234",
+      "source": "jobicy",
+      "title": "Business Development Representative (BDR/SDR), Automotive",
+      "company": "Conversica",
+      "location": "USA",
+      "is_remote": true,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": "USD",
+      "description": "Conversica is seeking a proactive, results-driven Business Development Representative (BDR/SDR) to help drive new business growth in the automotive market. This fully remote, U.S.-based role offers the opportunity to identify and engage prospective customers, connect with key decision-makers at automotive dealerships and dealer groups, and generate qualified sales opportunities for our Account Executives. You'll take a thoughtful, targeted approach to outbound prospecting, using research and personalized outreach to introduce Conversica's AI-powered solutions and demonstrate how they can address real business challenges. You'll collaborate with our Automotive sales team to build pipeline and support revenue growth. This is an opportunity to gain hands-on experience in B2B technology sales, develop your ability to engage business leaders, and build a deeper understanding of how AI solutions deliver value to customers. You'll have the opportunity to make a meaningful impact while building skills and experience that can support your long-term sales career. Responsibilities Identify and research prospective automotive dealerships and dealer groups, including key decision-makers and potential business opportunities. Execute targeted outbound prospecting through cold calls, email, LinkedIn, and other channels to initiate conversations and generate interest in Conversica's AI-powered solutions. Engage prospects in meaningful conversations to understand their business challenges, assess their needs and potential fit for Conversica's solutions, and qualify sales opportunities. Schedule qualified meetings for Account Executives and provide relevant account insights and context to support effective follow-up. Partner with Automotive Account Executives to align prospecting efforts with target accounts, territories, and sales priorities. Follow up on marketing-generated leads, industry events, and other prospect engagement opportunities as needed. Maintain accurate prospect and ",
+      "skills": [
+        "Business Development"
+      ],
+      "url": "https://jobicy.com/jobs/174234-business-development-representative-bdr-sdr-automotive-2",
+      "posted_at": "2027-01-01T12:31:42+00:00",
+      "raw_metadata": {
+        "jobType": [
+          "Full-Time"
+        ],
+        "jobLevel": "Senior"
+      },
+      "fetched_at": "2027-01-01T16:28:55.866222+00:00"
+    },
+    {
+      "external_id": "new-venture-strategy-managerin-berlin-66066",
+      "source": "arbeitnow",
+      "title": "New Venture Strategy Manager:in  (w/m/d)",
+      "company": "Enpal",
+      "location": "Berlin",
+      "is_remote": false,
+      "engagement_type": "freelance",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Unser Ziel ist eine Solaranlage auf jedem Dach, ein Speicher in jedem Haus und ein E-Auto in jeder Garage. Enpal macht das möglich mit einer integrierten Gesamtlösung für dezentrale Energie – von Solaranlage und Batteriespeicher über Wallbox, Smart Meter bis zur Wärmepumpe. Herzstück ist unsere KI-gestützte Plattform Enpal.One +, die tausende Systeme intelligent vernetzt und Strombezug sowie -einspeisung effizient am Energiemarkt optimiert. Bist Du bereit für Lösungen, die mehr als nur ein Versprechen sind und täglich echte Lebensqualität in tausende Haushalte bringen? Was du bei Enpal gestaltest, liefert morgen sauberen Strom und verändert nachhaltig, wie wir Energie nutzen. Deine Aufgaben Du gestaltest aktiv den Aufbau und das Wachstum eines neuen Ventures innerhalb von Enpal – von der ersten Idee bis zur erfolgreichen Kundengewinnung. Du entwickelst datengetriebene Go-to-Market-Strategien und setzt Maßnahmen um, die unsere Produkte erfolgreich am Markt positionieren. Du steuerst und optimierst unsere Customer-Acquisition-Kanäle, von Performance Marketing über neue Growth-Kanäle bis hin zu innovativen Akquisitionsansätzen. Du analysierst unseren Funnel, identifizierst Wachstumspotenziale und testest neue Ansätze, um Conversion Rates zu verbessern und Akquisitionskosten zu senken. Du entwickelst ein tiefes Verständnis für unsere Zielgruppen, arbeitest an Pricing- und Commercial-Strategien und leitest daraus konkrete Wachstumsmaßnahmen ab. Du baust skalierbare Prozesse und Tools für Marketing, Sales und Commercial Operations auf und entwickelst diese kontinuierlich weiter. Dein Profil Du hast ein sehr erfolgreich abgeschlossenes Bachelor/Masterstudium an einer Top-Tier Business School Du hast Lust, unternehmerisch zu denken, Verantwortung zu übernehmen und ein neues Business aktiv mit aufzubauen – unabhängig davon, ob du gerade ins Berufsleben startest oder bereits erste Erfahrungen gesammelt hast. Du bringst Erfahrungen in Growth, Marketing, Business Development od",
+      "skills": [
+        "Headquarter Growth"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/enpal/new-venture-strategy-managerin-berlin-66066",
+      "posted_at": "2027-01-01T12:40:12+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Full Time"
+        ]
+      },
+      "fetched_at": "2027-01-01T16:28:55.864620+00:00"
+    },
+    {
+      "external_id": "1139618",
+      "source": "remoteok",
+      "title": "Senior Product Designer",
+      "company": "Super Dispatch",
+      "location": "Europe",
+      "is_remote": true,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "About the role Super Dispatch is looking for a Senior Product Designer for Shipper TMS. Dealerships, auctions, and auto transport brokers use Shipper TMS every day to manage their vehicle shipments. You'll own design for the product and work closely with the product manager and engineers to make complex logistics workflows simpler. What you'll do Own Design complex flows that scale as the product grows. Make sure the problem is well defined and the business goals are clear before the design work starts. Prototype and test ideas with customers before engineers start building. Take part in customer calls and interviews, and use product analytics. Measure the success of each release and agree on next steps with the team. Contribute to the Super Dispatch design system. Work with other product teams to keep the product consistent. Assist Keep the Shipper TMS and Carrier TMS experience consistent across products. Help improve the design process. Actively participate in Discovery work with your Product Management partner, the PM. The team uses AI tools alongside Figma. If you haven't worked this way yet, you'll learn it here. What we're looking for Passionate about solving problems. You are excited when you start with, âI donât know how weâll solve thisâ and arrive at âI know exactly how we can achieve the desired outcomeâ. Endless curiosity. You are someone who wants to understand how customers do things and why, you want to understand how things are build and how we can make it better. You are excited about the unknown, because itâs an opportunity to learn. You are proactive. You spot friction in a workflow, a gap in the design system, or a question nobody has asked yet, and you take the lead on fixing it. What you bring 5+ years in product design, including shipped work on a complex B2B SaaS product. Experience with data-heavy workflows. Experience designing complex products that scale. Experience running user research and using product data. An understand",
+      "skills": [
+        "design"
+      ],
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-product-designer-super-dispatch-1139618",
+      "posted_at": "2026-12-31T13:45:04+00:00",
+      "raw_metadata": {
+        "slug": "remote-senior-product-designer-super-dispatch-1139618"
+      },
+      "fetched_at": "2027-01-01T16:28:55.861305+00:00"
+    },
     {
       "external_id": "b2b-sales-manager-im-aussendienst-bergisches-land-wuppertal-408313",
       "source": "arbeitnow",
