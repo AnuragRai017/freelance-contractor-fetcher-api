@@ -1,7 +1,1083 @@
 {
-  "updated_at": "2027-01-01T16:28:56.045801+00:00",
-  "total_roles": 608,
+  "updated_at": "2027-01-02T01:08:12.542966+00:00",
+  "total_roles": 653,
   "roles": [
+    {
+      "external_id": "robotics-software-engineer-perception-autonomy-fullinsdorf-345963",
+      "source": "arbeitnow",
+      "title": "Robotics Software Engineer – Perception & Autonomy",
+      "company": "Kestling",
+      "location": "Füllinsdorf",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Robotics Software Engineer – Perception & Autonomy (100%) Füllinsdorf (BL), near Basel · on site, with days in partner greenhouses · permanent · start spring 2027 or by agreement About Kestling Kestling AG is a young robotics company in Füllinsdorf, near Basel. We build small autonomous drones that find individual pests on greenhouse crops and treat them right where they sit, instead of spraying the whole crop. Kestling was founded in December 2026 by engineers with long experience in laboratory automation and robotics. We work closely with agricultural researchers and growers to test our system under real conditions. The role You will be our first software engineer. You will own the software that lets a drone see a pest on a leaf, fly to it, hold its position next to the plant and treat it. You will also build the ground software that plans the work of multiple drones in a greenhouse and shows growers what was done. The architecture is still open, and you will shape it. What you will do Build the perception pipeline: detect and locate small insects on leaves in onboard camera images, with models that run on low-power embedded processors. Develop indoor flight behaviour: localisation, approach, steady hovering close to plants, and safe return and landing. Write the ground software that schedules missions, collects logs and images, and reports results to growers. Set up the foundations: repository, CI, simulation, test benches and a pipeline for labelled greenhouse images. Test on the bench, in our lab and in greenhouses, and turn flight logs into fixes. Work every day with our electronics and drone engineer and the founders on interfaces and trade-offs. What you bring MSc in robotics, computer science, electrical or mechanical engineering or a related field (ETH, EPFL, FH or equivalent), or a BSc with a strong project record. 3+ years building software for real robots or drones; a PhD or serious research project counts. Strong Python and solid C/C++ on Linux. Comput",
+      "skills": [
+        "Automation Engineering"
+      ],
+      "url": "https://www.arbeitnow.ch/jobs/companies/kestling/robotics-software-engineer-perception-autonomy-fullinsdorf-345963",
+      "posted_at": "2027-01-01T11:00:43+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Indefinite contract (unbefristeter arbeitsvertrag)",
+          "professional / experienced"
+        ]
+      },
+      "fetched_at": "2027-01-02T01:08:12.537377+00:00"
+    },
+    {
+      "external_id": "senior-engineering-manager-geneva-paris-france-439272",
+      "source": "arbeitnow",
+      "title": "Senior Engineering Manager",
+      "company": "Proton",
+      "location": "Geneva, Paris, France",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Join Proton and build a better internet where privacy is the default Founded in 2014 by scientists who met at CERN, Proton was built on the belief that privacy is a fundamental human right . What started as an encrypted email service has grown into an ecosystem of privacy-first products, including Proton Mail, VPN, Drive, Pass, and Calendar, used by millions of people worldwide. We're profitable, independent, and building for the long term. Free from venture capital control and advertising-driven business models, we focus on what matters most: our users. Our work helps protect digital freedom, from everyday privacy to supporting journalists and activists in challenging environments. Today, we're an international team of 700+ people, with offices across 9 countries. We have high standards for the people we hire and the work we do. You'll work alongside talented, driven colleagues who challenge each other, take ownership, and care about getting things right. Explore our open-source projects . Purpose of the role: &nbsp; Proton is growing fast as more people worldwide seek greater control over their online privacy. To support that growth, we're hiring a Senior Engineering Manager to lead a team on one of our upcoming products. You'll join the engineering leadership team, helping turn technical strategy into execution and contributing to a more privacy-centric internet. We're looking for an Engineering Manager with a strong mobile focus. That means a track record of building and scaling customer-facing mobile applications, in B2C or B2B, for millions of users on iOS and/or Android. Beyond technical depth, our Engineering Managers bring strong people management skills, clear communication, a business mindset, and genuine empathy for customers. Requirements:&nbsp; Experience leading and growing engineering teams of 10+ engineers in a fast-paced product environment. Proven success managing&nbsp;fully remote and/or distributed engineering teams, with strong operational and ",
+      "skills": [
+        "CC - Engineering Neutron"
+      ],
+      "url": "https://www.arbeitnow.ch/jobs/companies/proton/senior-engineering-manager-geneva-paris-france-439272",
+      "posted_at": "2027-01-01T15:55:24+00:00",
+      "raw_metadata": {
+        "job_types": []
+      },
+      "fetched_at": "2027-01-02T01:08:12.535677+00:00"
+    },
+    {
+      "external_id": "cdd-compensation-benefits-lead-levallois-perret-55767",
+      "source": "arbeitnow",
+      "title": "CDD - Compensation & Benefits Lead (x/f/m)",
+      "company": "Doctolib",
+      "location": "Paris",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Vos missions Au sein de l'équipe Compensation & Benefits de Doctolib, vous rejoindrez une équipe au cœur des enjeux RH d'une entreprise de santé numérique européenne. Dans le cadre d'un remplacement, vous assurerez la continuité et la qualité de service sur un périmètre à la fois riche et varié : mobilité internationale, compensation et avantages sociaux dans plusieurs pays. Vous évoluerez dans un environnement agile, avec une forte autonomie et de nombreux sujets menés en parallèle. Vos responsabilités incluent, mais ne sont pas limitées à : Piloter les dossiers de mobilité internationale en cours et veiller à la bonne gestion des processus associés Participer activement à la revue salariale de fin d'année : mise à jour des bornes de salaire, soumission des données de marché et production des supports de communication à destination des HRBP et des managers Gérer les sujets de frais de santé et de mutuelle en France, notamment la réflexion sur les comptes déficitaires, les échanges avec les courtiers et assureurs, et la préparation des reportings CSE Contribuer à la mise en place d'une mutuelle aux Pays-Bas et au lancement des benefits au Royaume-Uni Collaborer avec les équipes RH et les partenaires externes pour assurer la conformité et la compétitivité des packages de rémunération Contribuer à l'optimisation des outils et process de l'équipe, notamment via l'utilisation des technologies disponibles (IA, outils d'analyse) Les qualités attendues en tant que Compensation & Benefits Lead Avant de poursuivre votre lecture, si vous n'avez pas le profil exact décrit ci-dessous, mais que vous pensez que cette description de poste correspond à vos compétences et à vos aspirations, nous vous encourageons tout de même à postuler. Vous pourrez être le prochain membre de notre équipe si vous : Avez une expérience solide en compensation (y compris la conduite d'une campagne de révision salariale de A à Z) et en mobilité internationale Êtes autonome et capable de prendre rapidem",
+      "skills": [
+        "Business Functions"
+      ],
+      "url": "https://www.arbeitnow.fr/jobs/companies/doctolib/cdd-compensation-benefits-lead-levallois-perret-55767",
+      "posted_at": "2026-12-31T18:40:13+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Temporary"
+        ]
+      },
+      "fetched_at": "2027-01-02T01:08:12.533931+00:00"
+    },
+    {
+      "external_id": "senior-demand-generation-manager-hybrid-199885",
+      "source": "arbeitnow",
+      "title": "Senior Demand Generation Manager (m/f/d)",
+      "company": "Checkmk GmbH",
+      "location": "Hybrid",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Your mission We are seeking a Senior Demand Generation Manager to drive and scale demand generation across Europe and the US . In this role, you will be responsible for managing end-to-end demand generation programs , from planning and budget allocation to campaign execution , performance monitoring , and optimization. You will identify opportunities to improve campaign effectiveness, increase qualified pipeline, and achieve our growth targets You will work closely with the Demand Generation Team Lead and Marketing Automation Manager, collaborating with internal stakeholders across Sales, RevOps, Product Marketing, Content, and Web Development , as well as external agencies The ideal candidate has a proven track record of scaling demand generation in a B2B technology company , managing substantial budgets and driving results across multiple channels . You combine strong performance marketing and analytical skills with experience in ABM, marketing technology, and a good understanding of complex B2B buying journeys Your profile Hands-on ownership of end-to-end paid campaigns on Google, LinkedIn, Meta and other platforms, including full management of large budgets You write high-performing ad copy and you can brief and guide the production of effective creatives (video and design) You have at least 5 ye ars of experience running demand generation campaigns in a B2B company Proficient in GA4 and HubSpo t tracking and reporting Strong CRO skills across ads and landing pages Experience with Account-Based Marketing (ABM) is a plus Clear and effective cross-functional collaboration Strong sense of ownership , thinking like a business owner rather than a channel operator Proactive mindset, staying up to date with paid media and demand gen trends and building cases for adoption Moves quickly from idea to execution while maintaining high standards Strong collaboration and teamwork skills fluent in English , German is a plus Why us? The chance to make a decisive impact and shap",
+      "skills": [
+        "Marketing",
+        "Performance Marketing",
+        "Demand Generation",
+        "Google",
+        "LInkedIn",
+        "Meta",
+        "CRO",
+        "Paid Media"
+      ],
+      "url": "https://www.arbeitnow.fr/jobs/companies/checkmk-gmbh/senior-demand-generation-manager-hybrid-199885",
+      "posted_at": "2026-12-31T21:32:35+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Experienced",
+          "Permanent",
+          "Full time"
+        ]
+      },
+      "fetched_at": "2027-01-02T01:08:12.530458+00:00"
+    },
+    {
+      "external_id": "senior-engineering-manager-geneva-switzerland-paris-122760",
+      "source": "arbeitnow",
+      "title": "Senior Engineering Manager",
+      "company": "Proton",
+      "location": "Geneva, Switzerland, Paris",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Join Proton and build a better internet where privacy is the default Founded in 2014 by scientists who met at CERN, Proton was built on the belief that privacy is a fundamental human right . What started as an encrypted email service has grown into an ecosystem of privacy-first products, including Proton Mail, VPN, Drive, Pass, and Calendar, used by millions of people worldwide. We're profitable, independent, and building for the long term. Free from venture capital control and advertising-driven business models, we focus on what matters most: our users. Our work helps protect digital freedom, from everyday privacy to supporting journalists and activists in challenging environments. Today, we're an international team of 700+ people, with offices across 9 countries. We have high standards for the people we hire and the work we do. You'll work alongside talented, driven colleagues who challenge each other, take ownership, and care about getting things right. Explore our open-source projects . Purpose of the role: &nbsp; Proton is growing fast as more people worldwide seek greater control over their online privacy. To support that growth, we're hiring a Senior Engineering Manager to lead a team on one of our upcoming products. You'll join the engineering leadership team, helping turn technical strategy into execution and contributing to a more privacy-centric internet. We're looking for an Engineering Manager with a strong mobile focus. That means a track record of building and scaling customer-facing mobile applications, in B2C or B2B, for millions of users on iOS and/or Android. Beyond technical depth, our Engineering Managers bring strong people management skills, clear communication, a business mindset, and genuine empathy for customers. Requirements:&nbsp; Experience leading and growing engineering teams of 10+ engineers in a fast-paced product environment. Proven success managing&nbsp;fully remote and/or distributed engineering teams, with strong operational and ",
+      "skills": [
+        "CC - Engineering Neutron"
+      ],
+      "url": "https://www.arbeitnow.fr/jobs/companies/proton/senior-engineering-manager-geneva-switzerland-paris-122760",
+      "posted_at": "2027-01-01T15:55:23+00:00",
+      "raw_metadata": {
+        "job_types": []
+      },
+      "fetched_at": "2027-01-02T01:08:12.510597+00:00"
+    },
+    {
+      "external_id": "lead-support-paie-dsn-paris-114046",
+      "source": "arbeitnow",
+      "title": "Lead Support Paie & DSN",
+      "company": "Alassio",
+      "location": "Paris",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Alassio recrute son ou sa Lead Support Paie & DSN pour piloter son équipe Support ! En un coup d'œil Contrat : CDI Lieu : Paris ou Aix-en-Provence ; hybride Équipe : Support, rattachement à Hector (COO) Expérience : 4 à 6 ans en paie, dont une première expérience d'encadrement Missions 🏗️ Alassio, en quelques mots Le marché de la paie en cabinet d'expertise comptable est dominé depuis des décennies par des solutions historiques. Chez Alassio, notre ambition est de rénover le métier au bénéfice des gestionnaires de paie, avec un logiciel moderne, évolutif et pensé pour les réalités du terrain. Lancé en juillet 2025 et déployé en clientèle depuis mars 2026, Alassio a levé 2,6 M€ en pre-seed auprès de Partech et de business angels de référence. Nous accélérons pour accompagner de nouveaux cabinets partout en France, tout en maintenant une exigence forte sur la qualité du produit et de l'accompagnement. 🎯 Pourquoi ce poste, maintenant Pour un gestionnaire de paie, une question sans réponse un jour de clôture, c'est une paie en retard. La qualité du support est ce qui fait la confiance d'un cabinet dans son logiciel de paie. Notre support est hybride : Alassio Intelligence, notre agent IA, apporte la première réponse, et notre équipe prend le relais dès qu'un gestionnaire de paie a besoin d'un humain. Pour accompagner l'arrivée de nouveaux cabinets, nous structurons une équipe Support dédiée, et tu en prends la tête. 🚀 Ton rôle Tu construis et pilotes l'équipe Support d'Alassio : tu garantis à nos cabinets des réponses rapides et justes, et tu restes toi-même au contact des cas de paie et de DSN les plus délicats. Tu fais de la qualité du support un standard tenu, quel que soit le volume. 🧭 Tes missions Construire l'équipe : participer aux recrutements des Spécialistes Support Paie et des Consultant(e)s Support Paie & DSN, les intégrer et les faire monter en compétences Piloter l'activité au quotidien : organisation de la couverture du lundi au vendredi, répartition des ",
+      "skills": [
+        "Métiers"
+      ],
+      "url": "https://www.arbeitnow.fr/jobs/companies/alassio/lead-support-paie-dsn-paris-114046",
+      "posted_at": "2027-01-01T21:40:20+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Full Time"
+        ]
+      },
+      "fetched_at": "2027-01-02T01:08:12.507594+00:00"
+    },
+    {
+      "external_id": "consultante-support-paie-dsn-paris-222599",
+      "source": "arbeitnow",
+      "title": "Consultant(e) Support Paie & DSN",
+      "company": "Alassio",
+      "location": "Paris",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Alassio recrute son ou sa Consultant(e) Support Paie & DSN pour accompagner ses cabinets partenaires sur leurs questions de paie les plus pointues ! En un coup d'œil Contrat : CDI Lieu : Paris, Aix-en-Provence ou en télétravail complet Équipe : Support Expérience : 3 à 5 ans en paie Missions 🏗️ Alassio, en quelques mots Le marché de la paie en cabinet d'expertise comptable est dominé depuis des décennies par des solutions historiques. Chez Alassio, notre ambition est de rénover le métier au bénéfice des gestionnaires de paie, avec un logiciel moderne, évolutif et pensé pour les réalités du terrain. Lancé en juillet 2025 et déployé en clientèle depuis mars 2026, Alassio a levé 2,6 M€ en pre-seed auprès de Partech et de business angels de référence. Nous accélérons pour accompagner de nouveaux cabinets partout en France, tout en maintenant une exigence forte sur la qualité du produit et de l'accompagnement. 🎯 Pourquoi ce poste, maintenant Quand un écart de calcul ou un rejet DSN bloque une paie, le cabinet a besoin d'un expert qui comprend vite et explique clairement. Ta réponse évite une paie en retard et renforce la confiance du cabinet dans Alassio. Notre support est hybride : Alassio Intelligence, notre agent IA, apporte la première réponse ; nos Spécialistes Support Paie prennent le relais sur les questions courantes, et tu interviens sur les cas qui demandent une expertise approfondie. 🚀 Ton rôle Tu prends en charge les demandes de paie et de DSN qui demandent une vraie expertise : tu analyses, tu expliques, et tu donnes vite au cabinet la bonne réponse. Tu es l'expert vers qui le cabinet se tourne quand une paie est bloquée. 🧭 Tes missions Traiter les demandes de niveau 2 escaladées par les Spécialistes Support Paie : écarts de calcul, absences et maintien de salaire, entrées et sorties, régularisations Expliquer les retours DSN (anomalies, rejets, comptes rendus métier) et guider le cabinet dans leur correction Qualifier les bugs et les erreurs de paramétrage ",
+      "skills": [
+        "Métiers"
+      ],
+      "url": "https://www.arbeitnow.fr/jobs/companies/alassio/consultante-support-paie-dsn-paris-222599",
+      "posted_at": "2027-01-01T21:40:20+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Full Time"
+        ]
+      },
+      "fetched_at": "2027-01-02T01:08:12.504732+00:00"
+    },
+    {
+      "external_id": "automation-engineer-london-178282",
+      "source": "arbeitnow",
+      "title": "Automation Engineer",
+      "company": "Isembard",
+      "location": "London",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "About Isembard Isembard is rebuilding industrial capacity through a connected network of factories. We bring skilled people, advanced machine tools and our own software, MasonOS, together to make precision components for aerospace, defence, energy and robotics. The role Large, high-volume contracts mean our factories need to run around the clock. Overnight shifts can bridge the gap, but the long-term answer is automated machine tending. The market is crowded, with billet, vice, pallet and bar feed systems and many more, so rather than designing our own we work with external system integrators. You will own machine tending across our factories: choose the right solutions, manage the integrators who deploy them, and keep the cells running. You won't be designing and building cells yourself. Your job is to make sure the ones we buy deliver, and see them running on a live factory floor. The package includes equity. Scope automation projects and choose the right machine tending setup for each cell. Manage external system integrators through procurement, installation and commissioning. Own the performance and uptime of automated cells once they're live. Build a long-term procurement plan for automation as we add machines and sites. Work with operators on the floor so automation fits how the factory runs. What you bring Automation, controls or system integration experience in manufacturing, whether at an integrator, an OEM machine builder, a larger manufacturer with its own automation team, or a machine shop with serious machine tending. Hands-on experience with PLCs (Siemens, Rockwell/Allen-Bradley), HMI/SCADA, and industrial robots or cobots (FANUC, ABB, KUKA, Universal Robots). Experience in at least two of: project scoping, cell design or procurement, installation and deployment, maintenance and uptime. Machine safety: risk assessments, guarding, ISO 13849, CE/UKCA. Real time on site, commissioning cells and handling what goes wrong. Useful, not essential: results you ",
+      "skills": [
+        "Technology"
+      ],
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/isembard/automation-engineer-london-178282",
+      "posted_at": "2027-01-01T15:40:16+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Full Time"
+        ]
+      },
+      "fetched_at": "2027-01-02T01:08:12.491099+00:00"
+    },
+    {
+      "external_id": "sales-team-lead-eu-london-156661",
+      "source": "arbeitnow",
+      "title": "Sales Team Lead - EU",
+      "company": "Ryftpay",
+      "location": "London",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "About Ryft Ryft is a regulated payment facilitator and authorised payment institution building the infrastructure layer for modern commerce platforms. We enable marketplaces, SaaS platforms and multi-party ecosystems to embed and monetise payments natively. Our technology handles onboarding, compliance, orchestration, split payments and revenue sharing, allowing our partners to focus on growth while we manage complexity. We are now entering the next phase of scale, expanding into new verticals and building a category-defining embedded payments platform. About The Role We’re looking for a Sales Team Lead to launch and grow Ryft’s presence in Europe, starting with France. You’ll carry your own number, hunt and close new business in the French market, and build and lead a small team of Account Executives as the region grows. This is a player-coach role. At first it will lean heavily towards your own selling: you’ll spend most of your week prospecting, pitching and closing deals yourself. As the EU team grows, you’ll take on more of the coaching and management. You’ll report into commercial leadership and connect the wider sales strategy to day-to-day execution in the region. You will... Individual contribution Open up the French market for Ryft, prospecting from a book of ICP leads and finding and qualifying your own potential clients Build relationships with decision makers, understand customer needs, deliver sales presentations, negotiate contracts and close deals, in both French and English Communicate with and influence C-suite executives to use Ryft as their payment partner Carry and hit your own sales target, which will be the main focus of the role in the early stages Team leadership Help build the EU sales team, supporting hiring and onboarding as the region scales Line-manage a small team of Account Executives, including 1:1s, performance reviews and career development Coach the team on pipeline generation, deal strategy, negotiation and objection handling Mon",
+      "skills": [
+        "Commercial"
+      ],
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/ryftpay/sales-team-lead-eu-london-156661",
+      "posted_at": "2027-01-01T15:40:16+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Full Time"
+        ]
+      },
+      "fetched_at": "2027-01-02T01:08:12.488194+00:00"
+    },
+    {
+      "external_id": "implementation-consultant-legal-engineer-london-255608",
+      "source": "arbeitnow",
+      "title": "Implementation Consultant (Legal Engineer)",
+      "company": "Juro",
+      "location": "London (UK)",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "View our much better version of this job spec on our careers page: https://juro.notion.site/le *** THE KEY BITS Location : We can currently only accept applications from candidates that are located and have long-term working rights in the UK. Flexibility : We have office hubs in London and Boston, as well as no-office hubs in several European countries. We operate a choice-first work approach that lets you work fully remotely from Day One even if you’re near an office hub. Salary : We benchmarked ~£60,000 + 20% bonus + equity at IC3 level in our progression framework for someone based in the UK. Interviews : 3 stages totalling around 3 hours over 2-3 weeks. Start date : As soon as you can start. Reporting to : Tom Langley, Implementation Team Lead More info : The FAQ below, juro.com/careers , our handbook or ask ----- anything. HELP US HELP THE WORLD AGREE FASTER Legal teams are being asked to keep up with business teams that now move at AI speed. Juro builds AI agents that work like an extra member of the legal team: they resolve routine legal work for the business, in the tools people already use, while legal stays in control. We're growing sustainably, and Legal Engineers are how our customers get value from everything we build. Customers only stay if they get value fast. Most legal tech vendors still onboard slowly, with scattered projects and thin support, so customers lose momentum, use the product less and eventually leave. Our Customer Success team does the opposite, and our customers' satisfaction scores show it. That job is getting bigger in two ways: More complex customers. More stakeholders, more teams and contract types per customer, and integrations (e.g. with a CRM) that have to work from day one. AI agents. Juro's agents answer and resolve legal requests where business teams already work. Customers need someone who gets them live and shows them what good looks like. Your mission is to get customers live and fully adopted on Juro. Great means: The cus",
+      "skills": [
+        "GTM"
+      ],
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/juro/implementation-consultant-legal-engineer-london-255608",
+      "posted_at": "2027-01-01T15:40:18+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Full Time"
+        ]
+      },
+      "fetched_at": "2027-01-02T01:08:12.485049+00:00"
+    },
+    {
+      "external_id": "https://weworkremotely.com/remote-jobs/lakeshore-talent-payroll-and-billing-specialist-contract",
+      "source": "weworkremotely",
+      "title": "Payroll and Billing Specialist Contract",
+      "company": "Lakeshore Talent",
+      "location": "USA Only",
+      "is_remote": true,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Headquarters: Lakewood, Colorado Job Description Job Description We are seeking a detail-oriented, customer-focused Pay/Bill Specialist for a 30-day contract assignment providing leave of absence coverage. This individual will support payroll and billing operations, ensuring accurate and timely processing of employee and subcontractor time, expenses, payroll, and client billing. 30-Day Contract | Leave of Absence Coverage Pay Rate: $25.00–27.75 per hour Location: Remote – United States Schedule : Typical business hours Contract Length: 30 days Position Overview The ideal candidate has at least two years of related experience, including multi-state payroll experience, strong communication skills, and the ability to manage competing priorities in a fast-paced, high-volume environment. This position requires a strong customer service mindset, excellent follow-through, technical aptitude, and a high level of accuracy when handling sensitive payroll and billing information. Key Responsibilities Collect, review, and enter employee and subcontractor time and expenses for assigned clients across various pay cycles, including weekly, bi-weekly, semi-monthly, and monthly. Ensure payroll is processed accurately and within established deadlines. Process payroll entries according to applicable payment terms and ensure payments are issued when due. Track and follow up on stop payments, rejected payments, and required payroll adjustments. Maintain accurate employee and subcontractor payroll and account records, including processing rate changes, garnishments, and other updates. Respond to and resolve payroll and billing inquiries from employees, subcontractors, and clients in a timely and professional manner. Partner with HR and Finance teams to coordinate payroll processing and address employee or account changes. Ensure payroll entries are accurately entered, reviewed, and exported for processing. Collect and process VMS/MSP time entries for payroll and billing. Manage client-sp",
+      "skills": [
+        "Management and Finance"
+      ],
+      "url": "https://weworkremotely.com/remote-jobs/lakeshore-talent-payroll-and-billing-specialist-contract?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+      "posted_at": "Fri, 01 Jan 2027 17:01:25 +0000",
+      "raw_metadata": {
+        "type": "Full-Time",
+        "category": "Management and Finance"
+      },
+      "fetched_at": "2027-01-02T01:08:12.483009+00:00"
+    },
+    {
+      "external_id": "senior-account-executive-uki-420061",
+      "source": "arbeitnow",
+      "title": "Senior Account Executive - UK&I",
+      "company": "nice",
+      "location": "Remote",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "At NiCE, we don’t limit our challenges. We challenge our limits. Always. We’re ambitious. We’re game changers. And we play to win. We set the highest standards and execute beyond them. And if you’re like us, we can offer you the ultimate career opportunity that will light a fire within you. &nbsp; So, What's the role all about? We’re looking for an experienced Enterprise Account Executive to join our growing New Business UK&amp;I Sales team, where you’ll own the creation and conversion of high-value enterprise opportunities, engage senior decision-makers, uncover strategic business challenges, and show how our solutions can deliver measurable transformation, accelerate growth, and reshape the way organisations operate across the UK&amp;I market. How will you make an impact? Acquiring new enterprise companies from all industries within the UK&amp;I region Building and maintaining an effective pipeline by self-directed prospecting Developing, maintaining and reviewing territory plans that outline how you will meet business goals Running full sales cycles from account planning &amp; targeted prospecting through discovery/qualification, contract negotiation &amp; close Taking a consultative, value-centric approach with senior executives to map value, develop effective business cases, build ROI models and drive Digital Transformation conversations Coordinating responses to RFPs/RFIs Taking a collaborative approach to working closely with various team members including BDRs, Presales support, Marketing, Product, Finance and Leadership Representing NiCE at trade fairs or events that are customary in the industry Preparing, presenting and conducting demos, presentations and customer meetings Using CRM effectively and consistently to track sales cycles/engagement Have you got what it takes? You are an experienced Enterprise Sales Executive with a proven track record of success in selling SaaS within the wider Contact Center or Conversational AI environment You have a hunter ",
+      "skills": [
+        "CX - Agentic Experience Automation"
+      ],
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/nice/senior-account-executive-uki-420061",
+      "posted_at": "2027-01-01T21:55:16+00:00",
+      "raw_metadata": {
+        "job_types": []
+      },
+      "fetched_at": "2027-01-02T01:08:12.481226+00:00"
+    },
+    {
+      "external_id": "junior-consultant-digitalisierung-fur-berufseinsteiger-quereinsteiger-aichach-234038",
+      "source": "arbeitnow",
+      "title": "Junior Consultant Digitalisierung – für Berufseinsteiger & Quereinsteiger (m/w/d)",
+      "company": "Digitalagentur1 GmbH",
+      "location": "Aichach, Bayern, Deutschland",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Du planst gern, behältst den Überblick und ziehst Dinge durch, bis sie fertig sind? Dann suchen wir Dich – auch direkt nach dem Studium, als Studierende/r kurz vor dem Abschluss oder als Quereinsteiger, ganz ohne Berufserfahrung. Wir begleiten Steuerkanzleien in ganz Deutschland bei ihrer Digitalisierung. Als Junior Consultant bist Du die feste Ansprechperson einer Kanzlei: Du weißt, was als Nächstes ansteht, wer was erledigt und bis wann. IT-Kenntnisse brauchst Du nicht – für die Fachthemen holst Du unsere Experten dazu. Deine Aufgabe ist, dass am Ende alles läuft. Dabei setzen wir auch auf KI – zum Beispiel KI-Assistenten, die Kanzleien bei Routinearbeiten entlasten. Du lernst bei uns, wie man so etwas sauber im Alltag einführt. Deine Aufgaben: Digitalisierungsprojekte bei Steuerkanzleien begleiten – von der ersten Bestandsaufnahme bis zum laufenden Betrieb Kanzleien bei der Einführung von KI-Werkzeugen begleiten – von der Einrichtung bis zur Schulung der Mitarbeiter Schritte planen, Termine koordinieren und offene Punkte nachhalten Feste Ansprechperson für „Deine“ Kanzleien sein Schulungen für Kanzlei-Mitarbeiter durchführen, nach klaren Leitfäden Fachexperten (DATEV, Technik, Lohn) gezielt einbinden Ergebnisse festhalten und an die Kanzlei übergeben Was wir Dir bieten: Strukturierte Einarbeitung über unsere eigene Schulungsplattform – Du lernst alles, was Du brauchst Klare Abläufe und Leitfäden für jedes Projekt, kein Sprung ins kalte Wasser Ein festes Team, das Dich unterstützt, wenn es hakt Unbefristete Festanstellung (30–40 Stunden) mit fairem Gehalt Dankbare Kunden: Steuerkanzleien, die nach dem Projekt spürbar entlastet sind Modernes Büro in Aichach mit neuen Notebooks, höhenverstellbaren Arbeitsplätzen, Kaffee, Obst und Snacks Entwicklungsmöglichkeiten, weil wir weiter wachsen Persönliche Einblicke in unseren Arbeitsalltag findest Du auf unserem YouTube-Kanal: Abgeschlossenes oder fast abgeschlossenes Studium, gern auch fachfremd Organisationstalent und Ve",
+      "skills": [
+        "Beratung & Projekte"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/digitalagentur1-gmbh/junior-consultant-digitalisierung-fur-berufseinsteiger-quereinsteiger-aichach-234038",
+      "posted_at": "2027-01-01T15:51:39+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Entry",
+          "fulltime permanent"
+        ]
+      },
+      "fetched_at": "2027-01-02T01:08:12.385252+00:00"
+    },
+    {
+      "external_id": "lead-consultant-cyber-security-berlin-425697",
+      "source": "arbeitnow",
+      "title": "Lead Consultant Cyber Security (m/w/d)",
+      "company": "Jamorie Consulting GmbH",
+      "location": "Berlin",
+      "is_remote": true,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Du möchtest Verantwortung übernehmen, Projekte zum Erfolg führen und innovative Lösungen aktiv umsetzen? Dann bist du bei uns genau richtig! Bei JAMORIE suchen wir motivierte Menschen, die Lust haben, neue Wege zu gehen und unser Unternehmen aktiv mitzugestalten. Aufgaben Als Lead Consultant bei JAMORIE übernimmst du die Verantwortung für Themen, die uns voranbringen. Dafür bringst du die folgenden Eigenschaften mit: Eine „Lass uns das machen“-Mentalität Ehrliche und klare Kommunikation Teamgeist und Zusammenhalt: „Einer für alle und alle für Einen“ Lösungsorientierte Arbeitsweise und Selbstständigkeit Motivation, Verantwortung in verschiedenen Bereichen zu übernehmen – sei es in technischen Innovationen, Marketing, Organisation, Teambuilding oder Coaching Engagement in Fachgruppen und Verbänden ist gerne gesehen Qualifikation 5 Jahre Berufserfahrung im IT-Bereich, idealerweise mit Schwerpunkt Information Security Mindestens 3 Jahre Beratungserfahrung in der Unternehmensberatung Kenntnisse in einem oder mehreren Bereichen der Cyber Security, z. B.: Security Standards & Frameworks (ISO 27001, NIST, BSI IT-Grundschutz) – auch im regulatorischen Kontext Risikomanagement für Informationssicherheit IT-Asset Management & IT Service Management Business Continuity & Notfallmanagement SIEM/SOC & Use-Case Design Security Awareness & Schwachstellenmanagement Netzwerksicherheit & Segmentierung Cloud Security Secure Software Development Security Incident Management Penetration Testing & Security Assessments Wünschenswert: Zertifizierungen wie CISSP, CISM, ISO 27001, GIAC, CompTIA o. ä. Branchenkenntnisse in Finance, Konzernindustrie, Öffentlichem Sektor oder Mittelstand Erfahrung in der Planung und Steuerung von Projekten Benefits Wir geben dir drei Gründe, warum JAMORIE genau der richtige Ort für dich ist: Ehrlich und fair auf allen Ebenen – „RealTalk“: Bei uns zählt nicht, welche Position du hast, sondern wer du bist. Integrität ist uns wichtig, und das wollen wir auf jeder Eb",
+      "skills": [
+        "Remote",
+        "IT Security"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/jamorie-consulting-gmbh/lead-consultant-cyber-security-berlin-425697",
+      "posted_at": "2027-01-01T17:00:48+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Unbefristeter arbeitsvertrag",
+          "berufserfahren"
+        ]
+      },
+      "fetched_at": "2027-01-02T01:08:12.381003+00:00"
+    },
+    {
+      "external_id": "senior-sales-manager-technischer-vertrieb-burghausen-175394",
+      "source": "arbeitnow",
+      "title": "(Senior) Sales Manager (m/w/d) - Technischer Vertrieb",
+      "company": "MY Humancapital GmbH",
+      "location": "Burghausen",
+      "is_remote": false,
+      "engagement_type": "freelance",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Im Auftrag unseres Partnerunternehmens in Burghausen suchen wir Sie zum nächstmöglichen Zeitpunkt als „ Sales Manager (m/w/d) – Technischer Vertrieb “. Aufgaben Als Sales Manager (m/w/d) betreuen und beraten Sie Kunden und Interessenten im technischen Umfeld im Süddeutschen Raum Sie sind verantwortlich für die aktive Neukundengewinnung – u. a. durch Messen, Netzwerke und Direktansprache Zudem entwickeln Sie Vertriebsstrategien weiter und bringen eigene Ideen ein Darüber hinaus steuern Sie den gesamten Vertriebsprozess im Außendienst In dieser Rolle arbeiten Sie eng mit Kunden zusammen und bauen langfristige Geschäftsbeziehungen auf Anforderungen Sie bringen idealerweise eine abgeschlossene technische Ausbildung, bspw. als Anlagenmechaniker (m/w/d), Industriemechaniker (m/w/d) oder ähnlichen mit Zudem bringen Sie einschlägige Erfahrung als Sales Manager (m/w/d), Mitarbeiter (m/w/d) im Vertriebsaußendienst oder der aktiven Kundenakquise mit Sie bringen eine ausgeprägte Kommunikationsstärke, sicheres Auftreten und Freude am Kundenkontakt und der Akquise mit Eine strukturierte, eigenständige und zuverlässige Arbeitsweise sowie Teamfähigkeit zeichnen Sie aus Verhandlungssicher Deutschkenntnisse sowie ein gültigen PKW-Führerschein runden Ihr Profil ab Benefits Flexibilität : Freuen Sie sich auf flexible Arbeitszeiten sowie anteilige Homeoffice-Möglichkeit Sicherheit : Sie erhalten einen unbefristeten Arbeitsvertrag im Rahmen der Direktvermittlung Onboarding : Ihre erfahrenen Kollegen stehen Ihnen während der Einarbeitung mit Rat und Tat zur Seite Entwicklung : Langfristige Jobmöglichkeit sowie zahlreiche Weiterbildungs- und Entwicklungsmöglichkeiten Vielseitigkeit : Freuen Sie sich aufspannende und abwechslungsreiche Tätigkeiten in einem dynamischen Umfeld Wir freuen uns auf Ihre Bewerbung! Senden Sie uns einfach Ihren Lebenslauf und Arbeitszeugnisse zu – auf ein Anschreiben können Sie gerne verzichten. Für Rückfragen steht Ihnen Simon Schneider gerne unter 089 954 287 11",
+      "skills": [
+        "Sales Engineer"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/senior-sales-manager-technischer-vertrieb-burghausen-175394",
+      "posted_at": "2027-01-01T17:31:01+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Unbefristeter arbeitsvertrag",
+          "teamleitung"
+        ]
+      },
+      "fetched_at": "2027-01-02T01:08:12.376759+00:00"
+    },
+    {
+      "external_id": "konstrukteur-maschinenbau-munich-41721",
+      "source": "arbeitnow",
+      "title": "Konstrukteur Maschinenbau (m/w/d)",
+      "company": "MY Humancapital GmbH",
+      "location": "Munich",
+      "is_remote": false,
+      "engagement_type": "freelance",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Im Auftrag unseres Partnerunternehmens in München suchen wir Sie zum nächstmöglichen Zeitpunkt als „Konstrukteur Maschinenbau (m/w/d)“. Aufgaben Als Konstrukteur Maschinenbau (m/w/d) entwickeln und konstruieren Sie elektromechanische Komponenten für Fahrzeuge unter Berücksichtigung technischer Anforderungen Zudem führen Sie Verstauuntersuchungen durch und prüfen die Integration elektromechanischer Komponenten in die Fahrzeugstruktur Darüber hinaus erstellen Sie normgerechte Fertigungszeichnungssätze einschließlich Einzelteilzeichnungen und Stücklisten Zusätzlich verwalten und aktualisieren Sie technische Zeichnungen und Konstruktionsunterlagen Dabei begleiten Sie die Fertigung von Prototypen und Serienbauteilen und unterstützen bei konstruktiven und fertigungstechnischen Fragestellungen Anforderungen Sie verfügen über ein abgeschlossenes Studium in Maschinenbau, Fahrzeugtechnik oder Feinwerktechnik oder eine Weiterbildung zum staatlich geprüften Techniker (m/w/d) mit entsprechender Berufserfahrung Sie bringen Erfahrung als Konstrukteur (m/w/d), Entwicklungsingenieur (m/w/d) oder Techniker Maschinenbautechnik (m/w/d) mit, insbesondere in der Entwicklung und Konstruktion nach militärischen Anforderungen Sie besitzen fundierte Kenntnisse in der Blechkonstruktion sowie in der Erstellung normgerechter Fertigungszeichnungssätze Zusätzlich beherrschen Sie eine der gängigen CAD-Software, idealerweise mit CREO und PTC Windchill, sicher Wichtig sind technisches Verständnis, Teamfähigkeit, eine strukturierte Arbeitsweise und eine offene, kommunikative Zusammenarbeit Benefits Work-Life-Balance : Hier erwarten Sie flexible Arbeitszeiten eine attraktive Bezahlung angelehnt an den IG-Metall Tarifvertrag Onboarding : Ihre erfahrenen Kollegen stehen Ihnen während der Einarbeitung mit Rat und Tat zur Seite Kantine : Freuen Sie sich auf täglich wechselnde Gerichte in der hauseigenen Kantine Entwicklung : Langfristige Jobmöglichkeit sowie zahlreiche Weiterbildungs- und Entwicklungsmögl",
+      "skills": [
+        "Development"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/konstrukteur-maschinenbau-munich-41721",
+      "posted_at": "2027-01-01T17:31:02+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Unbefristeter arbeitsvertrag",
+          "berufserfahren"
+        ]
+      },
+      "fetched_at": "2027-01-02T01:08:12.372392+00:00"
+    },
+    {
+      "external_id": "technischer-redakteur-munich-484698",
+      "source": "arbeitnow",
+      "title": "Technischer Redakteur (m/w/d)",
+      "company": "MY Humancapital GmbH",
+      "location": "Munich",
+      "is_remote": false,
+      "engagement_type": "freelance",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Für unser Partnerunternehmen in München suchen wir Sie zum nächstmöglichen Zeitpunkt als Technischer Redakteur (m/w/d) . Es erwartet Sie ein engagiertes Team mit spannenden Projekten und einer langfristigen Perspektive. Aufgaben Als Technischer Redakteur (m/w/d) erstellen und pflegen Sie Ersatzteildokumentationen nach gängigen Standards Dabei erstellen Sie technische Illustrationen für die Ersatzteildokumentation Dabei sichten und werten Sie technische Zeichnungen, Stücklisten und Herstellerunterlagen aus Die Prüfung und Qualitätssicherung erstellter Dokumentationen liegt in Ihrer Hand Darüber hinaus stimmen Sie sich bei Teilaufgaben mit relevanten Schnittstellen innerhalb und außerhalb des Teams ab Anforderungen Sie haben ein technisches Studium oder eine technische Ausbildung, wie Technischer Redakteur (m/w/d), Maschinenbauingenieur (m/w/d) oder Elektrotechniker (m/w/d) Idealerweise haben Sie bereits Erfahrung als Technischer Redakteur (m/w/d) oder in der Ersatzteildokumentation gesammelt Sie sind vertraut mit Programmen zur Erstellung technischer Illustrationen und Ersatzteilkataloge Sichere Deutsch- sowie gute Englischkenntnisse runden Ihr Profil ab Technisches Verständnis, eine sorgfältige Arbeitsweise und Organisationsgeschick zeichnen Sie aus Benefits Work-Life-Balance : Freuen Sie sich auf flexible Arbeitszeiten im Gleitzeitmodell Sicherheit : Langfristige Jobmöglichkeit bei einem krisensicheren Arbeitgeber Entwicklung : Firmenintern gibt es zahlreiche Weiterbildungs- und Entwicklungsmöglichkeiten Vielseitigkeit : Freuen Sie sich aufspannende und abwechslungsreiche Tätigkeiten in einem dynamischen Umfeld Teamspirit : Sie erwarten flache Hierarchien, kurze Entscheidungswege sowie eine wertschätzende Zusammenarbeit Wir freuen uns auf Ihre Bewerbung! Senden Sie uns einfach Ihren Lebenslauf und Arbeitszeugnisse zu – auf ein Anschreiben können Sie gerne verzichten. Für Rückfragen steht Ihnen Simon Schneider gerne unter 089 954 287 111 zur Verfügung. Find more Eng",
+      "skills": [
+        "Technical Documentation"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/technischer-redakteur-munich-484698",
+      "posted_at": "2027-01-01T17:31:02+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Unbefristeter arbeitsvertrag",
+          "berufserfahren"
+        ]
+      },
+      "fetched_at": "2027-01-02T01:08:12.368090+00:00"
+    },
+    {
+      "external_id": "sales-manager-im-aussendienst-100-remote-stuttgart-335741",
+      "source": "arbeitnow",
+      "title": "Sales Manager im Außendienst (m/w/d) 100% Remote",
+      "company": "MY Humancapital GmbH",
+      "location": "Stuttgart",
+      "is_remote": false,
+      "engagement_type": "freelance",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Im Auftrag unseres Partnerunternehmens suchen wir Sie zum nächstmöglichen Zeitpunkt als „ Sales Manager (m/w/d) – Technischer Vertrieb “. Aufgaben Als Vertriebsmitarbeiter (m/w/d) im Außendienst betreuen und beraten Sie Kunden und Interessenten im technischen Umfeld im Raum Karlsruhe, Ulm oder Stuttgart Sie sind verantwortlich für die aktive Neukundengewinnung – u. a. durch Messen, Netzwerke und Direktansprache Zudem entwickeln Sie Vertriebsstrategien weiter und bringen eigene Ideen ein Darüber hinaus steuern Sie den gesamten Vertriebsprozess im Außendienst in der Region Baden-Württemberg In dieser Rolle arbeiten Sie eng mit Kunden zusammen und bauen langfristige Geschäftsbeziehungen auf Anforderungen Sie bringen idealerweise eine abgeschlossene technische Ausbildung, bspw. als Anlagenmechaniker (m/w/d), Industriemechaniker (m/w/d) oder ähnlichen mit Zudem verfügen Sie bereits über einschlägige Erfahrung im Vertriebsaußendienst Sie bringen eine ausgeprägte Kommunikationsstärke, sicheres Auftreten und Freude am Kundenkontakt mit Eine strukturierte, eigenständige und zuverlässige Arbeitsweise sowie Teamfähigkeit zeichnen Sie aus Verhandlungssicher Deutschkenntnisse, ein gültigen PKW-Führerschein sowie die Bereitschaft überwiegend im Außendienst zu arbeiten runden Ihr Profil ab Benefits Flexibilität : Freuen Sie sich auf flexible Arbeitszeiten sowie 100% Remote Möglichkeit (Wohnort Nähe im Raum Karlsruhe, Ulm oder Stuttgart muss gegeben sein) Sicherheit : Sie erhalten einen unbefristeten Arbeitsvertrag im Rahmen der Direktvermittlung Onboarding : Ihre erfahrenen Kollegen stehen Ihnen während der Einarbeitung mit Rat und Tat zur Seite Entwicklung : Langfristige Jobmöglichkeit sowie zahlreiche Weiterbildungs- und Entwicklungsmöglichkeiten Vielseitigkeit : Freuen Sie sich aufspannende und abwechslungsreiche Tätigkeiten in einem dynamischen Umfeld Wir freuen uns auf Ihre Bewerbung! Senden Sie uns einfach Ihren Lebenslauf und Arbeitszeugnisse zu – auf ein Anschreiben können",
+      "skills": [
+        "Sales Engineer"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/sales-manager-im-aussendienst-100-remote-stuttgart-335741",
+      "posted_at": "2027-01-01T17:31:02+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Unbefristeter arbeitsvertrag",
+          "berufserfahren"
+        ]
+      },
+      "fetched_at": "2027-01-02T01:08:12.184483+00:00"
+    },
+    {
+      "external_id": "hse-manager-munich-63818",
+      "source": "arbeitnow",
+      "title": "HSE Manager (m/w/d)",
+      "company": "MY Humancapital GmbH",
+      "location": "Munich",
+      "is_remote": false,
+      "engagement_type": "freelance",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Für unser Partnerunternehmen im Münchner Süden suchen wir Sie zum nächstmöglichen Zeitpunkt in Direktvermittlung als HSE Manager (m/w/d) . Sie erwartet ein engagiertes Team, das gemeinsam an einer sichereren und nachhaltigeren Arbeitswelt arbeitet. Aufgaben Als HSE Manager (m/w/d) verantworten Sie den Aufbau und die Weiterentwicklung des HSE-Systems Zusätzlich prüfen Sie die Einhaltung gesetzlicher Vorschriften und verfolgen aktuelle Änderungen Darüber hinaus planen Sie interne Prüfungen und begleiten externe Zertifizierungsverfahren Zudem verankern Sie Arbeitssicherheit und Umweltschutz in bestehenden Unternehmensabläufen Außerdem fördern Sie eine starke Sicherheitskultur durch gezielte Beratung der Fach- und Führungsebene Anforderungen Sie verfügen über ein technisches oder naturwissenschaftliches Studium oder eine Qualifikation als Fachkraft für Arbeitssicherheit (m/w/d) Erste oder mehrjährige Berufserfahrung als HSE Manager (m/w/d) oder in einer ähnlichen Rolle ist von Vorteil Sie kennen gängige Normen und Managementsysteme im Bereich Arbeitssicherheit und Umweltmanagement Gute Deutsch- und Englischkenntnisse bringen Sie mit Eine strukturierte Arbeitsweise, Kommunikationsstärke und analytisches Denken runden Ihr Profil ab Benefits Direktvermittlung : Wir vermitteln Sie direkt und unbefristet zu unserem Partnerunternehmen Work-Life-Balance : Eine gesunde Work-Life-Balance wird großgeschrieben, sodass Sie sich auf flexible Arbeitszeiten freuen können Teamkultur : Sie arbeiten in einem wertschätzenden Umfeld mit kurzen Entscheidungswegen Arbeitsausstattung : Moderne Räumlichkeiten und zeitgemäße technische Mittel erwarten Sie Wachstum : Verantwortungsvolle Aufgaben und vielfältige Möglichkeiten zur fachlichen Weiterentwicklung Wir freuen uns auf Ihre Bewerbung! Senden Sie uns einfach Ihren Lebenslauf und Arbeitszeugnisse zu – auf ein Anschreiben können Sie gerne verzichten. Für Rückfragen steht Ihnen Simon Schneider gerne unter 089 954 287 111 zur Verfügung. Find J",
+      "skills": [
+        "Engineering"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/hse-manager-munich-63818",
+      "posted_at": "2027-01-01T17:31:03+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Unbefristeter arbeitsvertrag",
+          "teamleitung"
+        ]
+      },
+      "fetched_at": "2027-01-02T01:08:12.179125+00:00"
+    },
+    {
+      "external_id": "174379",
+      "source": "jobicy",
+      "title": "Scientific Solutions Consultant",
+      "company": "Sapio Sciences",
+      "location": "USA",
+      "is_remote": true,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "About Sapio Sciences Sapio Sciences is on a mission to accelerate scientific drug discovery and high-throughput clinical and diagnostics for our clients and partners. The Sapio team consists of expert and highly collaborative scientists, software developers, and professionals passionate about providing a best-in-class lab informatics platform and industry-specific solutions. Sapio is one of the few software providers to offer a truly unified and highly configurable lab informatics platform and a broad suite of purpose-built solutions. The Sapio platform makes it easy for scientists, laboratory, and bio/informatics professionals to streamline and manage their end-to-end laboratory operations, from instrument data integration to workflow and experiment setup to sample and materials management, data management, and scientific data analysis and reporting. Working at Sapio At Sapio, we’re not just building lab informatics solutions. We’re creating tools made for the scientist and motivated to make the world a better place. We understand that lab informatics is about more than managing data or connecting workflows. It’s about making life easier for the scientist and making scientific progress faster for everyone. Our platform delivers the levels of configurability, usability and insight that scientists have only ever dreamed of. We’re a team of scientists, developers and innovators who question convention and stay focused on what matters most - advancing drug discovery science. We challenge the status quo and respond to the needs at the heart of science with powerful solutions that are simple to use, effortless to evolve and downright easy to love. As part of the Sapio team, you’ll work in a collaborative and forward-thinking environment where your ideas are valued, your growth matters and your work makes a difference. We’re proud to partner with leading labs around the world, from ambitious start-ups to global organisations, who trust Sapio to support discovery, developm",
+      "skills": [
+        "Sales"
+      ],
+      "url": "https://jobicy.com/jobs/174379-scientific-solutions-consultant",
+      "posted_at": "2027-01-01T19:52:49+00:00",
+      "raw_metadata": {
+        "jobType": [
+          "Full-Time"
+        ],
+        "jobLevel": "Any"
+      },
+      "fetched_at": "2027-01-02T01:08:12.174794+00:00"
+    },
+    {
+      "external_id": "sales-manager-technischer-vertrieb-munich-423827",
+      "source": "arbeitnow",
+      "title": "Sales Manager (m/w/d) - Technischer Vertrieb",
+      "company": "MY Humancapital GmbH",
+      "location": "Munich",
+      "is_remote": false,
+      "engagement_type": "freelance",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Im Auftrag unseres Partnerunternehmens im Raum München suchen wir Sie zum nächstmöglichen Zeitpunkt als „ Sales Manager (m/w/d) – Technischer Vertrieb “. Aufgaben Als Vertriebsmitarbeiter (m/w/d) im Außendienst betreuen und beraten Sie Kunden und Interessenten im technischen Umfeld im Raum München Sie sind verantwortlich für die aktive Neukundengewinnung – u. a. durch Messen, Netzwerke und Direktansprache Zudem entwickeln Sie Vertriebsstrategien weiter und bringen eigene Ideen ein Darüber hinaus steuern Sie den gesamten Vertriebsprozess im Außendienst in der Region München In dieser Rolle arbeiten Sie eng mit Kunden zusammen und bauen langfristige Geschäftsbeziehungen auf Anforderungen Sie verfügen bereits über einschlägige Erfahrung im Vertriebsaußendienst - idealerweise im technischen Bereich Zudem bringen idealerweise eine abgeschlossene technische Ausbildung, bspw. als Anlagenmechaniker (m/w/d), Industriemechaniker (m/w/d) oder ähnlichen mit Sie bringen eine ausgeprägte Kommunikationsstärke, sicheres Auftreten und Freude am Kundenkontakt mit Eine strukturierte, eigenständige und zuverlässige Arbeitsweise sowie Teamfähigkeit zeichnen Sie aus Verhandlungssicher Deutschkenntnisse, ein gültigen PKW-Führerschein sowie die Bereitschaft überwiegend im Außendienst zu arbeiten runden Ihr Profil ab Sie finden das Stellenprofil interessant? Dann freuen wir uns auf Ihre Bewerbung. Senden Sie uns einfach Ihren Lebenslauf und Ihre Zeugnisse zu - auf ein Anschreiben können Sie gerne verzichten. Für Rückfragen steht Ihnen Kaan Akdemir gerne unter 089 954 287 109 zur Verfügung. Benefits Flexibilität : Freuen Sie sich auf flexible Arbeitszeiten sowie 100% Remote Möglichkeit (Wohnort Nähe zu München muss gegeben sein) Sicherheit : Sie erhalten einen unbefristeten Arbeitsvertrag im Rahmen der Direktvermittlung Onboarding : Ihre erfahrenen Kollegen stehen Ihnen während der Einarbeitung mit Rat und Tat zur Seite Entwicklung : Langfristige Jobmöglichkeit sowie zahlreiche Weiterbildung",
+      "skills": [
+        "Sales Engineer"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/sales-manager-technischer-vertrieb-munich-423827",
+      "posted_at": "2027-01-01T17:31:03+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Unbefristeter arbeitsvertrag",
+          "teamleitung"
+        ]
+      },
+      "fetched_at": "2027-01-02T01:08:12.172980+00:00"
+    },
+    {
+      "external_id": "174380",
+      "source": "jobicy",
+      "title": "Business process, SOX Manager/Senior Manager and AI Specialist - Contractor",
+      "company": "Fieldguide",
+      "location": "USA",
+      "is_remote": true,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": "USD",
+      "description": "About Us Fieldguide is establishing a new state of trust for global commerce and capital markets by augmenting the work of assurance and audit practitioners with AI agents. The value we bring firms: Expertise, amplified. We are headquarteredbased in San Francisco and operate globally and have raised over $125M+ in venture funding from top Silicon Valley investors to accomplish our ambitious vision, including Goldman Sachs, Bessemer Venture Partners, 8VC, Floodgate, Y Combinator, Justin Kan, Elad Gil, and more. We are the leading transformation partner for agentic audit and advisory with more than 50% of the top 100 CPA firms as customers, including several Big 4, and an industry-leading NPS to match. We save up to 75% of time on manual tasks and unlock over 4x capacity for audit practitioners, helping provide the work-life balance that is rare in the profession. Fieldguide's trajectory matches where later-stage vertical AI leaders were at this point in their journey, and you'd be joining early enough to have a meaningful impact. Fieldguide values diversity, both in backgrounds and in experiences to help build the future of audit and advisory. We are deliberate in preserving a winning culture with our FFLOWI values - Fearless, Fast, Lovable, Owners, Win-Win, Inclusive - providing space for teammates to do their career’s best work through a tightly knit support network. If you want to shape the most important shift in how commerce and capital markets establish trust, alongside world-class teammates, Fieldguide would love to build with you. About the Engagement We are seeking an experienced SOX and internal controls practitioner for a paid, short-term contract engagement. This is not a full-time role (at this time). Over an initial engagement of 8–12 weeks, with the potential to extend, you will work directly with a small, cross-functional group of subject-matter experts, AI engineers, and product partners. You’ll help translate real-world SOX testing judgment into rel",
+      "skills": [
+        "Legal & Compliance"
+      ],
+      "url": "https://jobicy.com/jobs/174380-business-process-sox-manager-senior-manager-and-ai-specialist-contractor",
+      "posted_at": "2027-01-01T19:52:50+00:00",
+      "raw_metadata": {
+        "jobType": [
+          "Contract"
+        ],
+        "jobLevel": "Senior"
+      },
+      "fetched_at": "2027-01-02T01:08:12.168429+00:00"
+    },
+    {
+      "external_id": "personalreferent-hr-administration-arbeitnehmeruberlassung-munich-185885",
+      "source": "arbeitnow",
+      "title": "Personalreferent HR Administration & Arbeitnehmerüberlassung (m/w/d)",
+      "company": "MY Humancapital GmbH",
+      "location": "Munich",
+      "is_remote": false,
+      "engagement_type": "freelance",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Im Auftrag unseres Partnerunternehmens in München suchen wir Sie zum nächstmöglichen Zeitpunkt als „Personalreferent (m/w/d)“. Aufgaben Sie betreuen personaladministrative Prozesse über den gesamten Employee Lifecycle – von der Einstellung bis zum Austritt Sie begleiten personelle Einzelmaßnahmen, erstellen arbeitsrechtliche Dokumente und arbeiten vertrauensvoll mit Führungskräften, Betriebsrat und internen Schnittstellen zusammen Darüber hinaus übernehmen Sie die Betreuung der Arbeitnehmerüberlassung sowie weiterer administrativer HR-Themen Sie beraten Mitarbeitende und Führungskräfte zu personalrelevanten Themen und koordinieren verschiedene Maßnahmen Zusätzlich wirken Sie an HR-Projekten mit und unterstützen die kontinuierliche Optimierung administrativer Personalprozesse Anforderungen Grundlage bildet eine Ausbildung als Personaldienstleistungskaufmann (m/w/d), Industriekaufmann (m/w/d), Kaufmann für Büromanagement (m/w/d) mit HR-Weiterbildung oder eine vergleichbare Qualifikation Sie bringen Sie einschlägige Berufserfahrung als Personalreferent (m/w/d), HR Specialist (m/w/d), Personalsachbearbeiter (m/w/d) oder HR Generalist (m/w/d) mit, insbesondere im Bereich Arbeitnehmerüberlassung und Personaladministration Sie verfügen über fundierte Kenntnisse im Arbeits-, Tarif-, Sozial- und Betriebsverfassungsrecht sowie im Bereich der Arbeitnehmerüberlassung Zusätzlich sind gute Kenntnisse in SAP HCM und MS Office sowie Erfahrungen im Vertrags- und Personalmanagement erforderlich Wichtig sind Kommunikationsstärke, Organisationsgeschick, Diskretion sowie eine strukturierte und eigenverantwortliche Arbeitsweise Benefits Flexibilität : Freuen Sie sich auf flexible Arbeitszeiten im Gleitzeitmodell Onboarding : Ihre erfahrenen Kollegen stehen Ihnen während der Einarbeitung mit Rat und Tat zur Seite Gesundheit : Ergonomische Arbeitsplätze sowie zahlreiche Sport- und Gesundheitsangebote sorgen dafür, dass Sie sich rundum wohlfühlen Entwicklung : Firmenintern gibt es zahlreich",
+      "skills": [
+        "Personnel Specialist"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/personalreferent-hr-administration-arbeitnehmeruberlassung-munich-185885",
+      "posted_at": "2027-01-01T17:31:03+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Unbefristeter arbeitsvertrag",
+          "berufserfahren"
+        ]
+      },
+      "fetched_at": "2027-01-02T01:08:12.166760+00:00"
+    },
+    {
+      "external_id": "174384",
+      "source": "jobicy",
+      "title": "Strategic Account Manager, Contract Services - CRO & CDMO (US EST based)",
+      "company": "Sapio Sciences",
+      "location": "USA",
+      "is_remote": true,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": "USD",
+      "description": "About Sapio Sciences Sapio Sciences is on a mission to accelerate scientific drug discovery and high-throughput clinical and diagnostics for our clients and partners. The Sapio team consists of expert and highly collaborative scientists, software developers, and professionals passionate about providing a best-in-class lab informatics platform and industry-specific solutions. Sapio is one of the few software providers to offer a truly unified and highly configurable lab informatics platform and a broad suite of purpose-built solutions. The Sapio platform makes it easy for scientists, laboratory, and bio/informatics professionals to streamline and manage their end-to-end laboratory operations, from instrument data integration to workflow and experiment setup to sample and materials management, data management, and scientific data analysis and reporting. Working at Sapio At Sapio, we’re not just building lab informatics solutions. We’re creating tools made for the scientist and motivated to make the world a better place. We understand that lab informatics is about more than managing data or connecting workflows. It’s about making life easier for the scientist and making scientific progress faster for everyone. Our platform delivers the levels of configurability, usability and insight that scientists have only ever dreamed of. We’re a team of scientists, developers and innovators who question convention and stay focused on what matters most - advancing drug discovery science. We challenge the status quo and respond to the needs at the heart of science with powerful solutions that are simple to use, effortless to evolve and downright easy to love. As part of the Sapio team, you’ll work in a collaborative and forward-thinking environment where your ideas are valued, your growth matters and your work makes a difference. We’re proud to partner with leading labs around the world, from ambitious start-ups to global organisations, who trust Sapio to support discovery, developm",
+      "skills": [
+        "Sales"
+      ],
+      "url": "https://jobicy.com/jobs/174384-strategic-account-manager-contract-services-cro-cdmo-us-est-based",
+      "posted_at": "2027-01-01T19:52:55+00:00",
+      "raw_metadata": {
+        "jobType": [
+          "Full-Time"
+        ],
+        "jobLevel": "Senior"
+      },
+      "fetched_at": "2027-01-02T01:08:12.162456+00:00"
+    },
+    {
+      "external_id": "rams-manager-bonn-426676",
+      "source": "arbeitnow",
+      "title": "RAMS-Manager (m/w/d)",
+      "company": "MY Humancapital GmbH",
+      "location": "Bonn",
+      "is_remote": false,
+      "engagement_type": "freelance",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Für unser Partnerunternehmen in Bonn suchen wir Sie zum nächstmöglichen Zeitpunkt als RAMS-Manager (m/w/d) . Es erwartet Sie eine verantwortungsvolle Fachrolle in einem kollegialen Team mit spannenden Projekten. Aufgaben Als RAMS-Manager (m/w/d) übernehmen Sie Verantwortung für Sicherheits- und Zuverlässigkeitsthemen in anspruchsvollen technischen Projekten Dabei erarbeiten Sie inhaltliche Anforderungen und Spezifikationen für die Projekte unseres Partnerunternehmens Sie vertreten Interessen in einschlägigen Fachgremien und bringen sich in die Standardisierung ein Die Begleitung von Auftragnehmern bei der Einhaltung geltender Normen und Regelwerke gehört ebenso zu Ihrem Alltag Darüber hinaus führen Sie Nachweisbewertungen durch und bringen sich aktiv in technische Prüfprozesse ein Anforderungen Sie haben ein natur- oder ingenieurwissenschaftliches Studium abgeschlossen, wie Ingenieur Physik (m/w/d), Ingenieur Luft- und Raumfahrttechnik (m/w/d) oder Ingenieur Sicherheitstechnik (m/w/d) Idealerweise haben Sie bereits Erfahrung als Safety Engineer (m/w/d) oder Qualitätssicherungsmanager (m/w/d) gesammelt Kenntnisse im RAMS-Management sowie in der Anwendung gängiger Regelwerke sind von Vorteil Sehr gute Deutsch- und Englischkenntnisse runden Ihr Profil ab Eigenverantwortliches Arbeiten, Teamfähigkeit und ausgeprägte Kommunikationsstärke zeichnen Sie aus Benefits Work-Life-Balance : Freuen Sie sich auf geregelte Arbeitszeiten im Gleitzeitmodell Sicherheit : Profitieren Sie von einem krisensicheren Arbeitsumfeld Positive Arbeitsatmosphäre : Sympathische Kollegen, wertschätzendes Miteinander und kurze Entscheidungswege Weiterbildung : Regelmäßige fachliche und persönliche Weiterbildungen zur kontinuierlichen Qualifizierung Wir freuen uns auf Ihre Bewerbung! Senden Sie uns einfach Ihren Lebenslauf und Arbeitszeugnisse zu – auf ein Anschreiben können Sie gerne verzichten. Für Rückfragen steht Ihnen Simon Schneider gerne unter 089 954 287 111 zur Verfügung. Find Jobs in Germa",
+      "skills": [
+        "Quality Management"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/rams-manager-bonn-426676",
+      "posted_at": "2027-01-01T17:31:03+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Unbefristeter arbeitsvertrag",
+          "teamleitung"
+        ]
+      },
+      "fetched_at": "2027-01-02T01:08:12.147643+00:00"
+    },
+    {
+      "external_id": "174388",
+      "source": "jobicy",
+      "title": "Associate Media Relations Director",
+      "company": "Walker Sands",
+      "location": "USA",
+      "is_remote": true,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": "USD",
+      "description": "Walker Sands is one of the fastest-growing integrated B2B marketing agencies in the world. We are looking for a high-impact Associate Media Relations Director to help fuel that continued growth. The starting salary for this role is expected to be between $85,000 and $106,000 per year. As an agency, we exist to accelerate growth — for our clients, our people and the B2B industry. We partner with B2B technology and services companies, from high-growth Silicon Valley businesses to global Fortune 500 brands, to drive meaningful business results. We’re looking for an experienced national media relations leader who knows what it takes to secure meaningful coverage for complex B2B companies. You’ll bring established relationships with national business and technology journalists, a proven track record of securing Tier 1 media opportunities, and the ability to turn challenging client narratives into compelling stories. This is a hands-on role where you’ll personally drive high-impact media opportunities, develop and execute proactive earned media strategies, and manage and coach Media Relations Managers. You’ll also serve as a strategic partner to our PR account teams, contribute to new business opportunities, and help strengthen our national media relations capabilities as the media landscape continues to evolve. What You Will Do (Responsibilities): National Media Relations Develop and execute proactive media strategies that translate complex B2B topics into compelling stories for national business, technology and broadcast outlets. Personally lead high-priority media outreach to secure Tier 1 coverage and other meaningful media opportunities. Identify new story angles, anticipate media trends and adapt strategies to improve client results. Provide strategic media counsel and prepare executives for high-value media opportunities. Team Leadership Directly manage, coach and develop Media Relations Managers, providing feedback and accountability for performance. Guide media s",
+      "skills": [
+        "Marketing & Sales"
+      ],
+      "url": "https://jobicy.com/jobs/174388-associate-media-relations-director",
+      "posted_at": "2027-01-01T20:40:40+00:00",
+      "raw_metadata": {
+        "jobType": [
+          "Full-Time"
+        ],
+        "jobLevel": "Director"
+      },
+      "fetched_at": "2027-01-02T01:08:12.143215+00:00"
+    },
+    {
+      "external_id": "prozessingenieur-pfaffenhofen-an-der-ilm-458583",
+      "source": "arbeitnow",
+      "title": "Prozessingenieur (m/w/d)",
+      "company": "MY Humancapital GmbH",
+      "location": "Pfaffenhofen an der Ilm",
+      "is_remote": false,
+      "engagement_type": "freelance",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Für unser Partnerunternehmen in Pfaffenhofen an der Ilm suchen wir Sie zum nächstmöglichen Zeitpunkt als Prozessingenieur (m/w/d) . Sie erwartet ein engagiertes Team mit kurzen Wegen und echter Gestaltungsmöglichkeit. Aufgaben Als Prozessingenieur (m/w/d) verbessern Sie laufende Fertigungsabläufe und entwickeln diese weiter Zusätzlich erstellen und aktualisieren Sie technische Arbeitsunterlagen und Prozessvorgaben Darüber hinaus begleiten Sie die Einführung neuer Technologien in den Produktionsbetrieb Außerdem planen und betreuen Sie Produktionsmittel und verantworten deren Verfügbarkeit Dabei wirken Sie an Investitionsvorhaben mit und koordinieren sich mit angrenzenden Fachbereichen Anforderungen Sie haben ein abgeschlossenes Ingenieurstudium, z. B. Elektrotechnik (m/w/d), Mechatronik (m/w/d) oder Produktionstechnik (m/w/d), oder eine technische Ausbildung mit Berufserfahrung Erste oder weiterführende Erfahrung als Prozessingenieur (m/w/d) ist willkommen MS Office beherrschen Sie sicher und arbeiten sich zügig in technische Umgebungen ein Gute Deutsch- und Englischkenntnisse erleichtern Ihnen die tägliche Arbeit Eine sorgfältige, lösungsorientierte Arbeitsweise und Freude an Teamarbeit runden Ihr Profil ab Benefits Unbefristeter Arbeitsvertrag : Das Team sucht langfristige Verstärkung Work-Life-Balance : Eine gesunde Work-Life-Balance wird großgeschrieben, sodass Sie sich auf flexible Arbeitszeiten freuen können Flache Hierarchien : Dank flacher Hierarchien und kurzer Entscheidungswege bringen Sie Ihre Ideen schnell ein und gestalten aktiv mit Abwechslung : Begleiten Sie verschiedene spannende Projekte mit abwechslungsreichen Aufgaben Positive Arbeitsatmosphäre : Sie erwartet ein sympathisches Team mit flachen Hierarchien und einer Du-Kultur Wir freuen uns auf Ihre Bewerbung! Senden Sie uns einfach Ihren Lebenslauf und Arbeitszeugnisse zu – auf ein Anschreiben können Sie gerne verzichten. Für Rückfragen steht Ihnen Simon Schneider gerne unter 089 954 287 111 zur Ve",
+      "skills": [
+        "Process Engineering"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/prozessingenieur-pfaffenhofen-an-der-ilm-458583",
+      "posted_at": "2027-01-01T18:00:38+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Unbefristeter arbeitsvertrag",
+          "berufserfahren"
+        ]
+      },
+      "fetched_at": "2027-01-02T01:08:12.141340+00:00"
+    },
+    {
+      "external_id": "174392",
+      "source": "jobicy",
+      "title": "Associate General Counsel",
+      "company": "Pair Team",
+      "location": "USA",
+      "is_remote": true,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": "USD",
+      "description": "About Pair Team Pair Team is a public benefit company reimagining care for the safety net. As an AI-enabled medical group for Medicaid and Medicare, we deliver medical, behavioral, and social care by integrating shelters, pantries and other community-based organizations into our whole-person model. As California’s largest complex care provider, we’ve proven our impact to reduce avoidable emergency care, including a 52% and 26% reduction in ER visits and hospitalizations respectively. Once scaled nationally, our approach would save tax payers $150B per year. With our years of experience and vast data collected, we are now building an AI platform that embeds social work agents across the safety net to truly unify our fragmented healthcare and welfare system. By scaling our country’s frontline medical and social services workforce, we aim to bring high-touch care to everyone. At Pair Team, we’re not just delivering care—we’re transforming it. We’re building a future where high-touch, community-driven care is accessible to everyone, especially the most underserved. Forbes: For Pair Team, Accessibility Is About Delivering Healthcare To Those Who Need It The Most TechCrunch: Building for Medicaid’s regulatory moment with Neil Batlivala from Pair Team Journal of General Internal Medicine: A Novel Intervention for Medicaid Beneficiaries with Complex Needs About the Opportunity Pair Team is hiring its second lawyer. As Associate General Counsel, you’ll work directly with our Head of Legal to build the legal function at a healthcare company that serves some of the most complex, highest-need patients, and you’ll shape how we scale. Growing in this space means working through telehealth regulation, Medicaid and Medicare program requirements, privacy and data use, payer and provider contracting, and state-by-state licensure and operating rules. The questions are new, the rules are shifting, and the answers don’t sit in a playbook. At a company our size, you won’t be a specialist",
+      "skills": [
+        "Legal & Compliance"
+      ],
+      "url": "https://jobicy.com/jobs/174392-associate-general-counsel",
+      "posted_at": "2027-01-01T20:40:42+00:00",
+      "raw_metadata": {
+        "jobType": [
+          "Full-Time"
+        ],
+        "jobLevel": "Director"
+      },
+      "fetched_at": "2027-01-02T01:08:12.137305+00:00"
+    },
+    {
+      "external_id": "softwareentwickler-embedded-systems-dresden-63811",
+      "source": "arbeitnow",
+      "title": "Softwareentwickler Embedded Systems (m/w/d)",
+      "company": "MY Humancapital GmbH",
+      "location": "Dresden",
+      "is_remote": false,
+      "engagement_type": "freelance",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Für unser Partnerunternehmen in Dresden suchen wir Sie zum nächstmöglichen Zeitpunkt als Softwareentwickler Embedded Systems (m/w/d) . Es erwartet Sie ein engagiertes Team, das Ihre Ideen schätzt und gemeinsam an innovativen Projekten wächst. Aufgaben Als Softwareentwickler Embedded Systems (m/w/d) entwickeln und bewerten Sie Architekturen für komplexe, verteilte Softwaresysteme Dabei gestalten Sie modulare Softwarebausteine und Schnittstellen, die den Aufbau skalierbarer Systeme ermöglichen Sie entwerfen verteilte Systemknoten auf Grundlage gängiger Betriebssystemarchitekturen, einschließlich Echtzeitsystemen Die Umsetzung von Kommunikationsstandards auf verschiedenen Hardware-Architekturen liegt in Ihrer Hand Darüber hinaus bringen Sie Ihre Ideen in Entwicklungsprojekte ein und arbeiten mit Partnern zusammen Anforderungen Sie haben ein Studium in Informatik, Informationssystemtechnik oder Elektrotechnik, wie Informatiker (m/w/d), Informationssystemtechniker (m/w/d) oder Elektroingenieur (m/w/d) Idealerweise haben Sie bereits Erfahrung als Softwareentwickler (m/w/d) oder Embedded-Systems-Entwickler (m/w/d) gesammelt Sie bringen Kenntnisse in gängigen Programmiersprachen wie Python oder C/C++ sowie in netzwerkbasierter Kommunikation mit Kenntnisse in Linux und Echtzeitsystemen sind von Vorteil Eine strukturierte, analytische Arbeitsweise und Freude an der Teamarbeit zeichnen Sie aus Benefits Work-Life-Balance : Freuen Sie sich auf flexible Arbeitszeiten mit einer anteiligen Homeoffice-Möglichkeit Sicherheit : Langfristige Jobmöglichkeit in einer krisensicheren Branche Weiterentwicklung : Zahlreiche Weiterbildungs- und Entwicklungsmöglichkeiten Vielseitigkeit : Freuen Sie sich aufspannende und abwechslungsreiche Tätigkeiten in einem dynamischen Umfeld Wir freuen uns auf Ihre Bewerbung! Senden Sie uns einfach Ihren Lebenslauf und Arbeitszeugnisse zu – auf ein Anschreiben können Sie gerne verzichten. Für Rückfragen steht Ihnen Kaan Akdemir gerne unter 089 954 287 109 z",
+      "skills": [
+        "Embedded Systems",
+        "Firmware Development"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/softwareentwickler-embedded-systems-dresden-63811",
+      "posted_at": "2027-01-01T18:00:39+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Unbefristeter arbeitsvertrag",
+          "berufserfahren"
+        ]
+      },
+      "fetched_at": "2027-01-02T01:08:12.135646+00:00"
+    },
+    {
+      "external_id": "174394",
+      "source": "jobicy",
+      "title": "GTM Engineer",
+      "company": "Walker Sands",
+      "location": "USA",
+      "is_remote": true,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": "USD",
+      "description": "Walker Sands is one of the fastest-growing integrated B2B marketing agencies in the world. We are looking for a high-impact Events Marketing Manager to help fuel that continued growth. Total compensation for this role is expected to be between $80,000-$100,000. Walker Sands is one of the fastest-growing integrated B2B marketing agencies in the world. We are looking for a high-impact GTM Engineer to help fuel that continued growth. As an agency, we exist to accelerate growth—for our clients, our people and the B2B industry. We partner with B2B technology and services companies, from high-growth Silicon Valley businesses to global Fortune 500 brands, to drive meaningful business results. At Walker Sands, curiosity sparks new ideas, collaboration makes the work stronger, and people are at the center of everything we do. Our GTM Engineers transform strategy into execution. Working on our Corporate Integrated Marketing team, you’ll design, build, and optimize the systems, automations, and data infrastructure that power our organizational growth. You’ll combine technical expertise, systems thinking, and problem-solving to create scalable solutions that improve efficiency, strengthen data quality, and drive measurable business outcomes. What You Will Do (Responsibilities): Design, build, and optimize GTM workflows, automations, integrations, CRM architecture, and connected data systems that enable reliable, scalable growth. Build and optimize enrichment, segmentation, routing, scoring, and lifecycle automation that enable scalable revenue operations. Monitor system health, troubleshoot technical challenges, and continuously improve automation, data quality, governance and platform performance. Collaborate with cross-functional specialists, including Paid Media, Content, and Sales, to deliver cohesive solutions and exceptional outcomes. Contribute to the evolution of Walker Sands methodologies, technical standards, best practices, and reusable solution frameworks as we cont",
+      "skills": [
+        "Marketing & Sales"
+      ],
+      "url": "https://jobicy.com/jobs/174394-gtm-engineer",
+      "posted_at": "2027-01-01T20:40:45+00:00",
+      "raw_metadata": {
+        "jobType": [
+          "Full-Time"
+        ],
+        "jobLevel": "Any"
+      },
+      "fetched_at": "2027-01-02T01:08:12.131410+00:00"
+    },
+    {
+      "external_id": "elektrokonstrukteur-munich-91991",
+      "source": "arbeitnow",
+      "title": "Elektrokonstrukteur (m/w/d)",
+      "company": "MY Humancapital GmbH",
+      "location": "Munich",
+      "is_remote": false,
+      "engagement_type": "freelance",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Für unser Partnerunternehmen in München suchen wir Sie zum nächstmöglichen Zeitpunkt als Elektrokonstrukteur (m/w/d) . Sie erwartet ein engagiertes Team mit spannenden Projekten und einer langfristigen Perspektive. Aufgaben Als Elektrokonstrukteur (m/w/d) übernehmen Sie die Detailkonstruktion elektrischer Baugruppen und Verbindungsleitungen Dabei entwickeln und prüfen Sie Zeichnungssätze für elektrische sowie elektromechanische Baugruppen Sie übernehmen die Ausarbeitung und Qualitätssicherung fertigungsrelevanter Unterlagen einschließlich Stücklisten Die Abwicklung von Änderungsanträgen im internen und externen Änderungswesen liegt in Ihrer Hand Darüber hinaus prüfen Sie normgerechte Zeichnungen nach den gängigen Vorschriften Anforderungen Sie haben ein Studium oder eine Weiterbildung im Bereich Elektrotechnik, wie Elektrotechnikingenieur (m/w/d), staatlich geprüfter Techniker Elektrotechnik (m/w/d) oder Elektroniker (m/w/d) Idealerweise haben Sie bereits Erfahrung als Elektrokonstrukteur (m/w/d) oder in der Elektroentwicklung gesammelt Sie sind vertraut mit Elektro-CAD-Programmen und deren täglicher Anwendung Kenntnisse im Umgang mit Fertigungszeichnungssätzen und branchenüblichen Normen sind von Vorteil Teamfähigkeit und eine offene, kommunikative Art zeichnen Sie aus Benefits Work-Life-Balance : Eine gesunde Work-Life-Balance wird großgeschrieben, sodass Sie sich auf flexible Arbeitszeiten freuen können Weiterbildung : Freuen Sie sich auf ein breites Angebot an Weiterbildungs- und Entwicklungsmöglichkeiten um Ihre Kenntnisse auf das nächste Level zu bringen Tarifvertrag : Profitieren Sie gemäß Tarifvertrag von einem sicheren Arbeitsplatz mit attraktiven Arbeitsbedingungen Kantine : In der Mittagspause erhalten Sie in der betriebseigenen Kantine mit frisch und ausgewogen Speisen Positive Arbeitsatmosphäre : Sie erwartet ein sympathisches Team mit flachen Hierarchien und einer Du-Kultur Wir freuen uns auf Ihre Bewerbung! Senden Sie uns einfach Ihren Lebenslauf und ",
+      "skills": [
+        "Development"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/elektrokonstrukteur-munich-91991",
+      "posted_at": "2027-01-01T18:00:39+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Unbefristeter arbeitsvertrag",
+          "berufserfahren"
+        ]
+      },
+      "fetched_at": "2027-01-02T01:08:12.129767+00:00"
+    },
+    {
+      "external_id": "174396",
+      "source": "jobicy",
+      "title": "Senior Trader, Programmatic",
+      "company": "Anteriad",
+      "location": "USA",
+      "is_remote": true,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Come Join Our Team At Anteriad and innovate the way B2B marketers make data-driven business decisions. JOB SUMMARY: We are seeking a Senior Programmatic Trader with 5+ years of proven experience in executing and leading full-funnel digital campaigns across top-tier DSPs (The Trade Desk, DV360, StackAdapt), premium media platforms (YouTube), and social channels (Meta, LinkedIn, TikTok). The ideal candidate is a strategic thinker and hands-on expert who excels in fast-paced environments and demonstrates strong leadership, analytical thinking, and communication skills. This individual will be responsible for owning campaign strategy, execution, optimization, and reporting across multiple channel types including Social, Display, Video, Audio, Native, and CTV. Beyond execution, this role demands someone who can lead and mentor a team, drive performance with actionable insights, and contribute to continuous improvement through innovation and learning. DUTIES AND RESPONSIBILITIES: Proven hands-on experience in managing campaigns across major DSPs such as The Trade Desk (TTD), StackAdapt, and DV360. DV360 experience and specifically YouTube experience is a big plus. Expertise in Social Media platforms including Meta, LinkedIn is a big plus. Manage full funnel media strategies across multiple digital products Oversee day-to-day campaign performance, pacing, troubleshooting, and reporting Provide strategic recommendations and performance insights to internal teams and clients Lead, mentor, and upskill a team of traders and analysts, fostering a growth-driven team culture Collaborate with cross-functional teams – account managers, strategy, data, and creative – to deliver integrated results Train team members on new tools, best practices, and platform updates Keep updated with industry trends and emerging technologies to ensure innovative campaign strategies Incorporate and recommend other aspects of the business including audience planning and insight, products, and proprieta",
+      "skills": [
+        "Marketing & Sales"
+      ],
+      "url": "https://jobicy.com/jobs/174396-senior-trader-programmatic-2",
+      "posted_at": "2027-01-01T20:41:16+00:00",
+      "raw_metadata": {
+        "jobType": [
+          "Full-Time"
+        ],
+        "jobLevel": "Senior"
+      },
+      "fetched_at": "2027-01-02T01:08:12.125436+00:00"
+    },
+    {
+      "external_id": "3d-konstrukteur-munich-72304",
+      "source": "arbeitnow",
+      "title": "3D-Konstrukteur (m/w/d)",
+      "company": "MY Humancapital GmbH",
+      "location": "Munich",
+      "is_remote": false,
+      "engagement_type": "freelance",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Für unser Partnerunternehmen in München suchen wir Sie zum nächstmöglichen Zeitpunkt als 3D- Konstrukteur (m/w/d) . Freuen Sie sich auf ein engagiertes Team und spannende Projekte mit langfristiger Perspektive. Aufgaben Als Konstrukteur (m/w/d) übernehmen Sie die 3D-Verkabelung elektrischer Komponenten Dabei erstellen Sie vollständige Fertigungszeichnungssätze mit Einzelteilzeichnungen und Stücklisten Sie begleiten die Fertigung von Prototypen bis zur Serie Die Verwaltung und Pflege von Fertigungszeichnungssätzen liegt in Ihrer Hand Darüber hinaus stellen Sie sicher, dass Zeichnungen den gängigen Vorschriften entsprechen Anforderungen Sie haben eine technische Ausbildung oder Weiterbildung, wie Techniker Maschinenbau (m/w/d), Meister Feinwerktechnik (m/w/d) oder Techniker Elektrotechnik (m/w/d) Idealerweise haben Sie bereits Erfahrung als Konstrukteur (m/w/d) oder Technischer Zeichner (m/w/d) in der 3D-Konstruktion gesammelt Sie sind vertraut mit CAD-Programmen und einem PLM-System sowie deren täglicher Anwendung Sehr gute Deutsch- und gute Englischkenntnisse runden Ihr Profil ab Teamgeist und die Bereitschaft, aktiv Fragen zu stellen, zeichnen Sie aus Benefits Work-Life-Balance : Eine gesunde Work-Life-Balance wird großgeschrieben, sodass Sie sich auf flexible Arbeitszeiten freuen können Positive Arbeitsatmosphäre : Sie erwartet ein sympathisches Team mit flachen Hierarchien und einer Du-Kultur Einarbeitung : Dank einer strukturierten Einarbeitung lernen Sie Ihr neues Aufgabengebiet Step-by-Step kennen, sodass Sie schnell eigenständig arbeiten Tarifvertrag : Profitieren Sie gemäß Tarifvertrag von einem sicheren Arbeitsplatz mit attraktiven Arbeitsbedingungen Weiterbildung : Freuen Sie sich auf ein breites Angebot an Weiterbildungs- und Entwicklungsmöglichkeiten um Ihre Kenntnisse auf das nächste Level zu bringen Wir freuen uns auf Ihre Bewerbung! Senden Sie uns einfach Ihren Lebenslauf und Arbeitszeugnisse zu – auf ein Anschreiben können Sie gerne verzichten. Für R",
+      "skills": [
+        "Development"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/3d-konstrukteur-munich-72304",
+      "posted_at": "2027-01-01T18:00:39+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Unbefristeter arbeitsvertrag",
+          "berufserfahren"
+        ]
+      },
+      "fetched_at": "2027-01-02T01:08:12.123690+00:00"
+    },
+    {
+      "external_id": "174398",
+      "source": "jobicy",
+      "title": "Lead Financial Analyst",
+      "company": "Upwork",
+      "location": "USA",
+      "is_remote": true,
+      "engagement_type": "freelance",
+      "budget_or_salary": null,
+      "currency": "CAD",
+      "description": "Upwork Inc.'s (Nasdaq: UPWK) family of companies connects businesses with global, AI-enabled talent across every contingent work type including freelance, fractional, and payrolled. This portfolio includes the Upwork Marketplace, which connects businesses with on-demand access to highly skilled talent across the globe, and Lifted, which provides a purpose-built solution for enterprise organizations to source, contract, manage, and pay talent across the full spectrum of contingent work. From Fortune 100 enterprises to entrepreneurs, businesses rely on Upwork Inc. to find and hire expert talent, leverage AI-powered work solutions, and drive business transformation. With access to professionals spanning more than 10,000 skills across AI & machine learning, software development, sales & marketing, customer support, finance & accounting, and more, the Upwork family of companies enables businesses of all sizes to scale, innovate, and transform their workforces for the age of AI and beyond. Since its founding, Upwork Inc. has facilitated more than $30 billion in total transactions and services as it fulfills its purpose to create opportunity in every era of work. Learn more about the Upwork Marketplace at Upwork.com and follow us on LinkedIn , Facebook , Instagram , TikTok , and X ; and learn more about Lifted at Go-Lifted and follow on LinkedIn . As a Lead FP&A Analyst, you will own operating expense management and P&L consolidation across a portfolio of businesses, including established and recently acquired businesses. You will build one consolidated view from topline through opex and help business unit finance teams deliver forecasts that are ready for review. Your work helps leaders decide where to invest, where to adjust, and how to keep Upwork on track against its financial goals. This is a hands-on individual contributor role for someone who wants broad ownership and the chance to set the reporting standard for a growing portfolio. Responsibilities: Own operating e",
+      "skills": [
+        "Finance & Accounting"
+      ],
+      "url": "https://jobicy.com/jobs/174398-lead-financial-analyst",
+      "posted_at": "2027-01-01T20:41:17+00:00",
+      "raw_metadata": {
+        "jobType": [
+          "Full-Time"
+        ],
+        "jobLevel": "Senior"
+      },
+      "fetched_at": "2027-01-02T01:08:12.119578+00:00"
+    },
+    {
+      "external_id": "it-system-engineer-augsburg-30027",
+      "source": "arbeitnow",
+      "title": "IT System Engineer (m/w/d)",
+      "company": "MY Humancapital GmbH",
+      "location": "Augsburg",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Für unser Partnerunternehmen im Raum Augsburg suchen wir Sie zum nächstmöglichen Zeitpunkt als IT System Engineer (m/w/d) . Sie erwartet ein kollegiales Team, das Ihre Ideen schätzt und gemeinsam mit Ihnen wachsen möchte. Aufgaben Als IT System Engineer (m/w/d) begleiten Sie Projekte rund um moderne Kollaborationslösungen von der Planung bis zur Einführung Dabei analysieren Sie bestehende IT-Umgebungen und entwickeln passende technische Konzepte Sie begleiten Migrationen sowie die Einführung und Weiterentwicklung von Cloud-Lösungen Die Betreuung der eingesetzten Lösungen und die Unterstützung bei technischen Fragen liegt in Ihrer Hand Darüber hinaus beraten Sie interne Teams bei komplexen technischen Fragestellungen Anforderungen Sie haben eine IT-Ausbildung, wie Fachinformatiker für Systemintegration (m/w/d), IT-Systemkaufmann (m/w/d) oder Anwendungsentwickler (m/w/d) Idealerweise haben Sie bereits Erfahrung als IT-Consultant (m/w/d) oder in einer vergleichbaren Rolle gesammelt Sie sind vertraut mit Microsoft 365 und dessen Einsatz in Projekten Sehr gute Deutschkenntnisse und gute Englischkenntnisse runden Ihr Profil ab Analytisches Denken, Eigeninitiative und eine lösungsorientierte Arbeitsweise zeichnen Sie aus Benefits Work-Life-Balance : Eine gesunde Work-Life-Balance wird großgeschrieben, sodass Sie sich auf flexible Arbeitszeiten freuen können Homeoffice : Nutzen Sie die Möglichkeit, anteilig im Homeoffice zu arbeiten, um Beruf und Privatleben besser zu vereinen Langfristigkeit : Das Team strebt nach einer langfristigen Zusammenarbeit und sucht langfristige Unterstützung Positive Arbeitsatmosphäre : Sie erwartet ein sympathisches Team mit flachen Hierarchien und einer Du-Kultur Weiterbildung : Freuen Sie sich auf ein breites Angebot an Weiterbildungs- und Entwicklungsmöglichkeiten um Ihre Kenntnisse auf das nächste Level zu bringen Wir freuen uns auf Ihre Bewerbung! Senden Sie uns einfach Ihren Lebenslauf und Arbeitszeugnisse zu – auf ein Anschreiben können S",
+      "skills": [
+        "System and Network Administration"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/it-system-engineer-augsburg-30027",
+      "posted_at": "2027-01-01T18:00:40+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Unbefristeter arbeitsvertrag",
+          "berufserfahren"
+        ]
+      },
+      "fetched_at": "2027-01-02T01:08:12.117902+00:00"
+    },
+    {
+      "external_id": "174403",
+      "source": "jobicy",
+      "title": "Supervising Psychotherapist",
+      "company": "Limbic",
+      "location": "USA",
+      "is_remote": true,
+      "engagement_type": "part-time-contract",
+      "budget_or_salary": null,
+      "currency": "USD",
+      "description": "About Limbic Limbic is the leading clinical AI company for mental healthcare and the largest deployment of patient-facing mental health AI in the world. Our technology has supported over 950,000 patients across the UK and US, helping health systems deliver higher-quality, more accessible, and more efficient care. We regulated the first AI diagnostic model for adult mental health as a Class IIa medical device. We’ve published in top-tier journals, won major awards, and advise governments and regulators globally on AI safety, medical devices, and the future of clinical agentic systems. We now want to focus on providing direct-to-patient best in class AI-led care, and are recruiting to staff our exciting and progressive care clinic. Brief Job Description: We are seeking a licensed psychologist to ensure clinical excellence and patient safety within the Limbic Care clinic. You'll bring your expertise in assessment, risk management, and evidence-based treatment to review our AI therapy conversations, identify when patients need more support, and step in personally when a human touch is needed. This is a rare chance to apply your clinical and research training to have a broad impact on patients’ care: helping shape how AI delivers safe, high-quality care to thousands of patients, alongside our clinical, machine learning, and marketing teams. You'll report directly to the Head of Clinical Operations. This role is advertised as part time (4 days per week), remote position. Strong preference is given to one person who wants to work the full 4 days, though we would consider 2 exceptional candidates who wanted to job share. We welcome applications from early career psychologists who hold PSYPACT credentials. Core Responsibilities • Escalation Management: Act as the frontline clinician for cases flagged by our AI systems; perform direct outreach and risk assessment as needed. • System Quality Assurance: Conduct regular audits of AI conversation logs to ensure protocol adherence",
+      "skills": [
+        "Healthcare & Medical"
+      ],
+      "url": "https://jobicy.com/jobs/174403-supervising-psychotherapist",
+      "posted_at": "2027-01-01T20:41:43+00:00",
+      "raw_metadata": {
+        "jobType": [
+          "Part-Time"
+        ],
+        "jobLevel": "Senior"
+      },
+      "fetched_at": "2027-01-02T01:08:12.113755+00:00"
+    },
+    {
+      "external_id": "sap-hcm-consultant-munich-415650",
+      "source": "arbeitnow",
+      "title": "SAP HCM Consultant (m/w/d)",
+      "company": "MY Humancapital GmbH",
+      "location": "Munich",
+      "is_remote": false,
+      "engagement_type": "freelance",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Für unser Partnerunternehmen in München suchen wir Sie zum nächstmöglichen Zeitpunkt in Direktvermittlung als SAP HCM Consultant (m/w/d) . Sie erwartet ein engagiertes Team, das gemeinsam an modernen HR-Lösungen arbeitet. Aufgaben Als SAP HCM Consultant (m/w/d) gestalten Sie HR-Prozesse und setzen technische Verbesserungen im System um Zudem analysieren und optimieren Sie personalwirtschaftliche Abläufe vom Eintritt bis zum Austritt Darüber hinaus beraten Sie interne Fachbereiche bei der Bewertung und Umsetzung ihrer Anforderungen Außerdem konfigurieren Sie die relevanten Systemkomponenten und passen Steuerungslogiken gezielt an Dabei unterstützen Sie den stabilen Betrieb und bearbeiten komplexe Anfragen im erweiterten Support Anforderungen Sie haben ein Studium der Wirtschaftsinformatik, Informatik oder Betriebswirtschaft abgeschlossen Sie bringen bereits einschlägige und mehrjährige Berufserfahrung als SAP HCM Consultant (m/w/d) oder SAP HR Berater (m/w/d) mit Sie kennen sich in SAP HCM sehr gut aus und haben Erfahrung in der Systemkonfiguration Kenntnisse in einer weiteren HR-Softwarelösung sind willkommen Analytisches Denkvermögen, Eigenverantwortung und Teamgeist runden Ihr Profil ab Benefits Unbefristeter Arbeitsvertrag : Das Team sucht langfristige Verstärkung Homeoffice : Nutzen Sie die Möglichkeit, anteilig im Homeoffice zu arbeiten, um Beruf und Privatleben besser zu vereinen Altersvorsorge : Mit der betrieblich geförderten Altersvorsorge profitieren Sie von attraktiven Zusatzleistungen Positive Arbeitsatmosphäre : Sie erwartet ein sympathisches Team mit flachen Hierarchien und einer Du-Kultur Weiterbildung : Freuen Sie sich auf ein breites Angebot an Weiterbildungs- und Entwicklungsmöglichkeiten um Ihre Kenntnisse auf das nächste Level zu bringen Wir freuen uns auf Ihre Bewerbung! Senden Sie uns einfach Ihren Lebenslauf und Arbeitszeugnisse zu – auf ein Anschreiben können Sie gerne verzichten. Für Rückfragen steht Ihnen Simon Schneider gerne unter 089 954",
+      "skills": [
+        "SAP/ERP Consulting",
+        "Development"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/sap-hcm-consultant-munich-415650",
+      "posted_at": "2027-01-01T18:00:40+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Unbefristeter arbeitsvertrag",
+          "berufserfahren"
+        ]
+      },
+      "fetched_at": "2027-01-02T01:08:12.111940+00:00"
+    },
+    {
+      "external_id": "174406",
+      "source": "jobicy",
+      "title": "Sr. Director, Technical Support & Integrations",
+      "company": "iSpot",
+      "location": "USA",
+      "is_remote": true,
+      "engagement_type": "part-time-contract",
+      "budget_or_salary": null,
+      "currency": "USD",
+      "description": "Immigration / Work Authorization Notice: Applicants must be currently authorized to work in the United States. iSpot is not able to sponsor or take over sponsorship of an employment visa for this position at this time. iSpot competes for the best talent. Our compensation packages consist of salary and equity in one of Seattle’s hottest start-ups, as well as other standard benefits. Most importantly, we provide a really interesting working experience, and the chance to contribute to the success of something great. What You’ll Be Part Of: iSpot helps advertisers measure the brand and business impact of TV and streaming advertising, from concept to airing to conversion. Fast, accurate and actionable measurement and attribution solutions enable advertisers to assess creative effectiveness, optimize media plans and attribute advertising results for cross-platform campaigns, all while benchmarking against competitors and historical norms. Unlike legacy and ad hoc solutions, iSpot is purpose-built to measure the performance of every ad on television with digital-like precision and granularity in real time. With always-on performance insights unified across linear and streaming TV, advertisers can take quick and confident action to consistently drive business results. You are a technical, customer-first leader with 10+ years of experience building and running support, support engineering or technical operations teams for data, measurement or ad tech products. You are equally comfortable working a data discrepancy alongside engineers and explaining the answer to a client executive, and you build the processes, tooling and team that let iSpot resolve complex issues quickly and consistently across its Media and Creative Measurement, Attribution, and Optimization services, as well as the iSpot SAGE Agentic AI platform. Responsibilities: Lead iSpot’s Technical Support and Integrations organization, spanning frontline customer support and the technical integrations team that hand",
+      "skills": [
+        "Technical Support"
+      ],
+      "url": "https://jobicy.com/jobs/174406-sr-director-technical-support-integrations",
+      "posted_at": "2027-01-01T20:41:46+00:00",
+      "raw_metadata": {
+        "jobType": [
+          "Part-Time"
+        ],
+        "jobLevel": "Director"
+      },
+      "fetched_at": "2027-01-02T01:08:12.106330+00:00"
+    },
+    {
+      "external_id": "it-anforderungsanalyst-bonn-307294",
+      "source": "arbeitnow",
+      "title": "IT-Anforderungsanalyst (m/w/d)",
+      "company": "MY Humancapital GmbH",
+      "location": "Bonn",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Für unser Partnerunternehmen in Bonn suchen wir Sie zum nächstmöglichen Zeitpunkt als IT-Anforderungsanalyst (m/w/d) . Sie erwartet ein engagiertes Team, das gemeinsam an sinnvollen IT-Lösungen arbeitet. Aufgaben Als IT-Anforderungsanalyst (m/w/d) nehmen Sie fachliche und technische Anforderungen auf und strukturieren sie Dabei stimmen Sie sich eng mit den zuständigen Fachbereichen ab und klären offene Punkte Sie bringen sich aktiv in IT-Projekte ein und gestalten dabei Lösungen mit Das Erfassen und Priorisieren von Anforderungen sowie Änderungswünschen gehört zu Ihrem Aufgabenbereich Darüber hinaus unterstützen Sie bei Konzepten, Spezifikationen und Machbarkeitsprüfungen Anforderungen Sie haben eine Ausbildung im IT- oder Verwaltungsbereich, wie Fachinformatiker (m/w/d), Kaufmann für Digitalisierungsmanagement (m/w/d) oder Verwaltungsfachangestellter (m/w/d), oder ein Studium der Informatik bzw. Wirtschaftsinformatik Idealerweise haben Sie bereits Erfahrung als IT-Anforderungsanalyst (m/w/d) oder Business Analyst (m/w/d) gesammelt Kenntnisse in der Anforderungsanalyse und im Anforderungsmanagement sind von Vorteil Sehr gute Deutschkenntnisse und eine strukturierte Arbeitsweise zeichnen Sie aus Sie arbeiten gern im Team, kommunizieren klar und übernehmen Verantwortung Benefits Weiterbildung : Freuen Sie sich auf ein breites Angebot an Weiterbildungs- und Entwicklungsmöglichkeiten um Ihre Kenntnisse auf das nächste Level zu bringen Marktführer : Sie genießen höchste Krisensicherheit, auch in turbulenten Zeiten bleibt ihre Arbeit stabil und gefragt Langfristigkeit : Das Team strebt nach einer langfristigen Zusammenarbeit und sucht langfristige Unterstützung Kantine : In der Mittagspause erhalten Sie in der betriebseigenen Kantine mit frisch und ausgewogen Speisen Krisensicherheit : Kaum ein Unternehmen bietet eine derartige Sicherheit wie in diesem Fall Wir freuen uns auf Ihre Bewerbung! Senden Sie uns einfach Ihren Lebenslauf und Arbeitszeugnisse zu – auf ein Anschre",
+      "skills": [
+        "Consulting",
+        "Engineering"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/it-anforderungsanalyst-bonn-307294",
+      "posted_at": "2027-01-01T18:00:41+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Unbefristeter arbeitsvertrag",
+          "berufserfahren"
+        ]
+      },
+      "fetched_at": "2027-01-02T01:08:12.104596+00:00"
+    },
+    {
+      "external_id": "174410",
+      "source": "jobicy",
+      "title": "Senior PR Manager",
+      "company": "Walker Sands",
+      "location": "USA",
+      "is_remote": true,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": "USD",
+      "description": "Walker Sands is one of the fastest-growing integrated B2B marketing agencies in the world. We are looking for a high-impact Sr. PR Manager to help fuel that continued growth. Total compensation for this role is expected to be between $61,000 - $71,250 per year. As an agency, we exist to accelerate growth—for our clients, our people and the B2B industry. We partner with B2B technology and services companies, from high-growth Silicon Valley businesses to global Fortune 500 brands, to drive meaningful business results. At Walker Sands, curiosity sparks new ideas, collaboration makes the work stronger, and people are at the center of everything we do. We’re building what’s next for B2B marketing—and we want you to help shape it. As Walker Sands grows, there’s more opportunity to stretch, lead, create, and make your mark. Walker Sands is looking for a talented Sr. PR Manager to join our team. As a Senior PR Manager, you will help to lead PR programs end‑to‑end — from high‑level strategy through execution — and do so with confidence, clarity, and authority in front of clients . You’ll shape narratives around some of the most transformative technologies in the market, build influential media relationships, and guide integrated programs that elevate brand awareness, credibility, and reputation. You’ll also serve as an emerging leader within the agency, mentoring teams, contributing to our culture , and helping shape the future of our Strategic Communications department. What You Will Do (Responsibilities): Strategic Leadership Own the development of integrated communications strategies for B2B tech clients, especially in industries like IT, Cybersecurity, data, and AI Build and execute PR strategies that tell compelling stories and drive meaningful media coverage Translate business goals and technical concepts into compelling, differentiated narratives Stay ahead of emerging trends in tech, media, and communications, and effectively surface these trends to internal teams an",
+      "skills": [
+        "Marketing & Sales"
+      ],
+      "url": "https://jobicy.com/jobs/174410-senior-pr-manager",
+      "posted_at": "2027-01-01T20:42:48+00:00",
+      "raw_metadata": {
+        "jobType": [
+          "Full-Time"
+        ],
+        "jobLevel": "Senior"
+      },
+      "fetched_at": "2027-01-02T01:08:12.092717+00:00"
+    },
+    {
+      "external_id": "sap-successfactors-berater-munich-433150",
+      "source": "arbeitnow",
+      "title": "SAP SuccessFactors Berater (m/w/d)",
+      "company": "MY Humancapital GmbH",
+      "location": "Munich",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Für unser Partnerunternehmen in München suchen wir Sie zum nächstmöglichen Zeitpunkt als SAP SuccessFactors Berater (m/w/d) . Sie erwartet ein engagiertes Team, das gemeinsam an modernen HR-Lösungen arbeitet und sich auf Ihre Unterstützung freut. Aufgaben Als SAP SuccessFactors Berater (m/w/d) beraten und unterstützen Sie Personalverantwortliche bei der täglichen Systemnutzung Dabei übernehmen Sie den 2nd-Level-Support und helfen bei fachlichen Fragen weiter Sie konzipieren und führen Schulungen für Mitarbeitende unterschiedlicher Bereiche durch Die Erstellung und Pflege von Dokumentationen und Prozessbeschreibungen liegt in Ihrer Hand Darüber hinaus wirken Sie bei der Analyse von Anforderungen und dem Testen neuer Systemversionen mit Anforderungen Sie haben ein Studium im Bereich Betriebswirtschaft oder Verwaltung, wie Betriebswirt (m/w/d), Wirtschaftsinformatiker (m/w/d) oder Personalfachkaufmann (m/w/d) Idealerweise haben Sie bereits Erfahrung als HR-Systemspezialist (m/w/d) oder Personalreferent (m/w/d) gesammelt Kenntnisse in SAP, von Vorteil ist SAP SuccessFactors oder vergleichbaren HR-Softwarelösungen Sehr gute Deutsch- und gute Englischkenntnisse runden Ihr Profil ab Teamgeist, ein sicheres Auftreten und eine ausgeprägte Kommunikationsstärke zeichnen Sie aus Benefits Homeoffice : Nutzen Sie die Möglichkeit, anteilig im Homeoffice zu arbeiten, um Beruf und Privatleben besser zu vereinen Öffentlicher Dienst : Als Teil des öffentlichen Dienstes wird Ihnen einen sicheren Arbeitsplatz mit attraktiven Arbeitsbedingungen und Sozialleistungen geboten Moderne Ausstattung : Sie können sich moderne Büroräumlichkeiten mit neuster technischer Ausstattung freuen Zentrale Lage : Sie arbeiten in zentraler Lage mit sehr guter Erreichbarkeit Wir freuen uns auf Ihre Bewerbung! Senden Sie uns einfach Ihren Lebenslauf und Arbeitszeugnisse zu – auf ein Anschreiben können Sie gerne verzichten. Für Rückfragen steht Ihnen Simon Schneider gerne unter 089 954 287 111 zur Verfügung. F",
+      "skills": [
+        "SAP/ERP Consulting",
+        "Development"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/sap-successfactors-berater-munich-433150",
+      "posted_at": "2027-01-01T18:00:41+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Unbefristeter arbeitsvertrag",
+          "berufserfahren"
+        ]
+      },
+      "fetched_at": "2027-01-02T01:08:12.090914+00:00"
+    },
+    {
+      "external_id": "174413",
+      "source": "jobicy",
+      "title": "Head of B2B Sales",
+      "company": "CookUnity",
+      "location": "USA",
+      "is_remote": true,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": "USD",
+      "description": "About CookUnity : Food has lost its soul to modern convenience. And with it, it has lost the power to nourish, inspire, and connect us. So in 2018, CookUnity was founded as the first-of-its-kind platform that connects the world with the source of truly great food: chefs. Today, CookUnity delivers 50 million meals a year from the industry’s best chefs to homes all over the country. Fresh. Ready-to-eat. And crafted with the passion that nourishes body and soul. Unwilling to stop there, CookUnity is expanding beyond delivery to become an ever-innovating marketplace focused on our singular mission: empower Chefs to nourish the world. If that mission has you hungry in more ways than one, you’ve found the right job posting. About the Team: The B2B team operates like a startup within CookUnity: entrepreneurial, fast-paced, and bold in its ambitions. We're building a new category at the intersection of food, healthcare, and outcomes-driven nutrition. Our Healthcare vertical is one of our highest-priority growth areas, and this role sits right at the center of it. CookUnity is the leading chef-to-consumer platform connecting independent chefs with food lovers across the country. By combining culinary creativity with a powerful technology platform, we're redefining meal delivery and making chef-crafted meals more accessible than ever. Our mission is to empower chefs while delivering an exceptional food experience to customers nationwide. The role: We are seeking a Head of Sales to lead the next phase of B2B growth, scaling revenue and building a repeatable sales engine. This leader will build and run a high-performance B2B sales organization serving foodservice channels primarily. The role owns the full sales funnel, from identifying target markets and generating qualified leads to closing business, expanding accounts, and driving repeat revenue. Success requires both hands-on selling and the ability to build a disciplined, repeatable sales engine. We are looking for a commer",
+      "skills": [
+        "Sales"
+      ],
+      "url": "https://jobicy.com/jobs/174413-head-of-b2b-sales-2",
+      "posted_at": "2027-01-01T21:57:13+00:00",
+      "raw_metadata": {
+        "jobType": [
+          "Full-Time"
+        ],
+        "jobLevel": "Director"
+      },
+      "fetched_at": "2027-01-02T01:08:12.084109+00:00"
+    },
+    {
+      "external_id": "projektmanager-finanzwesen-sap-munich-161583",
+      "source": "arbeitnow",
+      "title": "Projektmanager Finanzwesen SAP (m/w/d)",
+      "company": "MY Humancapital GmbH",
+      "location": "Munich",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "Für unser Partnerunternehmen in München suchen wir Sie zum nächstmöglichen Zeitpunkt als Projektmanager Finanzwesen SAP (m/w/d) . Sie erwartet ein engagiertes Team, das gemeinsam Innovationen und Transformationen vorantreibt. Aufgaben Als Projektmanager Finanzwesen SAP (m/w/d) verantworten Sie übergreifende Projekte im Finanzbereich Dabei begleiten Sie Organisationsentwicklung und strategische Veränderungsprozesse Sie übernehmen die Rolle des Product Owners und steuern die Weiterentwicklung von SAP-Systemen Die Gestaltung der Finanzarchitektur und Datensteuerung liegt in Ihrer Hand Darüber hinaus beraten Sie interne Bereiche zu Prozessen und technischen Lösungen Anforderungen Sie haben ein abgeschlossenes Studium, bspw. in Wirtschaftswissenschaften (m/w/d), BWL (m/w/d) oder haben einen abgeschlossenen Betriebswirt (m/w/d) Idealerweise haben Sie bereits Erfahrung als Projektmanager (m/w/d) oder Finanz (m/w/d) gesammelt Kenntnisse in SAP und dessen Anwendung im Finanzumfeld sind Voraussetzung Sie bringen Interesse an Organisationsentwicklung und strategischer Beratung mit Analytisches Denken, Eigeninitiative und Freude an der Zusammenarbeit zeichnen Sie aus Benefits Work-Life-Balance : Eine gesunde Work-Life-Balance wird großgeschrieben, sodass Sie sich auf flexible Arbeitszeiten freuen können Homeoffice : Nutzen Sie die Möglichkeit, anteilig im Homeoffice zu arbeiten, um Beruf und Privatleben besser zu vereinen Positive Arbeitsatmosphäre : Sie erwartet ein sympathisches Team mit flachen Hierarchien und einer Du-Kultur Weiterbildung : Freuen Sie sich auf ein breites Angebot an Weiterbildungs- und Entwicklungsmöglichkeiten um Ihre Kenntnisse auf das nächste Level zu bringen Krisensicherheit : Kaum ein Unternehmen bietet eine derartige Sicherheit wie in diesem Fall Wir freuen uns auf Ihre Bewerbung! Senden Sie uns einfach Ihren Lebenslauf und Arbeitszeugnisse zu – auf ein Anschreiben können Sie gerne verzichten. Für Rückfragen steht Ihnen Simon Schneider gerne unter 089",
+      "skills": [
+        "SAP/ERP Consulting",
+        "Development"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/projektmanager-finanzwesen-sap-munich-161583",
+      "posted_at": "2027-01-01T18:00:41+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Unbefristeter arbeitsvertrag",
+          "teamleitung"
+        ]
+      },
+      "fetched_at": "2027-01-02T01:08:12.082404+00:00"
+    },
+    {
+      "external_id": "174415",
+      "source": "jobicy",
+      "title": "Database Analyst, Data Operations (SQL Server)",
+      "company": "PointClickCare",
+      "location": "USA",
+      "is_remote": true,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": "USD",
+      "description": "About the Team The Data Operations team keeps PointClickCare 's Senior Care and Senior Living customers' data accurate and moving. These customers are skilled nursing facilities and senior living communities that rely on our electronic health record (EHR) every day. We run the data imports and data changes that make new customer implementations possible, and we resolve complex escalated cases that need deep investigation or a data fix after Support analysts have done the first round of research. We're a small, experienced team: many of us have spent more than a decade here, and you'll learn the product and data from people who know it inside and out. Position Summary As a Database Analyst on Data Operations, you'll take requests from Support Analysts and Project Managers, investigate what happened in the data, and make the changes needed to resolve it: data fixes, imports, and other updates in Microsoft SQL Server. You'll learn PointClickCare's products and data model on the job. This role is more than completing requests. You'll act as a consultant: understand what the requester is trying to achieve, recommend the best approach, and explain the tradeoffs, including when a data change isn't the right answer. Key Responsibilities Investigate escalated cases and implementation requests to understand what happened and why Write, test, and run SQL scripts for data fixes, imports, and other data changes Protect customer data, knowing every change affects customers and their residents: back up what you change, validate results before and after, and ask for a peer review on higher-risk scripts Advise requesters on options and tradeoffs, and keep them informed with clear notes, realistic due dates, and timely updates Help the team improve continuously: document your work, contribute to a library of standard solutions, and support the work with other teams to automate common requests Use the team's AI tools to speed up investigation and scripting Take part in the team's shar",
+      "skills": [
+        "Data Science & Analytics"
+      ],
+      "url": "https://jobicy.com/jobs/174415-database-analyst-data-operations-sql-server",
+      "posted_at": "2027-01-01T21:57:14+00:00",
+      "raw_metadata": {
+        "jobType": [
+          "Full-Time"
+        ],
+        "jobLevel": "Senior"
+      },
+      "fetched_at": "2027-01-02T01:08:12.074897+00:00"
+    },
+    {
+      "external_id": "founders-associate-product-munich-9299",
+      "source": "arbeitnow",
+      "title": "Founder's Associate (Product)",
+      "company": "Mercura",
+      "location": "Munich",
+      "is_remote": false,
+      "engagement_type": "contract",
+      "budget_or_salary": null,
+      "currency": null,
+      "description": "About Mercura Mercura (YC W25) builds AI agents that work alongside the people in industrial trade. Our agents take over manual back-office work, so that teams have more time for customers and decisions that need real human judgement. Our AI agents handle $6B+ in annual trade volume for manufacturers and distributors like Bosch and Saint-Gobain, and we’re growing 7x year over year. We’re a team of 25 in Munich and NYC, growing with our customers. Together, we want to make building the physical world as fast and iterative as building software, from design to delivery. We’re backed by Y Combinator, SignalFire and TQ Ventures. About the role We’re looking for a Founder's Associate (Product) to help us scale our product. This is a fast-paced, hands-on role for candidates with high agency and the ambition to win. As the right hand to our CPO, you’ll build the product that takes us from seven to eight figures ARR and beyond. If you want real ownership and want to build a category-defining company from the early stages, this is your opportunity to lead, learn and contribute. What you will be working on You will work on the most important topics at Mercura at any given time. These can spread across the areas below, and you will go deeper where your strengths and interests are, so the role can grow into a core focus that fits you. Customer discovery: Lead customer calls and visits, understand their workflows and help decide what to build next. Build: Design, prototype and ship new features with design and engineering, from first spec to testing. Rollout: Bring features to market with Sales (demos) and Customer Success (release updates, onboarding). What we're looking for Your experience 0–3 years of experience, ideally in fast-paced environments (startups, consulting, VC), own projects or student initiatives. You build with AI, can design, prototype and ship features on your own if needed, and have a strong business sense. You’re comfortable leading customer discovery calls,",
+      "skills": [
+        "Product & Operations"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/mercura/founders-associate-product-munich-9299",
+      "posted_at": "2027-01-01T18:40:11+00:00",
+      "raw_metadata": {
+        "job_types": [
+          "Full Time"
+        ]
+      },
+      "fetched_at": "2027-01-02T01:08:11.977373+00:00"
+    },
     {
       "external_id": "account-executive-french-speaking-paris-180598",
       "source": "arbeitnow",
